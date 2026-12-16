@@ -7,3 +7,9 @@ Flashcard UI contract: docs/UI-UX.md. PWA install via supported browser, offline
 
 ## Web 0.3.0 / PWA 0.2.0
 195 country records with CC0 Wikidata metadata and original schema. Public-domain/CC0 flag files admitted only after individual Commons metadata and SVG safety checks; existing original artwork remains draft where no replacement is available. See public/flag-provenance.json and docs/data-import-report.json. Missing flags and missing economy/city data are explicitly shown as incomplete. National symbol restrictions still apply. The import was stopped by HTTP 429; respect rate limits before refreshing. No claim of exhaustive verified data or exclusive ownership of public domain assets. Country language fields may contain regional or disputed classifications and need individual review.
+
+## Canonical production URL
+- Game: https://flags.masirad.ir/
+- Admin: https://flags.masirad.ir/admin.html
+- Android: https://flags.masirad.ir/downloads/Flags-Android-1.0.0.apk
+- Domain migration and rollback: ops/domain-migration/README.md
