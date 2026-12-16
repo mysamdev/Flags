@@ -1,0 +1,17 @@
+{
+  "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_admin_0_map_units.geojson",
+  "license": "Public domain",
+  "terms": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "sha256": "718ac51d68ed2bf5de4f563fff2e2e045db706c1d3222805f3e317140a64213b",
+  "scale": "1:110m",
+  "method": "Map-unit continent grouping, approximate Russia split at 60 E; not a legal or precise physical boundary map",
+  "regions": [
+    "North America",
+    "South America",
+    "Europe",
+    "Africa",
+    "Asia",
+    "Oceania",
+    "Antarctica"
+  ]
+}

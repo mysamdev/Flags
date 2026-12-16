@@ -115,6 +115,8 @@ for code in sorted(REGION):
         row['flag']=f'flags/{code}.svg';provenance[code]={'license':'project-authored draft','source':'v0.1.0','review':'geometry review pending'}
     row['name_en']=json.loads((ROOT/'tools'/'country_names_en.json').read_text())[code]
     out.append(row)
+from translate_fields import apply
+out=apply(out)
 (PUB/'countries.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
 (PUB/'flag-provenance.json').write_text(json.dumps(provenance,ensure_ascii=False,indent=2)+'\n')
 (ROOT/'docs'/'data-import-report.json').write_text(json.dumps({'country_count':len(out),'downloaded':len(accepted),'flags_available':sum(bool(r['flag']) for r in out),'skipped':skipped,'source':'Wikidata CC0; Commons individual public-domain/CC0 metadata; region grouping M49 convention'},ensure_ascii=False,indent=2)+'\n')

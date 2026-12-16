@@ -15,7 +15,17 @@
     "flag": "flags/AD.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q228",
-    "name_en": "Andorra"
+    "name_en": "Andorra",
+    "capital_en": "Andorra la Vella",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Catalan",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Andorra",
+    "sample_en": "Andorra",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "AE",
@@ -33,7 +43,17 @@
     "flag": "flags/AE.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q878",
-    "name_en": "United Arab Emirates"
+    "name_en": "United Arab Emirates",
+    "capital_en": "Abu Dhabi",
+    "cities_en": "",
+    "currency_en": "UAE dirham",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "United Arab Emirates",
+    "sample_en": "United Arab Emirates",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "AF",
@@ -52,7 +72,17 @@
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q889",
     "name_en": "Afghanistan",
-    "flag_note": "پرچم سه‌رنگ جمهوری افغانستان (طرح ۲۰۰۴ تا ۲۰۱۳). نسخه دیگری از سه‌رنگ در ۲۰۱۳ تصویب شد. از اوت ۲۰۲۱ حکومت طالبان از پرچم سفید استفاده می‌کند. در این بازی سه‌رنگ برای آموزش انتخاب شده است."
+    "flag_note": "پرچم سه‌رنگ جمهوری افغانستان (طرح ۲۰۰۴ تا ۲۰۱۳). نسخه دیگری از سه‌رنگ در ۲۰۱۳ تصویب شد. از اوت ۲۰۲۱ حکومت طالبان از پرچم سفید استفاده می‌کند. در این بازی سه‌رنگ برای آموزش انتخاب شده است.",
+    "capital_en": "Kabul",
+    "cities_en": "",
+    "currency_en": "Afghan afghani",
+    "language_en": "Uzbek, Balochi, Turkmen, Arabic, Nuristani, Pashto, Pashayi, Pamiri languages, Dari",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Afghanistan",
+    "sample_en": "Afghanistan",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "AG",
@@ -70,7 +100,17 @@
     "flag": "flags/AG.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q781",
-    "name_en": "Antigua and Barbuda"
+    "name_en": "Antigua and Barbuda",
+    "capital_en": "Saint John's",
+    "cities_en": "",
+    "currency_en": "East Caribbean dollar",
+    "language_en": "Spanish, English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Antigua and Barbuda",
+    "sample_en": "Antigua and Barbuda",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "AL",
@@ -88,7 +128,17 @@
     "flag": "flags/AL.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q222",
-    "name_en": "Albania"
+    "name_en": "Albania",
+    "capital_en": "Tirana",
+    "cities_en": "",
+    "currency_en": "Albanian lek",
+    "language_en": "Albanian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Albania",
+    "sample_en": "Albania",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "AM",
@@ -106,7 +156,17 @@
     "flag": "flags/AM.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q399",
-    "name_en": "Armenia"
+    "name_en": "Armenia",
+    "capital_en": "Yerevan",
+    "cities_en": "",
+    "currency_en": "Armenian dram",
+    "language_en": "Armenian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Armenia",
+    "sample_en": "Armenia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "AO",
@@ -124,7 +184,17 @@
     "flag": "flags/AO.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q916",
-    "name_en": "Angola"
+    "name_en": "Angola",
+    "capital_en": "Luanda",
+    "cities_en": "",
+    "currency_en": "Angolan kwanza",
+    "language_en": "Portuguese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Angola",
+    "sample_en": "Angola",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "AR",
@@ -142,7 +212,17 @@
     "flag": "flags/AR.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q414",
-    "name_en": "Argentina"
+    "name_en": "Argentina",
+    "capital_en": "Buenos Aires",
+    "cities_en": "",
+    "currency_en": "Argentine peso",
+    "language_en": "Spanish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Argentina",
+    "sample_en": "Argentina",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "AT",
@@ -160,7 +240,17 @@
     "flag": "flags/AT.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q40",
-    "name_en": "Austria"
+    "name_en": "Austria",
+    "capital_en": "Vienna",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "German, Austrian Sign Language",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Austria",
+    "sample_en": "Austria",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "AU",
@@ -178,7 +268,17 @@
     "flag": "flags/AU.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q408",
-    "name_en": "Australia"
+    "name_en": "Australia",
+    "capital_en": "Canberra",
+    "cities_en": "",
+    "currency_en": "Australian dollar",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Australia",
+    "sample_en": "Australia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "AZ",
@@ -196,7 +296,17 @@
     "flag": "flags/AZ.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q227",
-    "name_en": "Azerbaijan"
+    "name_en": "Azerbaijan",
+    "capital_en": "Baku",
+    "cities_en": "",
+    "currency_en": "Azerbaijani manat",
+    "language_en": "Azerbaijani, Azerbaijani Sign Language",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Azerbaijan",
+    "sample_en": "Azerbaijan",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BA",
@@ -214,7 +324,17 @@
     "flag": "flags/BA.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q225",
-    "name_en": "Bosnia and Herzegovina"
+    "name_en": "Bosnia and Herzegovina",
+    "capital_en": "Sarajevo",
+    "cities_en": "",
+    "currency_en": "Bosnia and Herzegovina dinar, Bosnia and Herzegovina convertible mark",
+    "language_en": "Bosnian, Serbian, Croatian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Bosnia and Herzegovina",
+    "sample_en": "Bosnia and Herzegovina",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BB",
@@ -232,7 +352,17 @@
     "flag": "flags/BB.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q244",
-    "name_en": "Barbados"
+    "name_en": "Barbados",
+    "capital_en": "Bridgetown",
+    "cities_en": "",
+    "currency_en": "Barbadian dollar",
+    "language_en": "Bajan Creole, English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Barbados",
+    "sample_en": "Barbados",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BD",
@@ -250,7 +380,17 @@
     "flag": "flags/BD.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q902",
-    "name_en": "Bangladesh"
+    "name_en": "Bangladesh",
+    "capital_en": "Dhaka",
+    "cities_en": "Chittagong, Khulna, Sylhet",
+    "currency_en": "Bangladeshi taka",
+    "language_en": "Bengali",
+    "industry_en": "Clothing, Textiles",
+    "exports_en": "Clothing, Leather",
+    "imports_en": "Cotton, Fuel",
+    "native_en": "Bangladesh",
+    "sample_en": "Hello",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BE",
@@ -268,7 +408,17 @@
     "flag": "flags/BE.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q31",
-    "name_en": "Belgium"
+    "name_en": "Belgium",
+    "capital_en": "Brussels",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "German, French, Dutch",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Belgium",
+    "sample_en": "Belgium",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BF",
@@ -286,7 +436,17 @@
     "flag": "flags/BF.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q965",
-    "name_en": "Burkina Faso"
+    "name_en": "Burkina Faso",
+    "capital_en": "Ouagadougou",
+    "cities_en": "",
+    "currency_en": "West African CFA franc",
+    "language_en": "Bissa, Dyula, Mooré",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Burkina Faso",
+    "sample_en": "Burkina Faso",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BG",
@@ -304,7 +464,17 @@
     "flag": "flags/BG.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q219",
-    "name_en": "Bulgaria"
+    "name_en": "Bulgaria",
+    "capital_en": "Sofia",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Bulgarian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Bulgaria",
+    "sample_en": "Bulgaria",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BH",
@@ -322,7 +492,17 @@
     "flag": "flags/BH.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q398",
-    "name_en": "Bahrain"
+    "name_en": "Bahrain",
+    "capital_en": "Manama",
+    "cities_en": "",
+    "currency_en": "Bahraini dinar",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "",
+    "sample_en": "",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BI",
@@ -340,7 +520,17 @@
     "flag": "flags/BI.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q967",
-    "name_en": "Burundi"
+    "name_en": "Burundi",
+    "capital_en": "Gitega",
+    "cities_en": "",
+    "currency_en": "Burundian franc",
+    "language_en": "English, Kirundi, French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Burundi",
+    "sample_en": "Burundi",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BJ",
@@ -358,7 +548,17 @@
     "flag": "flags/BJ.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q962",
-    "name_en": "Benin"
+    "name_en": "Benin",
+    "capital_en": "Porto-Novo",
+    "cities_en": "",
+    "currency_en": "West African CFA franc",
+    "language_en": "French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "",
+    "sample_en": "",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BN",
@@ -376,7 +576,17 @@
     "flag": "flags/BN.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q921",
-    "name_en": "Brunei"
+    "name_en": "Brunei",
+    "capital_en": "Bandar Seri Begawan",
+    "cities_en": "",
+    "currency_en": "Brunei dollar",
+    "language_en": "British English, Malay",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Brunei",
+    "sample_en": "Brunei",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BO",
@@ -394,7 +604,17 @@
     "flag": "flags/BO.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q750",
-    "name_en": "Bolivia"
+    "name_en": "Bolivia",
+    "capital_en": "Sucre, La Paz",
+    "cities_en": "",
+    "currency_en": "Bolivian boliviano",
+    "language_en": "Aymara, Spanish, Guarani, Quechua",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Bolivia",
+    "sample_en": "Bolivia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BR",
@@ -412,7 +632,17 @@
     "flag": "flags/BR.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q155",
-    "name_en": "Brazil"
+    "name_en": "Brazil",
+    "capital_en": "Brasília",
+    "cities_en": "",
+    "currency_en": "Brazilian real",
+    "language_en": "Portuguese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Brazil",
+    "sample_en": "Brazil",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BS",
@@ -430,7 +660,17 @@
     "flag": "flags/BS.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q778",
-    "name_en": "Bahamas"
+    "name_en": "Bahamas",
+    "capital_en": "Nassau",
+    "cities_en": "Freeport, Marsh Harbour",
+    "currency_en": "Bahamian dollar",
+    "language_en": "English",
+    "industry_en": "Tourism, Financial services",
+    "exports_en": "Seafood",
+    "imports_en": "Fuel, Food",
+    "native_en": "Bahamas",
+    "sample_en": "Hello",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BT",
@@ -448,7 +688,17 @@
     "flag": "flags/BT.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q917",
-    "name_en": "Bhutan"
+    "name_en": "Bhutan",
+    "capital_en": "Thimphu",
+    "cities_en": "",
+    "currency_en": "Bhutanese ngultrum",
+    "language_en": "Dzongkha",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "",
+    "sample_en": "",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BW",
@@ -466,7 +716,17 @@
     "flag": "flags/BW.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q963",
-    "name_en": "Botswana"
+    "name_en": "Botswana",
+    "capital_en": "Gaborone",
+    "cities_en": "",
+    "currency_en": "Botswana pula",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Botswana",
+    "sample_en": "Botswana",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BY",
@@ -484,7 +744,17 @@
     "flag": "flags/BY.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q184",
-    "name_en": "Belarus"
+    "name_en": "Belarus",
+    "capital_en": "Minsk",
+    "cities_en": "",
+    "currency_en": "Belarusian ruble",
+    "language_en": "Belarusian, Russian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Belarus",
+    "sample_en": "Belarus",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "BZ",
@@ -502,7 +772,17 @@
     "flag": "flags/BZ.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q242",
-    "name_en": "Belize"
+    "name_en": "Belize",
+    "capital_en": "Belmopan",
+    "cities_en": "",
+    "currency_en": "Belize dollar",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Belize",
+    "sample_en": "Belize",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CA",
@@ -520,7 +800,17 @@
     "flag": "flags/CA.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q16",
-    "name_en": "Canada"
+    "name_en": "Canada",
+    "capital_en": "Ottawa",
+    "cities_en": "",
+    "currency_en": "Canadian dollar",
+    "language_en": "English, French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Canada",
+    "sample_en": "Canada",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CD",
@@ -538,7 +828,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q974",
-    "name_en": "Democratic Republic of the Congo"
+    "name_en": "Democratic Republic of the Congo",
+    "capital_en": "Kinshasa",
+    "cities_en": "",
+    "currency_en": "Congolese franc",
+    "language_en": "French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Democratic Republic of the Congo",
+    "sample_en": "Democratic Republic of the Congo",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CF",
@@ -556,7 +856,17 @@
     "flag": "flags/CF.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q929",
-    "name_en": "Central African Republic"
+    "name_en": "Central African Republic",
+    "capital_en": "Bangui",
+    "cities_en": "",
+    "currency_en": "Central African CFA franc",
+    "language_en": "Sango, French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Central African Republic",
+    "sample_en": "Central African Republic",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CG",
@@ -574,7 +884,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q971",
-    "name_en": "Republic of the Congo"
+    "name_en": "Republic of the Congo",
+    "capital_en": "Brazzaville",
+    "cities_en": "",
+    "currency_en": "Central African CFA franc",
+    "language_en": "French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Republic of the Congo",
+    "sample_en": "Republic of the Congo",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CH",
@@ -592,7 +912,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q39",
-    "name_en": "Switzerland"
+    "name_en": "Switzerland",
+    "capital_en": "Bern",
+    "cities_en": "",
+    "currency_en": "Swiss franc",
+    "language_en": "German, Italian, Romansh, French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Switzerland",
+    "sample_en": "Switzerland",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CI",
@@ -610,7 +940,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1008",
-    "name_en": "Côte d’Ivoire"
+    "name_en": "Côte d’Ivoire",
+    "capital_en": "Yamoussoukro",
+    "cities_en": "",
+    "currency_en": "West African CFA franc",
+    "language_en": "French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Côte d’Ivoire",
+    "sample_en": "Côte d’Ivoire",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CL",
@@ -628,7 +968,17 @@
     "flag": "flags/CL.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q298",
-    "name_en": "Chile"
+    "name_en": "Chile",
+    "capital_en": "Santiago",
+    "cities_en": "Valparaíso, Concepción",
+    "currency_en": "Chilean peso",
+    "language_en": "Spanish (commonly used in administration)",
+    "industry_en": "Mining, Food",
+    "exports_en": "Copper, Lithium",
+    "imports_en": "Fuel, Vehicles",
+    "native_en": "Chile",
+    "sample_en": "Hello",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CM",
@@ -646,7 +996,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1009",
-    "name_en": "Cameroon"
+    "name_en": "Cameroon",
+    "capital_en": "Yaoundé",
+    "cities_en": "",
+    "currency_en": "Central African CFA franc",
+    "language_en": "English, French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Cameroon",
+    "sample_en": "Cameroon",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CN",
@@ -664,7 +1024,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q148",
-    "name_en": "China"
+    "name_en": "China",
+    "capital_en": "Beijing",
+    "cities_en": "",
+    "currency_en": "Renminbi",
+    "language_en": "Putonghua",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "China",
+    "sample_en": "China",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CO",
@@ -682,7 +1052,17 @@
     "flag": "flags/CO.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q739",
-    "name_en": "Colombia"
+    "name_en": "Colombia",
+    "capital_en": "Bogotá",
+    "cities_en": "Medellín, Cali",
+    "currency_en": "Colombian peso",
+    "language_en": "Spanish; indigenous languages in their regions",
+    "industry_en": "Oil, Agriculture",
+    "exports_en": "Oil, Coffee",
+    "imports_en": "Machinery, Fuel",
+    "native_en": "Colombia",
+    "sample_en": "Hello",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CR",
@@ -700,7 +1080,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q800",
-    "name_en": "Costa Rica"
+    "name_en": "Costa Rica",
+    "capital_en": "San José",
+    "cities_en": "",
+    "currency_en": "Costa Rican colón",
+    "language_en": "Spanish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Costa Rica",
+    "sample_en": "Costa Rica",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CU",
@@ -718,7 +1108,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q241",
-    "name_en": "Cuba"
+    "name_en": "Cuba",
+    "capital_en": "Havana",
+    "cities_en": "",
+    "currency_en": "Cuban peso",
+    "language_en": "Spanish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Cuba",
+    "sample_en": "Cuba",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CV",
@@ -736,7 +1136,17 @@
     "flag": "flags/CV.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1011",
-    "name_en": "Cabo Verde"
+    "name_en": "Cabo Verde",
+    "capital_en": "Praia",
+    "cities_en": "",
+    "currency_en": "Cape Verdean escudo",
+    "language_en": "Cape Verdean Creole, Portuguese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Cabo Verde",
+    "sample_en": "Cabo Verde",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CY",
@@ -754,7 +1164,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q229",
-    "name_en": "Cyprus"
+    "name_en": "Cyprus",
+    "capital_en": "Nicosia",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Turkish, Modern Greek",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Cyprus",
+    "sample_en": "Cyprus",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "CZ",
@@ -772,7 +1192,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q213",
-    "name_en": "Czechia"
+    "name_en": "Czechia",
+    "capital_en": "Prague",
+    "cities_en": "",
+    "currency_en": "Czech koruna",
+    "language_en": "Czech",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Czechia",
+    "sample_en": "Czechia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "DE",
@@ -790,7 +1220,17 @@
     "flag": "flags/DE.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q183",
-    "name_en": "Germany"
+    "name_en": "Germany",
+    "capital_en": "Berlin",
+    "cities_en": "Hamburg, Munich, Frankfurt",
+    "currency_en": "Euro",
+    "language_en": "German",
+    "industry_en": "Vehicles, Machinery",
+    "exports_en": "Vehicles, Pharmaceuticals",
+    "imports_en": "Energy, Electronics",
+    "native_en": "Germany",
+    "sample_en": "Good day",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "DJ",
@@ -808,7 +1248,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q977",
-    "name_en": "Djibouti"
+    "name_en": "Djibouti",
+    "capital_en": "Djibouti",
+    "cities_en": "",
+    "currency_en": "Djiboutian franc",
+    "language_en": "Arabic, French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Djibouti",
+    "sample_en": "Djibouti",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "DK",
@@ -826,7 +1276,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q35",
-    "name_en": "Denmark"
+    "name_en": "Denmark",
+    "capital_en": "Copenhagen",
+    "cities_en": "",
+    "currency_en": "Danish krone",
+    "language_en": "Danish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Denmark",
+    "sample_en": "Denmark",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "DM",
@@ -844,7 +1304,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q784",
-    "name_en": "Dominica"
+    "name_en": "Dominica",
+    "capital_en": "Roseau",
+    "cities_en": "",
+    "currency_en": "East Caribbean dollar",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Dominica",
+    "sample_en": "Dominica",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "DO",
@@ -862,7 +1332,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q786",
-    "name_en": "Dominican Republic"
+    "name_en": "Dominican Republic",
+    "capital_en": "Santo Domingo",
+    "cities_en": "",
+    "currency_en": "Dominican peso",
+    "language_en": "Spanish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Dominican Republic",
+    "sample_en": "Dominican Republic",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "DZ",
@@ -880,7 +1360,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q262",
-    "name_en": "Algeria"
+    "name_en": "Algeria",
+    "capital_en": "Algiers",
+    "cities_en": "",
+    "currency_en": "Algerian dinar",
+    "language_en": "Standard Algerian Berber, Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Algeria",
+    "sample_en": "Algeria",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "EC",
@@ -898,7 +1388,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q736",
-    "name_en": "Ecuador"
+    "name_en": "Ecuador",
+    "capital_en": "Quito",
+    "cities_en": "",
+    "currency_en": "US dollar",
+    "language_en": "Shuar, Spanish, Kichwa",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Ecuador",
+    "sample_en": "Ecuador",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "EE",
@@ -916,7 +1416,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q191",
-    "name_en": "Estonia"
+    "name_en": "Estonia",
+    "capital_en": "Tallinn",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Estonian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Estonia",
+    "sample_en": "Estonia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "EG",
@@ -934,7 +1444,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q79",
-    "name_en": "Egypt"
+    "name_en": "Egypt",
+    "capital_en": "Cairo",
+    "cities_en": "",
+    "currency_en": "Egyptian pound",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Egypt",
+    "sample_en": "Egypt",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "ER",
@@ -952,7 +1472,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q986",
-    "name_en": "Eritrea"
+    "name_en": "Eritrea",
+    "capital_en": "Asmara",
+    "cities_en": "",
+    "currency_en": "Eritrean nakfa",
+    "language_en": "English, Tigrinya, Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Eritrea",
+    "sample_en": "Eritrea",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "ES",
@@ -970,7 +1500,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q29",
-    "name_en": "Spain"
+    "name_en": "Spain",
+    "capital_en": "Madrid",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Spanish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Spain",
+    "sample_en": "Spain",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "ET",
@@ -988,7 +1528,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q115",
-    "name_en": "Ethiopia"
+    "name_en": "Ethiopia",
+    "capital_en": "Addis Ababa",
+    "cities_en": "",
+    "currency_en": "Ethiopian birr",
+    "language_en": "Amharic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Ethiopia",
+    "sample_en": "Ethiopia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "FI",
@@ -1006,7 +1556,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q33",
-    "name_en": "Finland"
+    "name_en": "Finland",
+    "capital_en": "Helsinki",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Swedish, Finnish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Finland",
+    "sample_en": "Finland",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "FJ",
@@ -1024,7 +1584,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q712",
-    "name_en": "Fiji"
+    "name_en": "Fiji",
+    "capital_en": "Suva",
+    "cities_en": "",
+    "currency_en": "Fijian dollar",
+    "language_en": "English, Fijian, Fiji Hindi",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Fiji",
+    "sample_en": "Fiji",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "FM",
@@ -1042,7 +1612,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q702",
-    "name_en": "Micronesia"
+    "name_en": "Micronesia",
+    "capital_en": "Palikir",
+    "cities_en": "",
+    "currency_en": "US dollar",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Micronesia",
+    "sample_en": "Micronesia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "FR",
@@ -1060,7 +1640,17 @@
     "flag": "flags/FR.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q142",
-    "name_en": "France"
+    "name_en": "France",
+    "capital_en": "Paris",
+    "cities_en": "Marseille, Lyon, Toulouse",
+    "currency_en": "Euro",
+    "language_en": "French",
+    "industry_en": "Aerospace, Vehicles",
+    "exports_en": "Aircraft, Pharmaceuticals",
+    "imports_en": "Energy, Machinery",
+    "native_en": "France",
+    "sample_en": "Hello",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "GA",
@@ -1078,7 +1668,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1000",
-    "name_en": "Gabon"
+    "name_en": "Gabon",
+    "capital_en": "Libreville",
+    "cities_en": "",
+    "currency_en": "Central African CFA franc",
+    "language_en": "French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Gabon",
+    "sample_en": "Gabon",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "GB",
@@ -1096,7 +1696,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q145",
-    "name_en": "United Kingdom"
+    "name_en": "United Kingdom",
+    "capital_en": "London",
+    "cities_en": "",
+    "currency_en": "Pound sterling",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "United Kingdom",
+    "sample_en": "United Kingdom",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "GD",
@@ -1114,7 +1724,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q769",
-    "name_en": "Grenada"
+    "name_en": "Grenada",
+    "capital_en": "Saint George's",
+    "cities_en": "",
+    "currency_en": "East Caribbean dollar",
+    "language_en": "Grenadian Creole English, English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Grenada",
+    "sample_en": "Grenada",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "GE",
@@ -1132,7 +1752,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q230",
-    "name_en": "Georgia"
+    "name_en": "Georgia",
+    "capital_en": "Tbilisi",
+    "cities_en": "",
+    "currency_en": "Georgian lari",
+    "language_en": "Georgian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Georgia",
+    "sample_en": "Georgia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "GH",
@@ -1150,7 +1780,17 @@
     "flag": "flags/GH.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q117",
-    "name_en": "Ghana"
+    "name_en": "Ghana",
+    "capital_en": "Accra",
+    "cities_en": "Kumasi, Tamale",
+    "currency_en": "Ghanaian cedi",
+    "language_en": "English",
+    "industry_en": "Mining, Oil",
+    "exports_en": "Gold, Cocoa",
+    "imports_en": "Fuel, Machinery",
+    "native_en": "Ghana",
+    "sample_en": "Hello",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "GM",
@@ -1168,7 +1808,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1005",
-    "name_en": "Gambia"
+    "name_en": "Gambia",
+    "capital_en": "Banjul",
+    "cities_en": "",
+    "currency_en": "Gambian dalasi",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Gambia",
+    "sample_en": "Gambia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "GN",
@@ -1186,7 +1836,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1006",
-    "name_en": "Guinea"
+    "name_en": "Guinea",
+    "capital_en": "Conakry",
+    "cities_en": "",
+    "currency_en": "Guinean franc",
+    "language_en": "languages of Guinea, French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Guinea",
+    "sample_en": "Guinea",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "GQ",
@@ -1204,7 +1864,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q983",
-    "name_en": "Equatorial Guinea"
+    "name_en": "Equatorial Guinea",
+    "capital_en": "Ciudad de la Paz",
+    "cities_en": "",
+    "currency_en": "Central African CFA franc",
+    "language_en": "Spanish, French, Portuguese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Equatorial Guinea",
+    "sample_en": "Equatorial Guinea",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "GR",
@@ -1222,7 +1892,17 @@
     "flag": "flags/GR.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q41",
-    "name_en": "Greece"
+    "name_en": "Greece",
+    "capital_en": "Athens",
+    "cities_en": "Thessaloniki, Patras, Larissa",
+    "currency_en": "Euro",
+    "language_en": "Greek",
+    "industry_en": "Tourism, Food, Refining",
+    "exports_en": "Petroleum products, Pharmaceuticals",
+    "imports_en": "Crude oil, Machinery",
+    "native_en": "Greece",
+    "sample_en": "Hello",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "GT",
@@ -1240,7 +1920,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q774",
-    "name_en": "Guatemala"
+    "name_en": "Guatemala",
+    "capital_en": "Guatemala City",
+    "cities_en": "",
+    "currency_en": "Guatemalan quetzal",
+    "language_en": "Spanish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Guatemala",
+    "sample_en": "Guatemala",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "GW",
@@ -1258,7 +1948,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1007",
-    "name_en": "Guinea-Bissau"
+    "name_en": "Guinea-Bissau",
+    "capital_en": "Bissau",
+    "cities_en": "",
+    "currency_en": "West African CFA franc",
+    "language_en": "Portuguese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Guinea-Bissau",
+    "sample_en": "Guinea-Bissau",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "GY",
@@ -1276,7 +1976,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q734",
-    "name_en": "Guyana"
+    "name_en": "Guyana",
+    "capital_en": "Georgetown",
+    "cities_en": "",
+    "currency_en": "Guyanese dollar",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Guyana",
+    "sample_en": "Guyana",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "HN",
@@ -1294,7 +2004,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q783",
-    "name_en": "Honduras"
+    "name_en": "Honduras",
+    "capital_en": "Tegucigalpa",
+    "cities_en": "",
+    "currency_en": "Honduran lempira",
+    "language_en": "Spanish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Honduras",
+    "sample_en": "Honduras",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "HR",
@@ -1312,7 +2032,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q224",
-    "name_en": "Croatia"
+    "name_en": "Croatia",
+    "capital_en": "Zagreb",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Croatian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Croatia",
+    "sample_en": "Croatia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "HT",
@@ -1330,7 +2060,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q790",
-    "name_en": "Haiti"
+    "name_en": "Haiti",
+    "capital_en": "Port-au-Prince",
+    "cities_en": "",
+    "currency_en": "Haitian gourde",
+    "language_en": "French, Haitian Creole",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Haiti",
+    "sample_en": "Haiti",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "HU",
@@ -1348,7 +2088,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q28",
-    "name_en": "Hungary"
+    "name_en": "Hungary",
+    "capital_en": "Budapest",
+    "cities_en": "",
+    "currency_en": "Hungarian forint",
+    "language_en": "Hungarian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Hungary",
+    "sample_en": "Hungary",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "ID",
@@ -1366,7 +2116,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q252",
-    "name_en": "Indonesia"
+    "name_en": "Indonesia",
+    "capital_en": "Jakarta",
+    "cities_en": "",
+    "currency_en": "Indonesian rupiah",
+    "language_en": "Indonesian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Indonesia",
+    "sample_en": "Indonesia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "IE",
@@ -1384,7 +2144,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q27",
-    "name_en": "Ireland"
+    "name_en": "Ireland",
+    "capital_en": "Dublin",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "English, Irish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Ireland",
+    "sample_en": "Ireland",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "IL",
@@ -1402,7 +2172,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q801",
-    "name_en": "Israel"
+    "name_en": "Israel",
+    "capital_en": "Jerusalem",
+    "cities_en": "",
+    "currency_en": "Israeli new shekel",
+    "language_en": "Hebrew",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Israel",
+    "sample_en": "Israel",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "IN",
@@ -1420,7 +2200,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q668",
-    "name_en": "India"
+    "name_en": "India",
+    "capital_en": "New Delhi",
+    "cities_en": "",
+    "currency_en": "Indian rupee",
+    "language_en": "English, Hindi",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "India",
+    "sample_en": "India",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "IQ",
@@ -1438,7 +2228,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q796",
-    "name_en": "Iraq"
+    "name_en": "Iraq",
+    "capital_en": "Baghdad",
+    "cities_en": "",
+    "currency_en": "Iraqi dinar",
+    "language_en": "Arabic, Kurdish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Iraq",
+    "sample_en": "Iraq",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "IR",
@@ -1456,7 +2256,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q794",
-    "name_en": "Iran"
+    "name_en": "Iran",
+    "capital_en": "Tehran",
+    "cities_en": "",
+    "currency_en": "Iranian rial",
+    "language_en": "Persian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Iran",
+    "sample_en": "Iran",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "IS",
@@ -1474,7 +2284,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q189",
-    "name_en": "Iceland"
+    "name_en": "Iceland",
+    "capital_en": "Reykjavík",
+    "cities_en": "",
+    "currency_en": "Icelandic króna",
+    "language_en": "Icelandic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Iceland",
+    "sample_en": "Iceland",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "IT",
@@ -1492,7 +2312,17 @@
     "flag": "flags/IT.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q38",
-    "name_en": "Italy"
+    "name_en": "Italy",
+    "capital_en": "Rome",
+    "cities_en": "Milan, Naples, Turin",
+    "currency_en": "Euro",
+    "language_en": "Italian",
+    "industry_en": "Machinery, Fashion",
+    "exports_en": "Machinery, Clothing",
+    "imports_en": "Energy, Vehicles",
+    "native_en": "Italy",
+    "sample_en": "Hello",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "JM",
@@ -1510,7 +2340,17 @@
     "flag": "flags/JM.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q766",
-    "name_en": "Jamaica"
+    "name_en": "Jamaica",
+    "capital_en": "Kingston",
+    "cities_en": "Montego Bay, Spanish Town",
+    "currency_en": "Jamaican dollar",
+    "language_en": "English",
+    "industry_en": "Tourism, Mining",
+    "exports_en": "Alumina, Bauxite",
+    "imports_en": "Fuel, Machinery",
+    "native_en": "Jamaica",
+    "sample_en": "Hello",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "JO",
@@ -1528,7 +2368,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q810",
-    "name_en": "Jordan"
+    "name_en": "Jordan",
+    "capital_en": "Amman",
+    "cities_en": "",
+    "currency_en": "Jordanian dinar",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Jordan",
+    "sample_en": "Jordan",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "JP",
@@ -1546,7 +2396,17 @@
     "flag": "flags/JP.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q17",
-    "name_en": "Japan"
+    "name_en": "Japan",
+    "capital_en": "Tokyo",
+    "cities_en": "Osaka, Yokohama, Nagoya",
+    "currency_en": "Japanese yen",
+    "language_en": "Japanese (commonly used in administration)",
+    "industry_en": "Vehicles, Robotics",
+    "exports_en": "Vehicles, Machinery",
+    "imports_en": "Fuel, Food",
+    "native_en": "Japan",
+    "sample_en": "Hello",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "KE",
@@ -1564,7 +2424,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q114",
-    "name_en": "Kenya"
+    "name_en": "Kenya",
+    "capital_en": "Nairobi",
+    "cities_en": "",
+    "currency_en": "Kenyan shilling",
+    "language_en": "English, Swahili",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Kenya",
+    "sample_en": "Kenya",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "KG",
@@ -1582,7 +2452,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q813",
-    "name_en": "Kyrgyzstan"
+    "name_en": "Kyrgyzstan",
+    "capital_en": "Bishkek",
+    "cities_en": "",
+    "currency_en": "Kyrgyzstani som",
+    "language_en": "Kyrgyz",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Kyrgyzstan",
+    "sample_en": "Kyrgyzstan",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "KH",
@@ -1600,7 +2480,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q424",
-    "name_en": "Cambodia"
+    "name_en": "Cambodia",
+    "capital_en": "Phnom Penh",
+    "cities_en": "",
+    "currency_en": "Cambodian riel",
+    "language_en": "Khmer",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Cambodia",
+    "sample_en": "Cambodia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "KI",
@@ -1618,7 +2508,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q710",
-    "name_en": "Kiribati"
+    "name_en": "Kiribati",
+    "capital_en": "South Tarawa",
+    "cities_en": "",
+    "currency_en": "Australian dollar, Kiribati dollar",
+    "language_en": "English, Gilbertese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Kiribati",
+    "sample_en": "Kiribati",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "KM",
@@ -1636,7 +2536,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q970",
-    "name_en": "Comoros"
+    "name_en": "Comoros",
+    "capital_en": "Moroni",
+    "cities_en": "",
+    "currency_en": "Comorian franc",
+    "language_en": "Arabic, French, Comorian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Comoros",
+    "sample_en": "Comoros",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "KN",
@@ -1654,7 +2564,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q763",
-    "name_en": "Saint Kitts and Nevis"
+    "name_en": "Saint Kitts and Nevis",
+    "capital_en": "Basseterre",
+    "cities_en": "",
+    "currency_en": "East Caribbean dollar",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Saint Kitts and Nevis",
+    "sample_en": "Saint Kitts and Nevis",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "KP",
@@ -1672,7 +2592,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q423",
-    "name_en": "North Korea"
+    "name_en": "North Korea",
+    "capital_en": "Pyongyang",
+    "cities_en": "",
+    "currency_en": "North Korean won",
+    "language_en": "North Korean standard language, Korean",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "North Korea",
+    "sample_en": "North Korea",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "KR",
@@ -1690,7 +2620,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q884",
-    "name_en": "South Korea"
+    "name_en": "South Korea",
+    "capital_en": "Seoul",
+    "cities_en": "",
+    "currency_en": "Mun, South Korean won",
+    "language_en": "Korean Sign Language, Korean",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "South Korea",
+    "sample_en": "South Korea",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "KW",
@@ -1708,7 +2648,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q817",
-    "name_en": "Kuwait"
+    "name_en": "Kuwait",
+    "capital_en": "Kuwait City",
+    "cities_en": "",
+    "currency_en": "Kuwaiti dinar",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Kuwait",
+    "sample_en": "Kuwait",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "KZ",
@@ -1726,7 +2676,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q232",
-    "name_en": "Kazakhstan"
+    "name_en": "Kazakhstan",
+    "capital_en": "Astana",
+    "cities_en": "",
+    "currency_en": "Kazakhstani tenge",
+    "language_en": "Russian, Kazakh",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Kazakhstan",
+    "sample_en": "Kazakhstan",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "LA",
@@ -1744,7 +2704,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q819",
-    "name_en": "Laos"
+    "name_en": "Laos",
+    "capital_en": "Vientiane",
+    "cities_en": "",
+    "currency_en": "Lao kip",
+    "language_en": "Lao",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Laos",
+    "sample_en": "Laos",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "LB",
@@ -1762,7 +2732,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q822",
-    "name_en": "Lebanon"
+    "name_en": "Lebanon",
+    "capital_en": "Beirut",
+    "cities_en": "",
+    "currency_en": "Lebanese pound",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Lebanon",
+    "sample_en": "Lebanon",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "LC",
@@ -1780,7 +2760,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q760",
-    "name_en": "Saint Lucia"
+    "name_en": "Saint Lucia",
+    "capital_en": "Castries",
+    "cities_en": "",
+    "currency_en": "East Caribbean dollar",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Saint Lucia",
+    "sample_en": "Saint Lucia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "LI",
@@ -1798,7 +2788,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q347",
-    "name_en": "Liechtenstein"
+    "name_en": "Liechtenstein",
+    "capital_en": "Vaduz",
+    "cities_en": "",
+    "currency_en": "Swiss franc",
+    "language_en": "German",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Liechtenstein",
+    "sample_en": "Liechtenstein",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "LK",
@@ -1816,7 +2816,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q854",
-    "name_en": "Sri Lanka"
+    "name_en": "Sri Lanka",
+    "capital_en": "Sri Jayawardenepura Kotte, Colombo",
+    "cities_en": "",
+    "currency_en": "Sri Lankan rupee",
+    "language_en": "Tamil, Sinhala",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Sri Lanka",
+    "sample_en": "Sri Lanka",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "LR",
@@ -1834,7 +2844,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1014",
-    "name_en": "Liberia"
+    "name_en": "Liberia",
+    "capital_en": "Monrovia",
+    "cities_en": "",
+    "currency_en": "Liberian dollar",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Liberia",
+    "sample_en": "Liberia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "LS",
@@ -1852,7 +2872,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1013",
-    "name_en": "Lesotho"
+    "name_en": "Lesotho",
+    "capital_en": "Maseru",
+    "cities_en": "",
+    "currency_en": "South African rand, Lesotho loti",
+    "language_en": "English, Sotho",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Lesotho",
+    "sample_en": "Lesotho",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "LT",
@@ -1870,7 +2900,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q37",
-    "name_en": "Lithuania"
+    "name_en": "Lithuania",
+    "capital_en": "Vilnius",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Lithuanian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Lithuania",
+    "sample_en": "Lithuania",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "LU",
@@ -1888,7 +2928,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q32",
-    "name_en": "Luxembourg"
+    "name_en": "Luxembourg",
+    "capital_en": "Luxembourg",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "German, French, Luxembourgish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Luxembourg",
+    "sample_en": "Luxembourg",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "LV",
@@ -1906,7 +2956,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q211",
-    "name_en": "Latvia"
+    "name_en": "Latvia",
+    "capital_en": "Riga",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Latvian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Latvia",
+    "sample_en": "Latvia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "LY",
@@ -1924,7 +2984,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1016",
-    "name_en": "Libya"
+    "name_en": "Libya",
+    "capital_en": "Tripoli",
+    "cities_en": "",
+    "currency_en": "Libyan dinar",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Libya",
+    "sample_en": "Libya",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MA",
@@ -1942,7 +3012,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1028",
-    "name_en": "Morocco"
+    "name_en": "Morocco",
+    "capital_en": "Rabat",
+    "cities_en": "",
+    "currency_en": "Moroccan dirham",
+    "language_en": "Standard Moroccan Tamazight, Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Morocco",
+    "sample_en": "Morocco",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MC",
@@ -1960,7 +3040,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q235",
-    "name_en": "Monaco"
+    "name_en": "Monaco",
+    "capital_en": "Monaco",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Monaco",
+    "sample_en": "Monaco",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MD",
@@ -1978,7 +3068,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q217",
-    "name_en": "Moldova"
+    "name_en": "Moldova",
+    "capital_en": "Chișinău",
+    "cities_en": "",
+    "currency_en": "Moldovan leu",
+    "language_en": "Romanian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Moldova",
+    "sample_en": "Moldova",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "ME",
@@ -1996,7 +3096,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q236",
-    "name_en": "Montenegro"
+    "name_en": "Montenegro",
+    "capital_en": "Podgorica",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Montenegrin",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Montenegro",
+    "sample_en": "Montenegro",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MG",
@@ -2014,7 +3124,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1019",
-    "name_en": "Madagascar"
+    "name_en": "Madagascar",
+    "capital_en": "Antananarivo",
+    "cities_en": "",
+    "currency_en": "Malagasy ariary",
+    "language_en": "French, Malagasy",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Madagascar",
+    "sample_en": "Madagascar",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MH",
@@ -2032,7 +3152,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q709",
-    "name_en": "Marshall Islands"
+    "name_en": "Marshall Islands",
+    "capital_en": "Majuro",
+    "cities_en": "",
+    "currency_en": "SOV, US dollar",
+    "language_en": "English, Marshallese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Marshall Islands",
+    "sample_en": "Marshall Islands",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MK",
@@ -2050,7 +3180,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q221",
-    "name_en": "North Macedonia"
+    "name_en": "North Macedonia",
+    "capital_en": "Skopje",
+    "cities_en": "",
+    "currency_en": "Macedonian denar",
+    "language_en": "Albanian, Macedonian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "North Macedonia",
+    "sample_en": "North Macedonia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "ML",
@@ -2068,7 +3208,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q912",
-    "name_en": "Mali"
+    "name_en": "Mali",
+    "capital_en": "Bamako",
+    "cities_en": "",
+    "currency_en": "West African CFA franc",
+    "language_en": "Bobo, Bozo, Kassonke, Maninka, Minyanka, Senufo, Soninke, Tamasheq, Bambara, Fula, Dogon languages, Songhay languages, Hassaniya Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Mali",
+    "sample_en": "Mali",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MM",
@@ -2086,7 +3236,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q836",
-    "name_en": "Myanmar"
+    "name_en": "Myanmar",
+    "capital_en": "Naypyidaw",
+    "cities_en": "",
+    "currency_en": "Myanmar kyat",
+    "language_en": "Burmese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Myanmar",
+    "sample_en": "Myanmar",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MN",
@@ -2104,7 +3264,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q711",
-    "name_en": "Mongolia"
+    "name_en": "Mongolia",
+    "capital_en": "Ulaanbaatar",
+    "cities_en": "",
+    "currency_en": "Mongolian tögrög",
+    "language_en": "Mongolian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Mongolia",
+    "sample_en": "Mongolia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MR",
@@ -2122,7 +3292,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1025",
-    "name_en": "Mauritania"
+    "name_en": "Mauritania",
+    "capital_en": "Nouakchott",
+    "cities_en": "",
+    "currency_en": "Mauritanian ouguiya",
+    "language_en": "Arabic, French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Mauritania",
+    "sample_en": "Mauritania",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MT",
@@ -2140,7 +3320,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q233",
-    "name_en": "Malta"
+    "name_en": "Malta",
+    "capital_en": "Valletta",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "English, Maltese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Malta",
+    "sample_en": "Malta",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MU",
@@ -2158,7 +3348,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1027",
-    "name_en": "Mauritius"
+    "name_en": "Mauritius",
+    "capital_en": "Port Louis",
+    "cities_en": "",
+    "currency_en": "Mauritian rupee",
+    "language_en": "English, French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Mauritius",
+    "sample_en": "Mauritius",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MV",
@@ -2176,7 +3376,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q826",
-    "name_en": "Maldives"
+    "name_en": "Maldives",
+    "capital_en": "Malé",
+    "cities_en": "",
+    "currency_en": "Maldivian rufiyaa",
+    "language_en": "Dhivehi",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Maldives",
+    "sample_en": "Maldives",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MW",
@@ -2194,7 +3404,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1020",
-    "name_en": "Malawi"
+    "name_en": "Malawi",
+    "capital_en": "Lilongwe",
+    "cities_en": "",
+    "currency_en": "Malawian kwacha",
+    "language_en": "Tumbuka, English, Chewa",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Malawi",
+    "sample_en": "Malawi",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MX",
@@ -2212,7 +3432,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q96",
-    "name_en": "Mexico"
+    "name_en": "Mexico",
+    "capital_en": "Mexico City",
+    "cities_en": "",
+    "currency_en": "Mexican peso",
+    "language_en": "Spanish, Yucatec Maya, Nahuatl",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Mexico",
+    "sample_en": "Mexico",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MY",
@@ -2230,7 +3460,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q833",
-    "name_en": "Malaysia"
+    "name_en": "Malaysia",
+    "capital_en": "Kuala Lumpur",
+    "cities_en": "",
+    "currency_en": "Malaysian ringgit",
+    "language_en": "Malay",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Malaysia",
+    "sample_en": "Malaysia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "MZ",
@@ -2248,7 +3488,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1029",
-    "name_en": "Mozambique"
+    "name_en": "Mozambique",
+    "capital_en": "Maputo",
+    "cities_en": "",
+    "currency_en": "Mozambican metical",
+    "language_en": "Portuguese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Mozambique",
+    "sample_en": "Mozambique",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "NA",
@@ -2266,7 +3516,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1030",
-    "name_en": "Namibia"
+    "name_en": "Namibia",
+    "capital_en": "Windhoek",
+    "cities_en": "",
+    "currency_en": "Namibian dollar, South African rand",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Namibia",
+    "sample_en": "Namibia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "NE",
@@ -2284,7 +3544,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1032",
-    "name_en": "Niger"
+    "name_en": "Niger",
+    "capital_en": "Niamey",
+    "cities_en": "",
+    "currency_en": "West African CFA franc",
+    "language_en": "Hausa",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Niger",
+    "sample_en": "Niger",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "NG",
@@ -2302,7 +3572,17 @@
     "flag": "flags/NG.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q1033",
-    "name_en": "Nigeria"
+    "name_en": "Nigeria",
+    "capital_en": "Abuja",
+    "cities_en": "Lagos, Kano, Ibadan",
+    "currency_en": "Nigerian naira",
+    "language_en": "English",
+    "industry_en": "Oil, Agriculture",
+    "exports_en": "Oil, Gas",
+    "imports_en": "Fuel, Machinery",
+    "native_en": "Nigeria",
+    "sample_en": "Hello",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "NI",
@@ -2320,7 +3600,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q811",
-    "name_en": "Nicaragua"
+    "name_en": "Nicaragua",
+    "capital_en": "Managua",
+    "cities_en": "",
+    "currency_en": "Nicaraguan córdoba",
+    "language_en": "Spanish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Nicaragua",
+    "sample_en": "Nicaragua",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "NL",
@@ -2338,7 +3628,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q29999",
-    "name_en": "Netherlands"
+    "name_en": "Netherlands",
+    "capital_en": "Amsterdam",
+    "cities_en": "",
+    "currency_en": "Aruban florin, US dollar, Caribbean guilder, Euro",
+    "language_en": "Dutch",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Netherlands",
+    "sample_en": "Netherlands",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "NO",
@@ -2356,7 +3656,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q20",
-    "name_en": "Norway"
+    "name_en": "Norway",
+    "capital_en": "Oslo",
+    "cities_en": "",
+    "currency_en": "Norwegian krone",
+    "language_en": "Bokmål, Norwegian, Sámi languages, Nynorsk",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Norway",
+    "sample_en": "Norway",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "NP",
@@ -2374,7 +3684,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q837",
-    "name_en": "Nepal"
+    "name_en": "Nepal",
+    "capital_en": "Kathmandu",
+    "cities_en": "",
+    "currency_en": "Nepalese rupee",
+    "language_en": "Nepali",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Nepal",
+    "sample_en": "Nepal",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "NR",
@@ -2392,7 +3712,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q697",
-    "name_en": "Nauru"
+    "name_en": "Nauru",
+    "capital_en": "Yaren",
+    "cities_en": "",
+    "currency_en": "Australian dollar",
+    "language_en": "English, Nauruan",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Nauru",
+    "sample_en": "Nauru",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "NZ",
@@ -2410,7 +3740,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q664",
-    "name_en": "New Zealand"
+    "name_en": "New Zealand",
+    "capital_en": "Wellington",
+    "cities_en": "",
+    "currency_en": "New Zealand dollar",
+    "language_en": "New Zealand Sign Language, English, Māori",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "New Zealand",
+    "sample_en": "New Zealand",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "OM",
@@ -2428,7 +3768,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q842",
-    "name_en": "Oman"
+    "name_en": "Oman",
+    "capital_en": "Muscat",
+    "cities_en": "",
+    "currency_en": "Omani rial",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Oman",
+    "sample_en": "Oman",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "PA",
@@ -2446,7 +3796,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q804",
-    "name_en": "Panama"
+    "name_en": "Panama",
+    "capital_en": "Panama City",
+    "cities_en": "",
+    "currency_en": "Panamanian balboa, US dollar",
+    "language_en": "Spanish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Panama",
+    "sample_en": "Panama",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "PE",
@@ -2464,7 +3824,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q419",
-    "name_en": "Peru"
+    "name_en": "Peru",
+    "capital_en": "Lima",
+    "cities_en": "",
+    "currency_en": "Peruvian sol",
+    "language_en": "Aymara, Spanish, Quechua",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Peru",
+    "sample_en": "Peru",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "PG",
@@ -2482,7 +3852,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q691",
-    "name_en": "Papua New Guinea"
+    "name_en": "Papua New Guinea",
+    "capital_en": "Port Moresby",
+    "cities_en": "",
+    "currency_en": "Papua New Guinean kina",
+    "language_en": "Papua New Guinean Sign Language, English, Tok Pisin, Hiri Motu",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Papua New Guinea",
+    "sample_en": "Papua New Guinea",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "PH",
@@ -2500,7 +3880,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q928",
-    "name_en": "Philippines"
+    "name_en": "Philippines",
+    "capital_en": "Manila",
+    "cities_en": "",
+    "currency_en": "Philippine peso",
+    "language_en": "Taglish, English, Filipino",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Philippines",
+    "sample_en": "Philippines",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "PK",
@@ -2518,7 +3908,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q843",
-    "name_en": "Pakistan"
+    "name_en": "Pakistan",
+    "capital_en": "Islamabad",
+    "cities_en": "",
+    "currency_en": "Pakistani rupee",
+    "language_en": "Urdu, English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Pakistan",
+    "sample_en": "Pakistan",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "PL",
@@ -2536,7 +3936,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q36",
-    "name_en": "Poland"
+    "name_en": "Poland",
+    "capital_en": "Warsaw",
+    "cities_en": "",
+    "currency_en": "Polish złoty",
+    "language_en": "Polish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Poland",
+    "sample_en": "Poland",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "PS",
@@ -2554,7 +3964,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q219060",
-    "name_en": "Palestine"
+    "name_en": "Palestine",
+    "capital_en": "East Jerusalem, Ramallah",
+    "cities_en": "",
+    "currency_en": "Israeli new shekel",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Palestine",
+    "sample_en": "Palestine",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "PT",
@@ -2572,7 +3992,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q45",
-    "name_en": "Portugal"
+    "name_en": "Portugal",
+    "capital_en": "Lisbon",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Portuguese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Portugal",
+    "sample_en": "Portugal",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "PW",
@@ -2590,7 +4020,17 @@
     "flag": "flags/PW.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q695",
-    "name_en": "Palau"
+    "name_en": "Palau",
+    "capital_en": "Ngerulmud",
+    "cities_en": "Koror, Airai",
+    "currency_en": "US dollar",
+    "language_en": "Palauan, English",
+    "industry_en": "Tourism, Fishing",
+    "exports_en": "Fish",
+    "imports_en": "Fuel, Food",
+    "native_en": "Palau",
+    "sample_en": "Hello",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "PY",
@@ -2608,7 +4048,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q733",
-    "name_en": "Paraguay"
+    "name_en": "Paraguay",
+    "capital_en": "Asunción",
+    "cities_en": "",
+    "currency_en": "Paraguayan guaraní",
+    "language_en": "Spanish, Guarani",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Paraguay",
+    "sample_en": "Paraguay",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "QA",
@@ -2626,7 +4076,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q846",
-    "name_en": "Qatar"
+    "name_en": "Qatar",
+    "capital_en": "Doha",
+    "cities_en": "",
+    "currency_en": "Qatari riyal",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "",
+    "sample_en": "",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "RO",
@@ -2644,7 +4104,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q218",
-    "name_en": "Romania"
+    "name_en": "Romania",
+    "capital_en": "Bucharest",
+    "cities_en": "",
+    "currency_en": "Romanian leu",
+    "language_en": "Romanian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Romania",
+    "sample_en": "Romania",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "RS",
@@ -2662,7 +4132,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q403",
-    "name_en": "Serbia"
+    "name_en": "Serbia",
+    "capital_en": "Belgrade",
+    "cities_en": "",
+    "currency_en": "Serbian dinar",
+    "language_en": "Serbian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Serbia",
+    "sample_en": "Serbia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "RU",
@@ -2680,7 +4160,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q159",
-    "name_en": "Russia"
+    "name_en": "Russia",
+    "capital_en": "Moscow",
+    "cities_en": "",
+    "currency_en": "Russian ruble",
+    "language_en": "Russian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Russia",
+    "sample_en": "Russia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "RW",
@@ -2698,7 +4188,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1037",
-    "name_en": "Rwanda"
+    "name_en": "Rwanda",
+    "capital_en": "Kigali",
+    "cities_en": "",
+    "currency_en": "Rwandan franc",
+    "language_en": "English, Kinyarwanda, Swahili, French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Rwanda",
+    "sample_en": "Rwanda",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SA",
@@ -2716,7 +4216,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q851",
-    "name_en": "Saudi Arabia"
+    "name_en": "Saudi Arabia",
+    "capital_en": "Riyadh",
+    "cities_en": "",
+    "currency_en": "Saudi riyal",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Saudi Arabia",
+    "sample_en": "Saudi Arabia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SB",
@@ -2734,7 +4244,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q685",
-    "name_en": "Solomon Islands"
+    "name_en": "Solomon Islands",
+    "capital_en": "Honiara",
+    "cities_en": "",
+    "currency_en": "Solomon Islands dollar",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Solomon Islands",
+    "sample_en": "Solomon Islands",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SC",
@@ -2752,7 +4272,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1042",
-    "name_en": "Seychelles"
+    "name_en": "Seychelles",
+    "capital_en": "Victoria",
+    "cities_en": "",
+    "currency_en": "Seychellois rupee",
+    "language_en": "English, French, Seychellois Creole",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Seychelles",
+    "sample_en": "Seychelles",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SD",
@@ -2770,7 +4300,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1049",
-    "name_en": "Sudan"
+    "name_en": "Sudan",
+    "capital_en": "Khartoum",
+    "cities_en": "",
+    "currency_en": "Sudanese pound",
+    "language_en": "English, Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Sudan",
+    "sample_en": "Sudan",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SE",
@@ -2788,7 +4328,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q34",
-    "name_en": "Sweden"
+    "name_en": "Sweden",
+    "capital_en": "Stockholm",
+    "cities_en": "",
+    "currency_en": "Swedish krona",
+    "language_en": "Swedish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Sweden",
+    "sample_en": "Sweden",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SG",
@@ -2806,7 +4356,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q334",
-    "name_en": "Singapore"
+    "name_en": "Singapore",
+    "capital_en": "Singapore",
+    "cities_en": "",
+    "currency_en": "Singapore dollar",
+    "language_en": "English, Tamil, Malay, Standard Chinese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Singapore",
+    "sample_en": "Singapore",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SI",
@@ -2824,7 +4384,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q215",
-    "name_en": "Slovenia"
+    "name_en": "Slovenia",
+    "capital_en": "Ljubljana",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Slovenian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Slovenia",
+    "sample_en": "Slovenia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SK",
@@ -2842,7 +4412,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q214",
-    "name_en": "Slovakia"
+    "name_en": "Slovakia",
+    "capital_en": "Bratislava",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Slovak",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Slovakia",
+    "sample_en": "Slovakia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SL",
@@ -2860,7 +4440,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1044",
-    "name_en": "Sierra Leone"
+    "name_en": "Sierra Leone",
+    "capital_en": "Freetown",
+    "cities_en": "",
+    "currency_en": "Sierra Leonean leone",
+    "language_en": "English, Krio",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Sierra Leone",
+    "sample_en": "Sierra Leone",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SM",
@@ -2878,7 +4468,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q238",
-    "name_en": "San Marino"
+    "name_en": "San Marino",
+    "capital_en": "San Marino",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Italian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "San Marino",
+    "sample_en": "San Marino",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SN",
@@ -2896,7 +4496,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1041",
-    "name_en": "Senegal"
+    "name_en": "Senegal",
+    "capital_en": "Dakar",
+    "cities_en": "",
+    "currency_en": "West African CFA franc",
+    "language_en": "Badyara, Balanta, French, Wolof",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Senegal",
+    "sample_en": "Senegal",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SO",
@@ -2914,7 +4524,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1045",
-    "name_en": "Somalia"
+    "name_en": "Somalia",
+    "capital_en": "Mogadishu",
+    "cities_en": "",
+    "currency_en": "Somali shilling",
+    "language_en": "Somali, Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Somalia",
+    "sample_en": "Somalia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SR",
@@ -2932,7 +4552,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q730",
-    "name_en": "Suriname"
+    "name_en": "Suriname",
+    "capital_en": "Paramaribo",
+    "cities_en": "",
+    "currency_en": "Surinamese dollar",
+    "language_en": "Dutch",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Suriname",
+    "sample_en": "Suriname",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SS",
@@ -2950,7 +4580,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q958",
-    "name_en": "South Sudan"
+    "name_en": "South Sudan",
+    "capital_en": "Juba",
+    "cities_en": "",
+    "currency_en": "South Sudanese pound",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "South Sudan",
+    "sample_en": "South Sudan",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "ST",
@@ -2968,7 +4608,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1039",
-    "name_en": "São Tomé and Príncipe"
+    "name_en": "São Tomé and Príncipe",
+    "capital_en": "São Tomé",
+    "cities_en": "",
+    "currency_en": "São Tomé and Príncipe dobra",
+    "language_en": "Portuguese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "São Tomé and Príncipe",
+    "sample_en": "São Tomé and Príncipe",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SV",
@@ -2986,7 +4636,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q792",
-    "name_en": "El Salvador"
+    "name_en": "El Salvador",
+    "capital_en": "San Salvador",
+    "cities_en": "",
+    "currency_en": "Bitcoin, US dollar",
+    "language_en": "Spanish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "El Salvador",
+    "sample_en": "El Salvador",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SY",
@@ -3004,7 +4664,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q858",
-    "name_en": "Syria"
+    "name_en": "Syria",
+    "capital_en": "Damascus",
+    "cities_en": "",
+    "currency_en": "Syrian pound",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Syria",
+    "sample_en": "Syria",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "SZ",
@@ -3022,7 +4692,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1050",
-    "name_en": "Eswatini"
+    "name_en": "Eswatini",
+    "capital_en": "Lobamba, Mbabane",
+    "cities_en": "",
+    "currency_en": "Swazi lilangeni",
+    "language_en": "English, Swazi",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Eswatini",
+    "sample_en": "Eswatini",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "TD",
@@ -3040,7 +4720,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q657",
-    "name_en": "Chad"
+    "name_en": "Chad",
+    "capital_en": "N'Djamena",
+    "cities_en": "",
+    "currency_en": "Central African CFA franc",
+    "language_en": "Arabic, French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Chad",
+    "sample_en": "Chad",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "TG",
@@ -3058,7 +4748,17 @@
     "flag": "flags/TG.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q945",
-    "name_en": "Togo"
+    "name_en": "Togo",
+    "capital_en": "Lomé",
+    "cities_en": "",
+    "currency_en": "West African CFA franc",
+    "language_en": "French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Togo",
+    "sample_en": "Togo",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "TH",
@@ -3076,7 +4776,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q869",
-    "name_en": "Thailand"
+    "name_en": "Thailand",
+    "capital_en": "Bangkok",
+    "cities_en": "",
+    "currency_en": "Thai baht",
+    "language_en": "Thai",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Thailand",
+    "sample_en": "Thailand",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "TJ",
@@ -3094,7 +4804,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q863",
-    "name_en": "Tajikistan"
+    "name_en": "Tajikistan",
+    "capital_en": "Dushanbe",
+    "cities_en": "",
+    "currency_en": "Tajikistani somoni",
+    "language_en": "Tajik",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Tajikistan",
+    "sample_en": "Tajikistan",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "TL",
@@ -3112,7 +4832,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q574",
-    "name_en": "Timor-Leste"
+    "name_en": "Timor-Leste",
+    "capital_en": "Dili",
+    "cities_en": "",
+    "currency_en": "US dollar, East Timor centavo coins",
+    "language_en": "Tetum, Portuguese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Timor-Leste",
+    "sample_en": "Timor-Leste",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "TM",
@@ -3130,7 +4860,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q874",
-    "name_en": "Turkmenistan"
+    "name_en": "Turkmenistan",
+    "capital_en": "Ashgabat",
+    "cities_en": "",
+    "currency_en": "Turkmenistani manat",
+    "language_en": "Turkmen",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Turkmenistan",
+    "sample_en": "Turkmenistan",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "TN",
@@ -3148,7 +4888,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q948",
-    "name_en": "Tunisia"
+    "name_en": "Tunisia",
+    "capital_en": "Tunis",
+    "cities_en": "",
+    "currency_en": "Tunisian dinar",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Tunisia",
+    "sample_en": "Tunisia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "TO",
@@ -3166,7 +4916,17 @@
     "flag": "flags/TO.svg",
     "review": "original seed; review pending",
     "source": "https://www.wikidata.org/entity/Q678",
-    "name_en": "Tonga"
+    "name_en": "Tonga",
+    "capital_en": "Nukuʻalofa",
+    "cities_en": "Neiafu, Pangai",
+    "currency_en": "Tongan paʻanga",
+    "language_en": "Tongan, English",
+    "industry_en": "Agriculture, Fishing",
+    "exports_en": "Fish, Agricultural products",
+    "imports_en": "Fuel, Food",
+    "native_en": "Tonga",
+    "sample_en": "Hello",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "TR",
@@ -3184,7 +4944,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q43",
-    "name_en": "Türkiye"
+    "name_en": "Türkiye",
+    "capital_en": "Ankara",
+    "cities_en": "",
+    "currency_en": "Turkish lira",
+    "language_en": "Turkish",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Türkiye",
+    "sample_en": "Türkiye",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "TT",
@@ -3202,7 +4972,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q754",
-    "name_en": "Trinidad and Tobago"
+    "name_en": "Trinidad and Tobago",
+    "capital_en": "Port of Spain",
+    "cities_en": "",
+    "currency_en": "Trinidad and Tobago dollar",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Trinidad and Tobago",
+    "sample_en": "Trinidad and Tobago",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "TV",
@@ -3220,7 +5000,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q672",
-    "name_en": "Tuvalu"
+    "name_en": "Tuvalu",
+    "capital_en": "Funafuti",
+    "cities_en": "",
+    "currency_en": "Australian dollar, Tuvaluan dollar",
+    "language_en": "English, Tuvaluan",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "",
+    "sample_en": "",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "TZ",
@@ -3238,7 +5028,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q924",
-    "name_en": "Tanzania"
+    "name_en": "Tanzania",
+    "capital_en": "Dodoma",
+    "cities_en": "",
+    "currency_en": "Tanzanian shilling",
+    "language_en": "English, Swahili",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Tanzania",
+    "sample_en": "Tanzania",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "UA",
@@ -3256,7 +5056,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q212",
-    "name_en": "Ukraine"
+    "name_en": "Ukraine",
+    "capital_en": "Kyiv",
+    "cities_en": "",
+    "currency_en": "Ukrainian hryvnia",
+    "language_en": "Ukrainian",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Ukraine",
+    "sample_en": "Ukraine",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "UG",
@@ -3274,7 +5084,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q1036",
-    "name_en": "Uganda"
+    "name_en": "Uganda",
+    "capital_en": "Kampala",
+    "cities_en": "",
+    "currency_en": "Ugandan shilling",
+    "language_en": "English, Swahili",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Uganda",
+    "sample_en": "Uganda",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "US",
@@ -3292,7 +5112,17 @@
     "flag": "flags/US.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q30",
-    "name_en": "United States"
+    "name_en": "United States",
+    "capital_en": "Washington, D.C.",
+    "cities_en": "",
+    "currency_en": "US dollar",
+    "language_en": "Carolinian, Spanish, Samoan, Hawaiian, Chamorro",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "United States",
+    "sample_en": "United States",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "UY",
@@ -3310,7 +5140,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q77",
-    "name_en": "Uruguay"
+    "name_en": "Uruguay",
+    "capital_en": "Montevideo",
+    "cities_en": "",
+    "currency_en": "Uruguayan peso",
+    "language_en": "",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Uruguay",
+    "sample_en": "Uruguay",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "UZ",
@@ -3328,7 +5168,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q265",
-    "name_en": "Uzbekistan"
+    "name_en": "Uzbekistan",
+    "capital_en": "Tashkent",
+    "cities_en": "",
+    "currency_en": "Uzbekistani soʻm",
+    "language_en": "Uzbek",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Uzbekistan",
+    "sample_en": "Uzbekistan",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "VA",
@@ -3346,7 +5196,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q237",
-    "name_en": "Vatican City"
+    "name_en": "Vatican City",
+    "capital_en": "Vatican City",
+    "cities_en": "",
+    "currency_en": "Euro",
+    "language_en": "Italian, Latin",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Vatican City",
+    "sample_en": "Vatican City",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "VC",
@@ -3364,7 +5224,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q757",
-    "name_en": "Saint Vincent and the Grenadines"
+    "name_en": "Saint Vincent and the Grenadines",
+    "capital_en": "Kingstown",
+    "cities_en": "",
+    "currency_en": "East Caribbean dollar",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Saint Vincent and the Grenadines",
+    "sample_en": "Saint Vincent and the Grenadines",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "VE",
@@ -3382,7 +5252,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q717",
-    "name_en": "Venezuela"
+    "name_en": "Venezuela",
+    "capital_en": "Caracas",
+    "cities_en": "",
+    "currency_en": "sovereign bolivar",
+    "language_en": "Spanish, Venezuelan Sign Language",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Venezuela",
+    "sample_en": "Venezuela",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "VN",
@@ -3400,7 +5280,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q881",
-    "name_en": "Vietnam"
+    "name_en": "Vietnam",
+    "capital_en": "Hanoi",
+    "cities_en": "",
+    "currency_en": "Vietnamese đồng",
+    "language_en": "Vietnamese",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Vietnam",
+    "sample_en": "Vietnam",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "VU",
@@ -3418,7 +5308,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q686",
-    "name_en": "Vanuatu"
+    "name_en": "Vanuatu",
+    "capital_en": "Port Vila",
+    "cities_en": "",
+    "currency_en": "Vanuatu vatu",
+    "language_en": "English, Bislama, French",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Vanuatu",
+    "sample_en": "Vanuatu",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "WS",
@@ -3436,7 +5336,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q683",
-    "name_en": "Samoa"
+    "name_en": "Samoa",
+    "capital_en": "Apia",
+    "cities_en": "",
+    "currency_en": "Samoan tālā",
+    "language_en": "English, Samoan",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Samoa",
+    "sample_en": "Samoa",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "YE",
@@ -3454,7 +5364,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q805",
-    "name_en": "Yemen"
+    "name_en": "Yemen",
+    "capital_en": "Sanaa, Aden",
+    "cities_en": "",
+    "currency_en": "Yemeni rial",
+    "language_en": "Arabic",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Yemen",
+    "sample_en": "Yemen",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "ZA",
@@ -3472,7 +5392,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q258",
-    "name_en": "South Africa"
+    "name_en": "South Africa",
+    "capital_en": "Bloemfontein, Pretoria, Cape Town",
+    "cities_en": "",
+    "currency_en": "South African rand",
+    "language_en": "Afrikaans, South African Sign Language, Southern Ndebele, English, Tswana, Xhosa, Zulu, Swazi, Sotho, Northern Sotho, Tsonga, Venda",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "South Africa",
+    "sample_en": "South Africa",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "ZM",
@@ -3490,7 +5420,17 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q953",
-    "name_en": "Zambia"
+    "name_en": "Zambia",
+    "capital_en": "Lusaka",
+    "cities_en": "",
+    "currency_en": "Zambian kwacha",
+    "language_en": "English",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Zambia",
+    "sample_en": "Zambia",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   },
   {
     "code": "ZW",
@@ -3508,6 +5448,16 @@
     "flag": null,
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q954",
-    "name_en": "Zimbabwe"
+    "name_en": "Zimbabwe",
+    "capital_en": "Harare",
+    "cities_en": "",
+    "currency_en": "Zimbabwe ZiG, US dollar, Australian dollar, Zimbabwean dollar, South African rand, Renminbi, Indian rupee, Pound sterling, Japanese yen, Euro",
+    "language_en": "Barwe, Kalanga, Nambya, Ndau, Tonga, Zimbabwe Sign Language, Northern Ndebele, English, Tswana, Xhosa, Sotho, Tsonga, Shona, Venda, Chewa, Khoisan languages",
+    "industry_en": "",
+    "exports_en": "",
+    "imports_en": "",
+    "native_en": "Zimbabwe",
+    "sample_en": "Zimbabwe",
+    "translation_review": "English rendering of existing draft; factual review still pending"
   }
 ]

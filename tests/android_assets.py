@@ -1,7 +1,7 @@
 import json,sys,zipfile,mimetypes
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.0.2.apk')
+apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.1.0.apk')
 with zipfile.ZipFile(apk) as z:
     names=set(z.namelist()); assert 'classes.dex' in names and 'AndroidManifest.xml' in names
     base='assets/game/'
@@ -27,6 +27,9 @@ with zipfile.ZipFile(apk) as z:
             context=b.new_context(viewport={'width':width,'height':850},reduced_motion='reduce')
             page=context.new_page();page.route('**/*',handle);page.goto(host)
             page.locator('.picture').wait_for()
+            assert page.locator('.atlas-region').count()==7
+            page.locator('.atlas-legend button[data-continent="Asia"]').click()
+            assert page.locator('#atlas-en').inner_text()=='Asia'
             assert '۱۹۵' in page.locator('.counter').inner_text()
             page.locator('.flip-button').click()
             assert page.locator('.facts-table').count()==1
@@ -39,9 +42,9 @@ with zipfile.ZipFile(apk) as z:
             page.locator('.quiz-side-arrow.next').click()
             assert page.locator('.quiz-swap-button').get_attribute('aria-pressed')=='true'
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
-            assert page.locator('footer').inner_text().find('1.0.2')>=0
+            assert page.locator('footer').inner_text().find('1.1.0')>=0
             page.locator('#about-open').click()
-            page.wait_for_function("document.querySelector('#about-details').textContent.includes('1.0.2')")
+            page.wait_for_function("document.querySelector('#about-details').textContent.includes('1.1.0')")
             assert 'ir.masirad.flags' in page.locator('#about-details').inner_text()
             page.locator('#about-close').click()
             assert page.locator('.options .name-en').count()==4

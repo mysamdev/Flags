@@ -51,3 +51,34 @@
 .about-dialog::backdrop{background:#10202cb8}.about-head{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:-20px;background:var(--surface);padding:10px 0;z-index:1}.about-head h2{margin:0}.about-head small{color:var(--muted)}.about-head button{font-size:24px;padding:4px 16px}
 .about-details{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);border:1px solid var(--line);border-radius:12px;overflow:hidden}.about-details dt,.about-details dd{margin:0;padding:9px 10px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.about-details dt{background:var(--soft);font-weight:bold}.about-details dd{text-align:left}.about-details dd:last-child,.about-details dt:nth-last-child(2){border-bottom:0}
 @media(max-width:390px){.about-dialog{padding:12px}.about-head{top:-12px}.about-details dt,.about-details dd{padding:7px 5px;font-size:13px}}
+
+/* Interactive offline continent atlas */
+.atlas{margin:0 0 16px;padding:clamp(12px,2vw,20px)}
+.atlas-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
+.atlas-heading h2{margin:0;font-size:clamp(19px,2.4vw,25px)}
+.atlas-heading h2 bdi{font-size:.65em;color:var(--muted);margin-inline-start:8px}
+.atlas-heading p{margin:0;font-size:13px;color:var(--muted)}
+.atlas-stage{position:relative;background:var(--soft);border:1px solid var(--line);border-radius:16px;margin:12px 0;overflow:hidden}
+.atlas-map{display:block;width:100%;height:auto;max-height:300px;direction:ltr}
+.atlas-region{fill:#7898a3;stroke:var(--soft);stroke-width:.7;cursor:pointer;transition:fill .18s ease;outline:none}
+.atlas-region.is-active{fill:var(--accent);stroke:var(--surface);stroke-width:1}
+.atlas-region:focus-visible{stroke:#e8ad29;stroke-width:2}
+.atlas-tooltip{position:absolute;top:10px;left:10px;pointer-events:none;display:flex;flex-direction:column;align-items:center;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);padding:7px 12px;font-weight:bold}
+.atlas-tooltip[hidden]{display:none}
+.atlas-tooltip bdi{font-size:.83em;color:var(--muted);font-weight:500}
+.atlas-legend{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.atlas-legend button{min-height:44px;padding:5px 10px;font-size:12px;display:flex;flex-direction:column;align-items:center;line-height:1.55}
+.atlas-legend button bdi{font-size:11px;color:var(--muted)}
+.atlas-legend button.is-active{background:var(--accent);color:var(--accent-text);border-color:transparent}
+.atlas-legend button.is-active bdi{color:inherit}
+.atlas-note{display:block;color:var(--muted);text-align:center;margin-top:8px;font-size:11px}
+@media(max-width:680px){.atlas-map{max-height:220px}.atlas-legend button{flex:1 1 88px}}
+@media(prefers-reduced-motion:reduce){.atlas-region{transition:none}}
+
+
+.facts-table th.bilingual-name{display:table-cell}
+.facts-table th.bilingual-name .name-en{display:block;text-align:left;font-size:.8em;font-weight:400}
+.facts-table .name-fa{display:block}
+.quiz-options-grid .bilingual-name .name-en{flex:1;text-align:left}
+.quiz-options-col h2.bilingual-name{display:block}
+.quiz-options-col h2.bilingual-name .name-en{display:block;font-size:.7em;margin-top:8px;line-height:1.45}

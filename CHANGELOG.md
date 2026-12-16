@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0
+- Interactive seven-continent atlas below header: SVG hover, keyboard and touch, bilingual labels, local offline support. Natural Earth public domain; approximate boundaries.
+- English rendering of every existing catalogue field and all quiz option types; bilingual filters, questions, table labels, admin fields, capital search. Missing facts remain missing; factual review still required.
+- Afghanistan SVG source licence metadata corrected to Public domain (same file).
+- PWA 0.3.0; Android 1.1.0, versionCode 4.
+
+
 ## 0.3.4
 - Afghanistan educational default: CC0 republic tricolor (2004–2013 design), with historical/current-use note after reveal. No claim that it is the current de facto government flag. PWA 0.2.4; Android 1.0.2, versionCode 3.
 

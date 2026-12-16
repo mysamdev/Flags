@@ -10,3 +10,6 @@ APK v2/v3 signature and zipalign verified; target API 35, min API 26; no request
 
 ## Android 1.0.1
 VersionCode 2, game 0.3.3, same package and publisher. Bilingual country names and About dialog adapted from mysam-ai vps-web-engineering, web-dialog-dismissal, persian-rtl-ui, web-pwa-android-release and RiaziBaz about.js reference. Build metadata uses source commit/branch injected at build time (unknown if absent). About links open external browser; no INTERNET permission. Domain flags.masirad.ir.
+
+## Android 1.1.0
+VersionCode 4, game 0.4.0, fully bundled interactive atlas and bilingual existing catalogue values. Natural Earth map source in docs/atlas-source.json. No network permission. Real-device upgrade remains a separate test.

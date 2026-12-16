@@ -9,6 +9,8 @@ class DataTest(unittest.TestCase):
     self.assertEqual(len({r['continent'] for r in rows}),6)
     for r in rows:
         self.assertTrue(all(r[f] for f in ['name','name_en','capital','currency','source','review']))
+        for field in ('capital','currency','language','native','sample','cities','industry','exports','imports'):
+            self.assertEqual(bool(r[field]),bool(r[field+'_en']),(r['code'],field))
         if r['flag']:
             p=ROOT/'public'/r['flag'];ET.parse(p)
             a=prov[r['code']]
