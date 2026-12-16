@@ -174,3 +174,4 @@
 .atlas[data-activity=quiz] .globe-pin{visibility:hidden!important}
 #atlas-quiz-result{display:block;flex:1 1 100%;min-height:3em;overflow-wrap:anywhere}
 #atlas-quiz-result:empty{display:block}
+.flag-variants{margin:12px 0}.flag-variants h3{font-size:15px;margin:6px 0}.flag-variants-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.flag-variants figure{margin:0;padding:8px;border:1px solid var(--line);border-radius:10px;min-width:0}.flag-variants img{display:block;width:100%;height:100px;object-fit:contain}.flag-variants figcaption{font-size:12px;text-align:center;overflow-wrap:anywhere}.flag-variants figcaption bdi{display:block;color:var(--muted)}

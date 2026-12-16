@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.7.1
+- Oman 2026 main flag plus earlier 1995 2:1 variant displayed together after reveal and in atlas details. 195 countries, 196 flag SVGs. Source license claims and restrictions documented; commercial clearance not established. PWA 0.6.1; Android 1.3.1 build 7.
+
 ## 0.7.0
 - 149 additional individual public-domain/CC0 flag SVGs, 194/195 coverage. Oman excluded pending compatible license. Preserve curated flags and existing data.
 - Explicit local study marks shared by atlas and flashcards, progress indicator, no map-quiz score changes. Fix globe selection marker during map quiz.

@@ -1193,9 +1193,13 @@
       "source_sha1": "4e413e51b8be7ee5b97d431f1dd31832529e0f83"
     }
   },
-  "skipped": {
-    "OM": "license not admitted: OGL-om 1.0"
-  },
-  "flags_available": 194,
-  "country_count": 195
+  "skipped": {},
+  "flags_available": 195,
+  "country_count": 195,
+  "oman_review": {
+    "primary": "2026 design",
+    "historical": "1995 2:1 variant",
+    "commercial_clearance": false,
+    "metadata_conflict": true
+  }
 }

@@ -3765,7 +3765,7 @@
     "industry": "",
     "exports": "",
     "imports": "",
-    "flag": null,
+    "flag": "flags/OM.svg",
     "review": "imported-unreviewed",
     "source": "https://www.wikidata.org/entity/Q842",
     "name_en": "Oman",
@@ -3778,7 +3778,22 @@
     "imports_en": "",
     "native_en": "Oman",
     "sample_en": "Oman",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "flag_note": "طرح اصلی مطابق فرمان ۹۹/۲۰۲۶ از ۲ نوامبر ۲۰۲۶؛ طرح ۲:۱ معرفی‌شده در ۱۹۹۵ برای مقایسه تاریخی. استفاده تجاری از نماد ملی در عمان نیازمند بررسی مجوز است.",
+    "flag_variants": [
+      {
+        "flag": "flags/OM.svg",
+        "label_fa": "طرح ۲۰۲۶ (۷:۴)",
+        "label_en": "2026 design (7:4)",
+        "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Oman_2026.svg"
+      },
+      {
+        "flag": "flags/OM-1995.svg",
+        "label_fa": "طرح پیشین ۲:۱ (۱۹۹۵)",
+        "label_en": "Earlier 2:1 variant (1995)",
+        "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Oman_(2-1).svg"
+      }
+    ]
   },
   {
     "code": "PA",

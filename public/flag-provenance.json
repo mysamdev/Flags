@@ -1482,5 +1482,31 @@
     "restrictions": "insignia",
     "source_sha1": "4e413e51b8be7ee5b97d431f1dd31832529e0f83",
     "sha256": "81548edd2e9340b07f67219b2185ececb93466e4e4da96cbea3e61f0dca65067"
+  },
+  "OM": {
+    "file": "File:Flag of Oman 2026.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Oman_2026.svg",
+    "license": "CC0",
+    "copyright_metadata": "True",
+    "restrictions": "insignia; commercial use in Oman not cleared",
+    "sha256": "ca68793d367db97c586ef2aebe05cba35a4f2f0668cb43357bc7c9986562e45e",
+    "source_sha1": "821e4abcef8da32af8c7706958a542a4268269bd",
+    "ratio": "1400:800",
+    "review": "educational display only; source licence assertion, not independent legal clearance",
+    "variants": {
+      "OM-1995.svg": {
+        "file": "File:Flag of Oman (2-1).svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Oman_(2-1).svg",
+        "license": "Public domain",
+        "copyright_metadata": "False",
+        "restrictions": "insignia; commercial use in Oman not cleared",
+        "sha256": "f34c290660fad6a91566bdcc51e5f8c501572122632b64f8fcf4bb96633f0ae7",
+        "source_sha1": "4fcd55262b07e8cddf69150fa3235b3224ff6a19",
+        "ratio": "1200:600",
+        "review": "educational display only; source licence assertion, not independent legal clearance"
+      }
+    },
+    "official_reference": "https://decree.om/2026/rd20260099/",
+    "licence_review": "CC0 declared on file page; API Copyrighted=True conflicts; user approved inclusion for educational display. No commercial clearance."
   }
 }

@@ -1,3 +1,4 @@
+import {flagVariants} from './flag-variants.js';
 import {studied,toggleStudy} from './progress.js';
 import {createGlobe} from './globe.js';
 // Independent, offline atlas controller; no map SDK or external requests.
@@ -25,7 +26,7 @@ if(atlas){
   $('#atlas-country-title').textContent=p.dataset.fa+' — '+p.dataset.en;const box=$('#atlas-facts');box.replaceChildren();
   if(c?.flag){const im=node('img');im.src=new URL(c.flag,location.href);im.alt=c.name+' — '+c.name_en;im.className='atlas-mini-flag';box.append(im)}
   const fields=[['قاره / Continent',regionName(p.dataset.continent),p.dataset.continent],...([['پایتخت / Capital','capital'],['واحد پول / Currency','currency'],['زبان / Language','language'],['شهرها / Cities','cities'],['صنایع / Industries','industry'],['صادرات / Exports','exports'],['واردات / Imports','imports']].map(([l,k])=>[l,c?.[k],c?.[k+'_en']]))];
-  const dl=node('dl');for(const [l,fa,en] of fields){const dt=node('dt',l),dd=node('dd'),a=node('span',fa||'هنوز تکمیل نشده'),b=node('bdi',en||'Not yet available');b.dir='ltr';b.lang='en';dd.append(a,b);dl.append(dt,dd)}box.append(dl);info.hidden=false;$('#atlas-learn').hidden=!c||!document.querySelector('flags-game');$('#atlas-study').hidden=!c;renderStudy();showHover(p);
+  const dl=node('dl');for(const [l,fa,en] of fields){const dt=node('dt',l),dd=node('dd'),a=node('span',fa||'هنوز تکمیل نشده'),b=node('bdi',en||'Not yet available');b.dir='ltr';b.lang='en';dd.append(a,b);dl.append(dt,dd)}box.append(dl);const variants=flagVariants(c);if(variants)box.append(variants);if(c?.flag_note)box.append(node('p',c.flag_note));info.hidden=false;$('#atlas-learn').hidden=!c||!document.querySelector('flags-game');$('#atlas-study').hidden=!c;renderStudy();showHover(p);
  }
  function close(){globe?.clear();info.hidden=true;selected=null;paths.forEach(n=>n.classList.remove('is-selected'));showHover(null)}
  svg.addEventListener('pointerover',e=>{if(e.pointerType==='mouse'&&!gesture){const p=e.target.closest('.atlas-country');if(p)showHover(p,e.clientX,e.clientY)}});
@@ -41,7 +42,7 @@ if(atlas){
  $('#atlas-expand').onclick=()=>{expanded=!expanded;atlas.classList.toggle('atlas-expanded',expanded);$('#atlas-expand').setAttribute('aria-pressed',String(expanded));$('#atlas-expand').textContent=expanded?'⛶ بازگشت / Exit':'⛶ بزرگ‌نمایی صفحه'};
  $('#atlas-close').onclick=close;filter.onchange=()=>setFilter(filter.value);mode.onchange=()=>{globe?.setMode(mode.value);close();showHover(null)};
  legend.forEach(b=>{b.onclick=()=>setFilter(filter.value===b.dataset.continent?'All':b.dataset.continent)});
- search.oninput=()=>{const q=norm(search.value);results.replaceChildren();results.hidden=!q;if(!q)return;let matches=paths.filter(p=>[p.dataset.fa,p.dataset.en,p.dataset.code].some(s=>norm(s).includes(q))).slice(0,12);for(const p of matches){const b=node('button',p.dataset.fa+' — '+p.dataset.en);b.type='button';b.onclick=()=>{mode.value='country';filter.value='All';renderFilter();globe?.setMode('country');globe?.setFilter('All');if(view==='globe')globe.focus(p.dataset);else fit([p]);pick(p,true);results.hidden=true;search.value=p.dataset.fa};results.append(b)}if(!matches.length)results.append(node('p','کشوری یافت نشد / No matches'))};
+ search.oninput=()=>{const q=norm(search.value);results.replaceChildren();results.hidden=!q;if(!q)return;let matches=paths.filter(p=>[p.dataset.fa,p.dataset.en,p.dataset.code].some(s=>norm(s).includes(q))).sort((a,b)=>{const rank=p=>[p.dataset.fa,p.dataset.en,p.dataset.code].some(s=>norm(s)===q)?0:1;return rank(a)-rank(b)}).slice(0,12);for(const p of matches){const b=node('button',p.dataset.fa+' — '+p.dataset.en);b.type='button';b.onclick=()=>{mode.value='country';filter.value='All';renderFilter();globe?.setMode('country');globe?.setFilter('All');if(view==='globe')globe.focus(p.dataset);else fit([p]);pick(p,true);results.hidden=true;search.value=p.dataset.fa};results.append(b)}if(!matches.length)results.append(node('p','کشوری یافت نشد / No matches'))};
  $('#atlas-learn').onclick=()=>{const g=document.querySelector('flags-game');if(g&&selected?.dataset.code){g.region='All';g.mode='learn';g.search=selected.dataset.code;g.index=0;g.resetQuiz();g.render();g.scrollIntoView({block:'start',behavior:'smooth'})}};
  atlas.addEventListener('keydown',e=>{if(e.key==='Escape'){results.hidden=true;close();if(expanded)$('#atlas-expand').click()}});
  paths[0].setAttribute('tabindex','0');

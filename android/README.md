@@ -19,3 +19,6 @@ VersionCode 5, game engine 0.6.0; offline Globe and flat map, paint and map quiz
 
 ## Android 1.3.0
 Build 6; 194 flags, local study progress and Globe quiz selection fix. Same publisher identity. Physical device verification pending.
+
+## Android 1.3.1
+Build 7; both Oman variants offline. Educational display; commercial clearance in Oman not established.
