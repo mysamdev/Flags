@@ -38,7 +38,7 @@ class Handler(BaseHTTPRequestHandler):
         if path=='/':path='/index.html'
         p=(PUB/path.lstrip('/')).resolve()
         if not p.is_relative_to(PUB.resolve()) or not p.is_file():return self.send(404,{'error':'not found'})
-        mime={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.svg':'image/svg+xml','.json':'application/json'}.get(p.suffix)
+        mime={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.svg':'image/svg+xml','.json':'application/json','.webmanifest':'application/manifest+json','.png':'image/png'}.get(p.suffix)
         if not mime:return self.send(404,{'error':'not found'})
         self.send(200,p.read_bytes(),mime)
     def do_POST(self):
