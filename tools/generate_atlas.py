@@ -1,57 +1,39 @@
-"""Generate a small interactive world atlas from public-domain Natural Earth map units."""
-import urllib.request,json,hashlib,html
+"""Build original SVG atlas using public-domain Natural Earth 1:50m data."""
+import json,urllib.request,hashlib,html
 from pathlib import Path
 from collections import defaultdict
-root=Path(__file__).resolve().parents[1]
-url='https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_admin_0_map_units.geojson'
-with urllib.request.urlopen(url,timeout=20) as f:raw=f.read()
-data=json.loads(raw)
-names={'North America':'آمریکای شمالی','South America':'آمریکای جنوبی','Europe':'اروپا','Africa':'آفریقا','Asia':'آسیا','Oceania':'اقیانوسیه','Antarctica':'جنوبگان'}
-paths=defaultdict(list)
-def clip(ring,limit,west):
-    out=[]
-    prev=ring[-1]
-    def inside(p):return p[0]<=limit if west else p[0]>=limit
-    for cur in ring:
-        if inside(cur)!=inside(prev):
-            t=(limit-prev[0])/(cur[0]-prev[0])
-            out.append([limit,prev[1]+t*(cur[1]-prev[1])])
-        if inside(cur):out.append(cur)
-        prev=cur
-    return out
-def project(p):
-    lon,lat=p[:2]
-    # Compact equirectangular overview with full polar extent.
-    return f'{(lon+180)*2.5+10:.1f} {(90-lat)*2.5+10:.1f}'
-def path(rings):
-    return ' '.join('M'+'L'.join(project(p) for p in ring)+'Z' for ring in rings if len(ring)>2)
+ROOT=Path(__file__).resolve().parents[1]
+url='https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_countries.geojson'
+with urllib.request.urlopen(url,timeout=25) as f:raw=f.read()
+data=json.loads(raw); countries={x['code']:x for x in json.loads((ROOT/'public/countries.json').read_text())}
+regions={'North America':'آمریکای شمالی','South America':'آمریکای جنوبی','Europe':'اروپا','Africa':'آفریقا','Asia':'آسیا','Oceania':'اقیانوسیه','Antarctica':'جنوبگان'}
+esc=lambda x:html.escape(str(x),quote=True)
+parts=defaultdict(list); covered=set()
+def xy(p):return f'{(p[0]+180)*2.5+10:.1f} {(90-p[1])*2.5+10:.1f}'
+def path(poly):return ' '.join('M'+'L'.join(xy(p) for p in ring)+'Z' for ring in poly if len(ring)>2)
 for f in data['features']:
-    pr=f['properties']; c=pr['CONTINENT'];g=f['geometry']
-    if c not in names or not g:continue
-    polys=g['coordinates'] if g['type']=='MultiPolygon' else [g['coordinates']]
-    for poly in polys:
-        if pr['ADMIN']=='Russia':
-            # Educational approximation of the Ural separation; eastern antimeridian islands are Asia.
-            if max(p[0] for p in poly[0])<0:paths['Asia'].append(path(poly));continue
-            for reg,west in [('Europe',True),('Asia',False)]:
-                part=path([clip(r,60,west) for r in poly])
-                if part:paths[reg].append(part)
-        else:paths[c].append(path(poly))
-assert set(paths)==set(names)
-parts=['<svg class="atlas-map" viewBox="0 0 920 470" xmlns="http://www.w3.org/2000/svg" aria-label="World continents — قاره‌های جهان" role="group">']
-for c,fa in names.items():
-    parts.append('<g class="atlas-region" data-continent="'+c+'" data-fa="'+fa+'" tabindex="0" role="button" aria-pressed="false" aria-label="'+fa+' — '+c+'">')
-    parts.append('<path fill-rule="evenodd" d="'+' '.join(paths[c])+'"/></g>')
-parts.append('</svg>')
-svg=''.join(parts)
-section='<section class="atlas panel" aria-labelledby="atlas-title"><div class="atlas-heading"><h2 id="atlas-title">اطلس قاره‌ها <bdi lang="en" dir="ltr">World Atlas</bdi></h2><p>برای مشاهده محدوده و نام قاره، نشانگر را روی نقشه ببرید یا آن را لمس کنید.</p></div><div class="atlas-stage">'+svg+'<div class="atlas-tooltip" id="atlas-tooltip" hidden aria-live="polite"><span id="atlas-fa"></span><bdi id="atlas-en" lang="en" dir="ltr"></bdi></div></div><div class="atlas-legend" aria-label="قاره‌ها">'
-for c,fa in names.items():section+='<button type="button" data-continent="'+c+'" aria-pressed="false"><span>'+fa+'</span><bdi lang="en" dir="ltr">'+c+'</bdi></button>'
-section+='</div><small class="atlas-note">نمای کلی آموزشی؛ مرز قاره‌ها تقریبی است. <bdi lang="en" dir="ltr">Natural Earth · Public Domain</bdi></small></section>'
-p=root/'public/index.html';s=p.read_text();assert '<flags-game>' in s
-start=s.find('<section class="atlas panel"')
-if start!=-1:s=s[:start]+s[s.index('<flags-game>',start):]
-s=s.replace('<flags-game>',section+'<flags-game>',1)
-p.write_text(s)
-(root/'docs/atlas-source.json').write_text(json.dumps({'source':url,'license':'Public domain','terms':'https://www.naturalearthdata.com/about/terms-of-use/','sha256':hashlib.sha256(raw).hexdigest(),'scale':'1:110m','method':'Map-unit continent grouping, approximate Russia split at 60 E; not a legal or precise physical boundary map','regions':list(names)},indent=2)+'\n')
-print('atlas generated',len(svg),'bytes',len(paths),'regions')
+ p=f['properties'];g=f['geometry'];reg=p['CONTINENT']
+ if not g:continue
+ if reg not in regions:reg='Oceania'
+ code=p['ISO_A2'];code=code if code in countries else p.get('ISO_A2_EH','')
+ # No fabricated country data for territories / disputed map units.
+ # Only exact primary country feature is assigned a catalogue record.
+ if p['ADM0_A3'] in ('IOA','ATC'):code=''
+ c=countries.get(code); name=c['name'] if c else p.get('NAME_FA') or p['NAME'];en=c['name_en'] if c else p['NAME']
+ if c:covered.add(code);reg=c['continent']
+ d=' '.join(path(poly) for poly in (g['coordinates'] if g['type']=='MultiPolygon' else [g['coordinates']]))
+ parts[reg].append(f'<path class="atlas-country" data-code="{esc(code if c else "")}" data-fa="{esc(name)}" data-en="{esc(en)}" data-continent="{esc(reg)}" role="button" tabindex="-1" aria-label="{esc(name)} — {esc(en)}" fill-rule="evenodd" d="{d}"/>')
+assert covered==set(countries),(set(countries)-covered)
+svg='<svg class="atlas-map" viewBox="0 0 920 470" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Interactive world map"><g class="atlas-world">'
+for r in regions:svg+=f'<g class="atlas-region" data-continent="{r}" data-fa="{regions[r]}">'+''.join(parts[r])+'</g>'
+svg+='</g></svg>'
+section='''<section class="atlas panel" aria-labelledby="atlas-title"><div class="atlas-heading"><h2 id="atlas-title">اطلس تعاملی جهان <bdi lang="en" dir="ltr">Interactive Atlas</bdi></h2><p>کشیدن نقشه برای حرکت، بزرگ‌نمایی و انتخاب کشور · Drag, zoom &amp; explore</p></div><div class="atlas-toolbar"><label>حالت نقشه / Mode<select id="atlas-mode"><option value="country">کشورها / Countries</option><option value="continent">قاره‌ها / Continents</option></select></label><label>جست‌وجو / Search<input id="atlas-search" type="search" placeholder="ایران / Iran" autocomplete="off"></label><label>قاره / Continent<select id="atlas-filter"><option value="All">همه / All</option>'''
+for r,fa in regions.items():section+=f'<option value="{r}">{fa} / {r}</option>'
+section+='''</select></label><div class="atlas-actions"><button type="button" id="atlas-minus" aria-label="Zoom out">−</button><output id="atlas-zoom">100%</output><button type="button" id="atlas-plus" aria-label="Zoom in">+</button><button type="button" id="atlas-reset">بازنشانی / Reset</button><button type="button" id="atlas-expand" aria-pressed="false">⛶ بزرگ‌نمایی صفحه</button></div></div><div id="atlas-results" class="atlas-results" hidden></div><div class="atlas-stage">'''+svg+'''<div class="atlas-tooltip" id="atlas-tooltip" hidden><span id="atlas-fa"></span><bdi id="atlas-en" lang="en" dir="ltr"></bdi></div></div><div class="atlas-legend" aria-label="قاره‌ها">'''
+for r,fa in regions.items():section+=f'<button type="button" data-continent="{r}" aria-pressed="false"><span>{fa}</span><bdi lang="en" dir="ltr">{r}</bdi></button>'
+section+='''</div><section id="atlas-info" class="atlas-info" hidden aria-live="polite"><div class="atlas-info-head"><h3 id="atlas-country-title"></h3><button type="button" id="atlas-close" aria-label="Close country details">×</button></div><div id="atlas-facts"></div><button type="button" id="atlas-learn">فلش‌کارت کشور / Learn</button></section><small class="atlas-note">نمای آموزشی؛ مرزها و وابستگی‌های جغرافیایی تقریبی و مبتنی بر داده منبع هستند. <bdi lang="en" dir="ltr">Natural Earth · Public Domain · 1:50m</bdi></small></section>'''
+p=ROOT/'public/index.html';s=p.read_text();start=s.index('<section class="atlas panel"');end=s.index('<flags-game>',start);p.write_text(s[:start]+section+s[end:])
+(ROOT/'public/atlas-fragment.html').write_text(section)
+(ROOT/'docs/atlas-source.json').write_text(json.dumps({'source':url,'license':'Public domain','terms':'https://www.naturalearthdata.com/about/terms-of-use/','sha256':hashlib.sha256(raw).hexdigest(),'scale':'1:50m','catalogue_coverage':len(covered),'map_units':len(data['features']),'method':'Natural Earth admin-0 features; ISO_A2/EH match, catalogue continent convention; territories without catalogue data are labelled separately. Political boundaries not authoritative.'},indent=2)+'\n')
+print('atlas:',len(covered),'catalogue countries;',sum(map(len,parts.values())),'map units;',len(section),'characters')
 

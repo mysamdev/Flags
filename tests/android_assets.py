@@ -28,8 +28,10 @@ with zipfile.ZipFile(apk) as z:
             page=context.new_page();page.route('**/*',handle);page.goto(host)
             page.locator('.picture').wait_for()
             assert page.locator('.atlas-region').count()==7
-            page.locator('.atlas-legend button[data-continent="Asia"]').click()
-            assert page.locator('#atlas-en').inner_text()=='Asia'
+            page.locator('#atlas-search').fill('Iran')
+            page.locator('#atlas-results button').first.click()
+            assert 'Iran' in page.locator('#atlas-country-title').inner_text()
+            page.locator('#atlas-close').click()
             assert '۱۹۵' in page.locator('.counter').inner_text()
             page.locator('.flip-button').click()
             assert page.locator('.facts-table').count()==1

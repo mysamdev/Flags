@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0
+- Interactive 1:50m country atlas, pan, zoom, touch/pinch, bilingual hover, country info, search, continent filter, expanded view and flashcard link. 195 catalogue countries, 242 map units. Natural Earth public domain; approximate boundaries.
+- PWA 0.4.0. Android 1.1.0 source prepared, signed release pending.
+
+
 ## 0.4.0
 - Interactive seven-continent atlas below header: SVG hover, keyboard and touch, bilingual labels, local offline support. Natural Earth public domain; approximate boundaries.
 - English rendering of every existing catalogue field and all quiz option types; bilingual filters, questions, table labels, admin fields, capital search. Missing facts remain missing; factual review still required.

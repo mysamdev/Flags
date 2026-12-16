@@ -1,17 +1,10 @@
 {
-  "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_admin_0_map_units.geojson",
+  "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_countries.geojson",
   "license": "Public domain",
   "terms": "https://www.naturalearthdata.com/about/terms-of-use/",
-  "sha256": "718ac51d68ed2bf5de4f563fff2e2e045db706c1d3222805f3e317140a64213b",
-  "scale": "1:110m",
-  "method": "Map-unit continent grouping, approximate Russia split at 60 E; not a legal or precise physical boundary map",
-  "regions": [
-    "North America",
-    "South America",
-    "Europe",
-    "Africa",
-    "Asia",
-    "Oceania",
-    "Antarctica"
-  ]
+  "sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+  "scale": "1:50m",
+  "catalogue_coverage": 195,
+  "map_units": 242,
+  "method": "Natural Earth admin-0 features; ISO_A2/EH match, catalogue continent convention; territories without catalogue data are labelled separately. Political boundaries not authoritative."
 }
