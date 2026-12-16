@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.3
+- English country names for all 195 profiles, bilingual flag choices and card details, English search.
+- About dialog with platform-specific build metadata, release links and accessible dismissal.
+- PWA 0.2.3; Android 1.0.1 (versionCode 2), same publisher signature.
+
+
 ## 0.3.2
 - Quiz column swap button, persisted layout preference, responsive stacked order; preserve existing answer, score, reveal and navigation.
 - PWA 0.2.2.

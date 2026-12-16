@@ -113,6 +113,7 @@ for code in sorted(REGION):
         b,info=accepted[code];(PUB/'flags'/f'{code}.svg').write_bytes(b);row['flag']=f'flags/{code}.svg';provenance[code]=info
     elif code in old and (PUB/'flags'/f'{code}.svg').is_file():
         row['flag']=f'flags/{code}.svg';provenance[code]={'license':'project-authored draft','source':'v0.1.0','review':'geometry review pending'}
+    row['name_en']=json.loads((ROOT/'tools'/'country_names_en.json').read_text())[code]
     out.append(row)
 (PUB/'countries.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
 (PUB/'flag-provenance.json').write_text(json.dumps(provenance,ensure_ascii=False,indent=2)+'\n')

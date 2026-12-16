@@ -7,3 +7,6 @@ Subject CN=masirad.ir, O=Masirad; RSA 3072; validity 2026-12-16 to 2126-12-17. S
 
 ## Validation and release
 APK v2/v3 signature and zipalign verified; target API 35, min API 26; no requested permissions. Run tests/android_assets.py with Playwright for offline-bundle browser regression. Physical Android/WebView installation and upgrade are not yet tested. Distribution: GitHub android-v1.0.0 release and https://masirad.ir/downloads/Flags-Android-1.0.0.apk . The web and PWA versions remain unchanged.
+
+## Android 1.0.1
+VersionCode 2, game 0.3.3, same package and publisher. Bilingual country names and About dialog adapted from mysam-ai vps-web-engineering, web-dialog-dismissal, persian-rtl-ui, web-pwa-android-release and RiaziBaz about.js reference. Build metadata uses source commit/branch injected at build time (unknown if absent). About links open external browser; no INTERNET permission. Domain flags.masirad.ir.

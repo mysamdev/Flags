@@ -8,7 +8,7 @@ class DataTest(unittest.TestCase):
     self.assertEqual(len({r['code'] for r in rows}),195)
     self.assertEqual(len({r['continent'] for r in rows}),6)
     for r in rows:
-        self.assertTrue(all(r[f] for f in ['name','capital','currency','source','review']))
+        self.assertTrue(all(r[f] for f in ['name','name_en','capital','currency','source','review']))
         if r['flag']:
             p=ROOT/'public'/r['flag'];ET.parse(p)
             a=prov[r['code']]

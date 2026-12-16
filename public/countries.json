@@ -14,7 +14,8 @@
     "imports": "",
     "flag": "flags/AD.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q228"
+    "source": "https://www.wikidata.org/entity/Q228",
+    "name_en": "Andorra"
   },
   {
     "code": "AE",
@@ -31,7 +32,8 @@
     "imports": "",
     "flag": "flags/AE.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q878"
+    "source": "https://www.wikidata.org/entity/Q878",
+    "name_en": "United Arab Emirates"
   },
   {
     "code": "AF",
@@ -48,7 +50,8 @@
     "imports": "",
     "flag": "flags/AF.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q889"
+    "source": "https://www.wikidata.org/entity/Q889",
+    "name_en": "Afghanistan"
   },
   {
     "code": "AG",
@@ -65,7 +68,8 @@
     "imports": "",
     "flag": "flags/AG.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q781"
+    "source": "https://www.wikidata.org/entity/Q781",
+    "name_en": "Antigua and Barbuda"
   },
   {
     "code": "AL",
@@ -82,7 +86,8 @@
     "imports": "",
     "flag": "flags/AL.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q222"
+    "source": "https://www.wikidata.org/entity/Q222",
+    "name_en": "Albania"
   },
   {
     "code": "AM",
@@ -99,7 +104,8 @@
     "imports": "",
     "flag": "flags/AM.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q399"
+    "source": "https://www.wikidata.org/entity/Q399",
+    "name_en": "Armenia"
   },
   {
     "code": "AO",
@@ -116,7 +122,8 @@
     "imports": "",
     "flag": "flags/AO.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q916"
+    "source": "https://www.wikidata.org/entity/Q916",
+    "name_en": "Angola"
   },
   {
     "code": "AR",
@@ -133,7 +140,8 @@
     "imports": "",
     "flag": "flags/AR.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q414"
+    "source": "https://www.wikidata.org/entity/Q414",
+    "name_en": "Argentina"
   },
   {
     "code": "AT",
@@ -150,7 +158,8 @@
     "imports": "",
     "flag": "flags/AT.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q40"
+    "source": "https://www.wikidata.org/entity/Q40",
+    "name_en": "Austria"
   },
   {
     "code": "AU",
@@ -167,7 +176,8 @@
     "imports": "",
     "flag": "flags/AU.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q408"
+    "source": "https://www.wikidata.org/entity/Q408",
+    "name_en": "Australia"
   },
   {
     "code": "AZ",
@@ -184,7 +194,8 @@
     "imports": "",
     "flag": "flags/AZ.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q227"
+    "source": "https://www.wikidata.org/entity/Q227",
+    "name_en": "Azerbaijan"
   },
   {
     "code": "BA",
@@ -201,7 +212,8 @@
     "imports": "",
     "flag": "flags/BA.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q225"
+    "source": "https://www.wikidata.org/entity/Q225",
+    "name_en": "Bosnia and Herzegovina"
   },
   {
     "code": "BB",
@@ -218,7 +230,8 @@
     "imports": "",
     "flag": "flags/BB.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q244"
+    "source": "https://www.wikidata.org/entity/Q244",
+    "name_en": "Barbados"
   },
   {
     "code": "BD",
@@ -235,7 +248,8 @@
     "imports": "پنبه، سوخت",
     "flag": "flags/BD.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q902"
+    "source": "https://www.wikidata.org/entity/Q902",
+    "name_en": "Bangladesh"
   },
   {
     "code": "BE",
@@ -252,7 +266,8 @@
     "imports": "",
     "flag": "flags/BE.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q31"
+    "source": "https://www.wikidata.org/entity/Q31",
+    "name_en": "Belgium"
   },
   {
     "code": "BF",
@@ -269,7 +284,8 @@
     "imports": "",
     "flag": "flags/BF.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q965"
+    "source": "https://www.wikidata.org/entity/Q965",
+    "name_en": "Burkina Faso"
   },
   {
     "code": "BG",
@@ -286,7 +302,8 @@
     "imports": "",
     "flag": "flags/BG.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q219"
+    "source": "https://www.wikidata.org/entity/Q219",
+    "name_en": "Bulgaria"
   },
   {
     "code": "BH",
@@ -303,7 +320,8 @@
     "imports": "",
     "flag": "flags/BH.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q398"
+    "source": "https://www.wikidata.org/entity/Q398",
+    "name_en": "Bahrain"
   },
   {
     "code": "BI",
@@ -320,7 +338,8 @@
     "imports": "",
     "flag": "flags/BI.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q967"
+    "source": "https://www.wikidata.org/entity/Q967",
+    "name_en": "Burundi"
   },
   {
     "code": "BJ",
@@ -337,7 +356,8 @@
     "imports": "",
     "flag": "flags/BJ.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q962"
+    "source": "https://www.wikidata.org/entity/Q962",
+    "name_en": "Benin"
   },
   {
     "code": "BN",
@@ -354,7 +374,8 @@
     "imports": "",
     "flag": "flags/BN.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q921"
+    "source": "https://www.wikidata.org/entity/Q921",
+    "name_en": "Brunei"
   },
   {
     "code": "BO",
@@ -371,7 +392,8 @@
     "imports": "",
     "flag": "flags/BO.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q750"
+    "source": "https://www.wikidata.org/entity/Q750",
+    "name_en": "Bolivia"
   },
   {
     "code": "BR",
@@ -388,7 +410,8 @@
     "imports": "",
     "flag": "flags/BR.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q155"
+    "source": "https://www.wikidata.org/entity/Q155",
+    "name_en": "Brazil"
   },
   {
     "code": "BS",
@@ -405,7 +428,8 @@
     "imports": "سوخت، غذا",
     "flag": "flags/BS.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q778"
+    "source": "https://www.wikidata.org/entity/Q778",
+    "name_en": "Bahamas"
   },
   {
     "code": "BT",
@@ -422,7 +446,8 @@
     "imports": "",
     "flag": "flags/BT.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q917"
+    "source": "https://www.wikidata.org/entity/Q917",
+    "name_en": "Bhutan"
   },
   {
     "code": "BW",
@@ -439,7 +464,8 @@
     "imports": "",
     "flag": "flags/BW.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q963"
+    "source": "https://www.wikidata.org/entity/Q963",
+    "name_en": "Botswana"
   },
   {
     "code": "BY",
@@ -456,7 +482,8 @@
     "imports": "",
     "flag": "flags/BY.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q184"
+    "source": "https://www.wikidata.org/entity/Q184",
+    "name_en": "Belarus"
   },
   {
     "code": "BZ",
@@ -473,7 +500,8 @@
     "imports": "",
     "flag": "flags/BZ.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q242"
+    "source": "https://www.wikidata.org/entity/Q242",
+    "name_en": "Belize"
   },
   {
     "code": "CA",
@@ -490,7 +518,8 @@
     "imports": "",
     "flag": "flags/CA.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q16"
+    "source": "https://www.wikidata.org/entity/Q16",
+    "name_en": "Canada"
   },
   {
     "code": "CD",
@@ -507,7 +536,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q974"
+    "source": "https://www.wikidata.org/entity/Q974",
+    "name_en": "Democratic Republic of the Congo"
   },
   {
     "code": "CF",
@@ -524,7 +554,8 @@
     "imports": "",
     "flag": "flags/CF.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q929"
+    "source": "https://www.wikidata.org/entity/Q929",
+    "name_en": "Central African Republic"
   },
   {
     "code": "CG",
@@ -541,7 +572,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q971"
+    "source": "https://www.wikidata.org/entity/Q971",
+    "name_en": "Republic of the Congo"
   },
   {
     "code": "CH",
@@ -558,7 +590,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q39"
+    "source": "https://www.wikidata.org/entity/Q39",
+    "name_en": "Switzerland"
   },
   {
     "code": "CI",
@@ -575,7 +608,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1008"
+    "source": "https://www.wikidata.org/entity/Q1008",
+    "name_en": "Côte d’Ivoire"
   },
   {
     "code": "CL",
@@ -592,7 +626,8 @@
     "imports": "سوخت، خودرو",
     "flag": "flags/CL.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q298"
+    "source": "https://www.wikidata.org/entity/Q298",
+    "name_en": "Chile"
   },
   {
     "code": "CM",
@@ -609,7 +644,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1009"
+    "source": "https://www.wikidata.org/entity/Q1009",
+    "name_en": "Cameroon"
   },
   {
     "code": "CN",
@@ -626,7 +662,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q148"
+    "source": "https://www.wikidata.org/entity/Q148",
+    "name_en": "China"
   },
   {
     "code": "CO",
@@ -643,7 +680,8 @@
     "imports": "ماشین‌آلات، سوخت",
     "flag": "flags/CO.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q739"
+    "source": "https://www.wikidata.org/entity/Q739",
+    "name_en": "Colombia"
   },
   {
     "code": "CR",
@@ -660,7 +698,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q800"
+    "source": "https://www.wikidata.org/entity/Q800",
+    "name_en": "Costa Rica"
   },
   {
     "code": "CU",
@@ -677,7 +716,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q241"
+    "source": "https://www.wikidata.org/entity/Q241",
+    "name_en": "Cuba"
   },
   {
     "code": "CV",
@@ -694,7 +734,8 @@
     "imports": "",
     "flag": "flags/CV.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1011"
+    "source": "https://www.wikidata.org/entity/Q1011",
+    "name_en": "Cabo Verde"
   },
   {
     "code": "CY",
@@ -711,7 +752,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q229"
+    "source": "https://www.wikidata.org/entity/Q229",
+    "name_en": "Cyprus"
   },
   {
     "code": "CZ",
@@ -728,7 +770,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q213"
+    "source": "https://www.wikidata.org/entity/Q213",
+    "name_en": "Czechia"
   },
   {
     "code": "DE",
@@ -745,7 +788,8 @@
     "imports": "انرژی، الکترونیک",
     "flag": "flags/DE.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q183"
+    "source": "https://www.wikidata.org/entity/Q183",
+    "name_en": "Germany"
   },
   {
     "code": "DJ",
@@ -762,7 +806,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q977"
+    "source": "https://www.wikidata.org/entity/Q977",
+    "name_en": "Djibouti"
   },
   {
     "code": "DK",
@@ -779,7 +824,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q35"
+    "source": "https://www.wikidata.org/entity/Q35",
+    "name_en": "Denmark"
   },
   {
     "code": "DM",
@@ -796,7 +842,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q784"
+    "source": "https://www.wikidata.org/entity/Q784",
+    "name_en": "Dominica"
   },
   {
     "code": "DO",
@@ -813,7 +860,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q786"
+    "source": "https://www.wikidata.org/entity/Q786",
+    "name_en": "Dominican Republic"
   },
   {
     "code": "DZ",
@@ -830,7 +878,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q262"
+    "source": "https://www.wikidata.org/entity/Q262",
+    "name_en": "Algeria"
   },
   {
     "code": "EC",
@@ -847,7 +896,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q736"
+    "source": "https://www.wikidata.org/entity/Q736",
+    "name_en": "Ecuador"
   },
   {
     "code": "EE",
@@ -864,7 +914,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q191"
+    "source": "https://www.wikidata.org/entity/Q191",
+    "name_en": "Estonia"
   },
   {
     "code": "EG",
@@ -881,7 +932,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q79"
+    "source": "https://www.wikidata.org/entity/Q79",
+    "name_en": "Egypt"
   },
   {
     "code": "ER",
@@ -898,7 +950,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q986"
+    "source": "https://www.wikidata.org/entity/Q986",
+    "name_en": "Eritrea"
   },
   {
     "code": "ES",
@@ -915,7 +968,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q29"
+    "source": "https://www.wikidata.org/entity/Q29",
+    "name_en": "Spain"
   },
   {
     "code": "ET",
@@ -932,7 +986,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q115"
+    "source": "https://www.wikidata.org/entity/Q115",
+    "name_en": "Ethiopia"
   },
   {
     "code": "FI",
@@ -949,7 +1004,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q33"
+    "source": "https://www.wikidata.org/entity/Q33",
+    "name_en": "Finland"
   },
   {
     "code": "FJ",
@@ -966,7 +1022,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q712"
+    "source": "https://www.wikidata.org/entity/Q712",
+    "name_en": "Fiji"
   },
   {
     "code": "FM",
@@ -983,7 +1040,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q702"
+    "source": "https://www.wikidata.org/entity/Q702",
+    "name_en": "Micronesia"
   },
   {
     "code": "FR",
@@ -1000,7 +1058,8 @@
     "imports": "انرژی، ماشین‌آلات",
     "flag": "flags/FR.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q142"
+    "source": "https://www.wikidata.org/entity/Q142",
+    "name_en": "France"
   },
   {
     "code": "GA",
@@ -1017,7 +1076,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1000"
+    "source": "https://www.wikidata.org/entity/Q1000",
+    "name_en": "Gabon"
   },
   {
     "code": "GB",
@@ -1034,7 +1094,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q145"
+    "source": "https://www.wikidata.org/entity/Q145",
+    "name_en": "United Kingdom"
   },
   {
     "code": "GD",
@@ -1051,7 +1112,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q769"
+    "source": "https://www.wikidata.org/entity/Q769",
+    "name_en": "Grenada"
   },
   {
     "code": "GE",
@@ -1068,7 +1130,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q230"
+    "source": "https://www.wikidata.org/entity/Q230",
+    "name_en": "Georgia"
   },
   {
     "code": "GH",
@@ -1085,7 +1148,8 @@
     "imports": "سوخت، ماشین‌آلات",
     "flag": "flags/GH.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q117"
+    "source": "https://www.wikidata.org/entity/Q117",
+    "name_en": "Ghana"
   },
   {
     "code": "GM",
@@ -1102,7 +1166,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1005"
+    "source": "https://www.wikidata.org/entity/Q1005",
+    "name_en": "Gambia"
   },
   {
     "code": "GN",
@@ -1119,7 +1184,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1006"
+    "source": "https://www.wikidata.org/entity/Q1006",
+    "name_en": "Guinea"
   },
   {
     "code": "GQ",
@@ -1136,7 +1202,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q983"
+    "source": "https://www.wikidata.org/entity/Q983",
+    "name_en": "Equatorial Guinea"
   },
   {
     "code": "GR",
@@ -1153,7 +1220,8 @@
     "imports": "نفت خام، ماشین‌آلات",
     "flag": "flags/GR.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q41"
+    "source": "https://www.wikidata.org/entity/Q41",
+    "name_en": "Greece"
   },
   {
     "code": "GT",
@@ -1170,7 +1238,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q774"
+    "source": "https://www.wikidata.org/entity/Q774",
+    "name_en": "Guatemala"
   },
   {
     "code": "GW",
@@ -1187,7 +1256,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1007"
+    "source": "https://www.wikidata.org/entity/Q1007",
+    "name_en": "Guinea-Bissau"
   },
   {
     "code": "GY",
@@ -1204,7 +1274,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q734"
+    "source": "https://www.wikidata.org/entity/Q734",
+    "name_en": "Guyana"
   },
   {
     "code": "HN",
@@ -1221,7 +1292,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q783"
+    "source": "https://www.wikidata.org/entity/Q783",
+    "name_en": "Honduras"
   },
   {
     "code": "HR",
@@ -1238,7 +1310,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q224"
+    "source": "https://www.wikidata.org/entity/Q224",
+    "name_en": "Croatia"
   },
   {
     "code": "HT",
@@ -1255,7 +1328,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q790"
+    "source": "https://www.wikidata.org/entity/Q790",
+    "name_en": "Haiti"
   },
   {
     "code": "HU",
@@ -1272,7 +1346,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q28"
+    "source": "https://www.wikidata.org/entity/Q28",
+    "name_en": "Hungary"
   },
   {
     "code": "ID",
@@ -1289,7 +1364,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q252"
+    "source": "https://www.wikidata.org/entity/Q252",
+    "name_en": "Indonesia"
   },
   {
     "code": "IE",
@@ -1306,7 +1382,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q27"
+    "source": "https://www.wikidata.org/entity/Q27",
+    "name_en": "Ireland"
   },
   {
     "code": "IL",
@@ -1323,7 +1400,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q801"
+    "source": "https://www.wikidata.org/entity/Q801",
+    "name_en": "Israel"
   },
   {
     "code": "IN",
@@ -1340,7 +1418,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q668"
+    "source": "https://www.wikidata.org/entity/Q668",
+    "name_en": "India"
   },
   {
     "code": "IQ",
@@ -1357,7 +1436,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q796"
+    "source": "https://www.wikidata.org/entity/Q796",
+    "name_en": "Iraq"
   },
   {
     "code": "IR",
@@ -1374,7 +1454,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q794"
+    "source": "https://www.wikidata.org/entity/Q794",
+    "name_en": "Iran"
   },
   {
     "code": "IS",
@@ -1391,7 +1472,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q189"
+    "source": "https://www.wikidata.org/entity/Q189",
+    "name_en": "Iceland"
   },
   {
     "code": "IT",
@@ -1408,7 +1490,8 @@
     "imports": "انرژی، خودرو",
     "flag": "flags/IT.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q38"
+    "source": "https://www.wikidata.org/entity/Q38",
+    "name_en": "Italy"
   },
   {
     "code": "JM",
@@ -1425,7 +1508,8 @@
     "imports": "سوخت، ماشین‌آلات",
     "flag": "flags/JM.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q766"
+    "source": "https://www.wikidata.org/entity/Q766",
+    "name_en": "Jamaica"
   },
   {
     "code": "JO",
@@ -1442,7 +1526,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q810"
+    "source": "https://www.wikidata.org/entity/Q810",
+    "name_en": "Jordan"
   },
   {
     "code": "JP",
@@ -1459,7 +1544,8 @@
     "imports": "سوخت، غذا",
     "flag": "flags/JP.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q17"
+    "source": "https://www.wikidata.org/entity/Q17",
+    "name_en": "Japan"
   },
   {
     "code": "KE",
@@ -1476,7 +1562,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q114"
+    "source": "https://www.wikidata.org/entity/Q114",
+    "name_en": "Kenya"
   },
   {
     "code": "KG",
@@ -1493,7 +1580,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q813"
+    "source": "https://www.wikidata.org/entity/Q813",
+    "name_en": "Kyrgyzstan"
   },
   {
     "code": "KH",
@@ -1510,7 +1598,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q424"
+    "source": "https://www.wikidata.org/entity/Q424",
+    "name_en": "Cambodia"
   },
   {
     "code": "KI",
@@ -1527,7 +1616,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q710"
+    "source": "https://www.wikidata.org/entity/Q710",
+    "name_en": "Kiribati"
   },
   {
     "code": "KM",
@@ -1544,7 +1634,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q970"
+    "source": "https://www.wikidata.org/entity/Q970",
+    "name_en": "Comoros"
   },
   {
     "code": "KN",
@@ -1561,7 +1652,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q763"
+    "source": "https://www.wikidata.org/entity/Q763",
+    "name_en": "Saint Kitts and Nevis"
   },
   {
     "code": "KP",
@@ -1578,7 +1670,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q423"
+    "source": "https://www.wikidata.org/entity/Q423",
+    "name_en": "North Korea"
   },
   {
     "code": "KR",
@@ -1595,7 +1688,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q884"
+    "source": "https://www.wikidata.org/entity/Q884",
+    "name_en": "South Korea"
   },
   {
     "code": "KW",
@@ -1612,7 +1706,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q817"
+    "source": "https://www.wikidata.org/entity/Q817",
+    "name_en": "Kuwait"
   },
   {
     "code": "KZ",
@@ -1629,7 +1724,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q232"
+    "source": "https://www.wikidata.org/entity/Q232",
+    "name_en": "Kazakhstan"
   },
   {
     "code": "LA",
@@ -1646,7 +1742,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q819"
+    "source": "https://www.wikidata.org/entity/Q819",
+    "name_en": "Laos"
   },
   {
     "code": "LB",
@@ -1663,7 +1760,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q822"
+    "source": "https://www.wikidata.org/entity/Q822",
+    "name_en": "Lebanon"
   },
   {
     "code": "LC",
@@ -1680,7 +1778,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q760"
+    "source": "https://www.wikidata.org/entity/Q760",
+    "name_en": "Saint Lucia"
   },
   {
     "code": "LI",
@@ -1697,7 +1796,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q347"
+    "source": "https://www.wikidata.org/entity/Q347",
+    "name_en": "Liechtenstein"
   },
   {
     "code": "LK",
@@ -1714,7 +1814,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q854"
+    "source": "https://www.wikidata.org/entity/Q854",
+    "name_en": "Sri Lanka"
   },
   {
     "code": "LR",
@@ -1731,7 +1832,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1014"
+    "source": "https://www.wikidata.org/entity/Q1014",
+    "name_en": "Liberia"
   },
   {
     "code": "LS",
@@ -1748,7 +1850,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1013"
+    "source": "https://www.wikidata.org/entity/Q1013",
+    "name_en": "Lesotho"
   },
   {
     "code": "LT",
@@ -1765,7 +1868,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q37"
+    "source": "https://www.wikidata.org/entity/Q37",
+    "name_en": "Lithuania"
   },
   {
     "code": "LU",
@@ -1782,7 +1886,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q32"
+    "source": "https://www.wikidata.org/entity/Q32",
+    "name_en": "Luxembourg"
   },
   {
     "code": "LV",
@@ -1799,7 +1904,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q211"
+    "source": "https://www.wikidata.org/entity/Q211",
+    "name_en": "Latvia"
   },
   {
     "code": "LY",
@@ -1816,7 +1922,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1016"
+    "source": "https://www.wikidata.org/entity/Q1016",
+    "name_en": "Libya"
   },
   {
     "code": "MA",
@@ -1833,7 +1940,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1028"
+    "source": "https://www.wikidata.org/entity/Q1028",
+    "name_en": "Morocco"
   },
   {
     "code": "MC",
@@ -1850,7 +1958,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q235"
+    "source": "https://www.wikidata.org/entity/Q235",
+    "name_en": "Monaco"
   },
   {
     "code": "MD",
@@ -1867,7 +1976,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q217"
+    "source": "https://www.wikidata.org/entity/Q217",
+    "name_en": "Moldova"
   },
   {
     "code": "ME",
@@ -1884,7 +1994,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q236"
+    "source": "https://www.wikidata.org/entity/Q236",
+    "name_en": "Montenegro"
   },
   {
     "code": "MG",
@@ -1901,7 +2012,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1019"
+    "source": "https://www.wikidata.org/entity/Q1019",
+    "name_en": "Madagascar"
   },
   {
     "code": "MH",
@@ -1918,7 +2030,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q709"
+    "source": "https://www.wikidata.org/entity/Q709",
+    "name_en": "Marshall Islands"
   },
   {
     "code": "MK",
@@ -1935,7 +2048,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q221"
+    "source": "https://www.wikidata.org/entity/Q221",
+    "name_en": "North Macedonia"
   },
   {
     "code": "ML",
@@ -1952,7 +2066,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q912"
+    "source": "https://www.wikidata.org/entity/Q912",
+    "name_en": "Mali"
   },
   {
     "code": "MM",
@@ -1969,7 +2084,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q836"
+    "source": "https://www.wikidata.org/entity/Q836",
+    "name_en": "Myanmar"
   },
   {
     "code": "MN",
@@ -1986,7 +2102,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q711"
+    "source": "https://www.wikidata.org/entity/Q711",
+    "name_en": "Mongolia"
   },
   {
     "code": "MR",
@@ -2003,7 +2120,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1025"
+    "source": "https://www.wikidata.org/entity/Q1025",
+    "name_en": "Mauritania"
   },
   {
     "code": "MT",
@@ -2020,7 +2138,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q233"
+    "source": "https://www.wikidata.org/entity/Q233",
+    "name_en": "Malta"
   },
   {
     "code": "MU",
@@ -2037,7 +2156,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1027"
+    "source": "https://www.wikidata.org/entity/Q1027",
+    "name_en": "Mauritius"
   },
   {
     "code": "MV",
@@ -2054,7 +2174,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q826"
+    "source": "https://www.wikidata.org/entity/Q826",
+    "name_en": "Maldives"
   },
   {
     "code": "MW",
@@ -2071,7 +2192,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1020"
+    "source": "https://www.wikidata.org/entity/Q1020",
+    "name_en": "Malawi"
   },
   {
     "code": "MX",
@@ -2088,7 +2210,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q96"
+    "source": "https://www.wikidata.org/entity/Q96",
+    "name_en": "Mexico"
   },
   {
     "code": "MY",
@@ -2105,7 +2228,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q833"
+    "source": "https://www.wikidata.org/entity/Q833",
+    "name_en": "Malaysia"
   },
   {
     "code": "MZ",
@@ -2122,7 +2246,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1029"
+    "source": "https://www.wikidata.org/entity/Q1029",
+    "name_en": "Mozambique"
   },
   {
     "code": "NA",
@@ -2139,7 +2264,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1030"
+    "source": "https://www.wikidata.org/entity/Q1030",
+    "name_en": "Namibia"
   },
   {
     "code": "NE",
@@ -2156,7 +2282,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1032"
+    "source": "https://www.wikidata.org/entity/Q1032",
+    "name_en": "Niger"
   },
   {
     "code": "NG",
@@ -2173,7 +2300,8 @@
     "imports": "سوخت، ماشین‌آلات",
     "flag": "flags/NG.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q1033"
+    "source": "https://www.wikidata.org/entity/Q1033",
+    "name_en": "Nigeria"
   },
   {
     "code": "NI",
@@ -2190,7 +2318,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q811"
+    "source": "https://www.wikidata.org/entity/Q811",
+    "name_en": "Nicaragua"
   },
   {
     "code": "NL",
@@ -2207,7 +2336,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q29999"
+    "source": "https://www.wikidata.org/entity/Q29999",
+    "name_en": "Netherlands"
   },
   {
     "code": "NO",
@@ -2224,7 +2354,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q20"
+    "source": "https://www.wikidata.org/entity/Q20",
+    "name_en": "Norway"
   },
   {
     "code": "NP",
@@ -2241,7 +2372,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q837"
+    "source": "https://www.wikidata.org/entity/Q837",
+    "name_en": "Nepal"
   },
   {
     "code": "NR",
@@ -2258,7 +2390,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q697"
+    "source": "https://www.wikidata.org/entity/Q697",
+    "name_en": "Nauru"
   },
   {
     "code": "NZ",
@@ -2275,7 +2408,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q664"
+    "source": "https://www.wikidata.org/entity/Q664",
+    "name_en": "New Zealand"
   },
   {
     "code": "OM",
@@ -2292,7 +2426,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q842"
+    "source": "https://www.wikidata.org/entity/Q842",
+    "name_en": "Oman"
   },
   {
     "code": "PA",
@@ -2309,7 +2444,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q804"
+    "source": "https://www.wikidata.org/entity/Q804",
+    "name_en": "Panama"
   },
   {
     "code": "PE",
@@ -2326,7 +2462,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q419"
+    "source": "https://www.wikidata.org/entity/Q419",
+    "name_en": "Peru"
   },
   {
     "code": "PG",
@@ -2343,7 +2480,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q691"
+    "source": "https://www.wikidata.org/entity/Q691",
+    "name_en": "Papua New Guinea"
   },
   {
     "code": "PH",
@@ -2360,7 +2498,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q928"
+    "source": "https://www.wikidata.org/entity/Q928",
+    "name_en": "Philippines"
   },
   {
     "code": "PK",
@@ -2377,7 +2516,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q843"
+    "source": "https://www.wikidata.org/entity/Q843",
+    "name_en": "Pakistan"
   },
   {
     "code": "PL",
@@ -2394,7 +2534,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q36"
+    "source": "https://www.wikidata.org/entity/Q36",
+    "name_en": "Poland"
   },
   {
     "code": "PS",
@@ -2411,7 +2552,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q219060"
+    "source": "https://www.wikidata.org/entity/Q219060",
+    "name_en": "Palestine"
   },
   {
     "code": "PT",
@@ -2428,7 +2570,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q45"
+    "source": "https://www.wikidata.org/entity/Q45",
+    "name_en": "Portugal"
   },
   {
     "code": "PW",
@@ -2445,7 +2588,8 @@
     "imports": "سوخت، غذا",
     "flag": "flags/PW.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q695"
+    "source": "https://www.wikidata.org/entity/Q695",
+    "name_en": "Palau"
   },
   {
     "code": "PY",
@@ -2462,7 +2606,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q733"
+    "source": "https://www.wikidata.org/entity/Q733",
+    "name_en": "Paraguay"
   },
   {
     "code": "QA",
@@ -2479,7 +2624,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q846"
+    "source": "https://www.wikidata.org/entity/Q846",
+    "name_en": "Qatar"
   },
   {
     "code": "RO",
@@ -2496,7 +2642,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q218"
+    "source": "https://www.wikidata.org/entity/Q218",
+    "name_en": "Romania"
   },
   {
     "code": "RS",
@@ -2513,7 +2660,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q403"
+    "source": "https://www.wikidata.org/entity/Q403",
+    "name_en": "Serbia"
   },
   {
     "code": "RU",
@@ -2530,7 +2678,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q159"
+    "source": "https://www.wikidata.org/entity/Q159",
+    "name_en": "Russia"
   },
   {
     "code": "RW",
@@ -2547,7 +2696,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1037"
+    "source": "https://www.wikidata.org/entity/Q1037",
+    "name_en": "Rwanda"
   },
   {
     "code": "SA",
@@ -2564,7 +2714,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q851"
+    "source": "https://www.wikidata.org/entity/Q851",
+    "name_en": "Saudi Arabia"
   },
   {
     "code": "SB",
@@ -2581,7 +2732,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q685"
+    "source": "https://www.wikidata.org/entity/Q685",
+    "name_en": "Solomon Islands"
   },
   {
     "code": "SC",
@@ -2598,7 +2750,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1042"
+    "source": "https://www.wikidata.org/entity/Q1042",
+    "name_en": "Seychelles"
   },
   {
     "code": "SD",
@@ -2615,7 +2768,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1049"
+    "source": "https://www.wikidata.org/entity/Q1049",
+    "name_en": "Sudan"
   },
   {
     "code": "SE",
@@ -2632,7 +2786,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q34"
+    "source": "https://www.wikidata.org/entity/Q34",
+    "name_en": "Sweden"
   },
   {
     "code": "SG",
@@ -2649,7 +2804,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q334"
+    "source": "https://www.wikidata.org/entity/Q334",
+    "name_en": "Singapore"
   },
   {
     "code": "SI",
@@ -2666,7 +2822,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q215"
+    "source": "https://www.wikidata.org/entity/Q215",
+    "name_en": "Slovenia"
   },
   {
     "code": "SK",
@@ -2683,7 +2840,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q214"
+    "source": "https://www.wikidata.org/entity/Q214",
+    "name_en": "Slovakia"
   },
   {
     "code": "SL",
@@ -2700,7 +2858,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1044"
+    "source": "https://www.wikidata.org/entity/Q1044",
+    "name_en": "Sierra Leone"
   },
   {
     "code": "SM",
@@ -2717,7 +2876,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q238"
+    "source": "https://www.wikidata.org/entity/Q238",
+    "name_en": "San Marino"
   },
   {
     "code": "SN",
@@ -2734,7 +2894,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1041"
+    "source": "https://www.wikidata.org/entity/Q1041",
+    "name_en": "Senegal"
   },
   {
     "code": "SO",
@@ -2751,7 +2912,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1045"
+    "source": "https://www.wikidata.org/entity/Q1045",
+    "name_en": "Somalia"
   },
   {
     "code": "SR",
@@ -2768,7 +2930,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q730"
+    "source": "https://www.wikidata.org/entity/Q730",
+    "name_en": "Suriname"
   },
   {
     "code": "SS",
@@ -2785,7 +2948,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q958"
+    "source": "https://www.wikidata.org/entity/Q958",
+    "name_en": "South Sudan"
   },
   {
     "code": "ST",
@@ -2802,7 +2966,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1039"
+    "source": "https://www.wikidata.org/entity/Q1039",
+    "name_en": "São Tomé and Príncipe"
   },
   {
     "code": "SV",
@@ -2819,7 +2984,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q792"
+    "source": "https://www.wikidata.org/entity/Q792",
+    "name_en": "El Salvador"
   },
   {
     "code": "SY",
@@ -2836,7 +3002,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q858"
+    "source": "https://www.wikidata.org/entity/Q858",
+    "name_en": "Syria"
   },
   {
     "code": "SZ",
@@ -2853,7 +3020,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1050"
+    "source": "https://www.wikidata.org/entity/Q1050",
+    "name_en": "Eswatini"
   },
   {
     "code": "TD",
@@ -2870,7 +3038,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q657"
+    "source": "https://www.wikidata.org/entity/Q657",
+    "name_en": "Chad"
   },
   {
     "code": "TG",
@@ -2887,7 +3056,8 @@
     "imports": "",
     "flag": "flags/TG.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q945"
+    "source": "https://www.wikidata.org/entity/Q945",
+    "name_en": "Togo"
   },
   {
     "code": "TH",
@@ -2904,7 +3074,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q869"
+    "source": "https://www.wikidata.org/entity/Q869",
+    "name_en": "Thailand"
   },
   {
     "code": "TJ",
@@ -2921,7 +3092,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q863"
+    "source": "https://www.wikidata.org/entity/Q863",
+    "name_en": "Tajikistan"
   },
   {
     "code": "TL",
@@ -2938,7 +3110,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q574"
+    "source": "https://www.wikidata.org/entity/Q574",
+    "name_en": "Timor-Leste"
   },
   {
     "code": "TM",
@@ -2955,7 +3128,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q874"
+    "source": "https://www.wikidata.org/entity/Q874",
+    "name_en": "Turkmenistan"
   },
   {
     "code": "TN",
@@ -2972,7 +3146,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q948"
+    "source": "https://www.wikidata.org/entity/Q948",
+    "name_en": "Tunisia"
   },
   {
     "code": "TO",
@@ -2989,7 +3164,8 @@
     "imports": "سوخت، غذا",
     "flag": "flags/TO.svg",
     "review": "original seed; review pending",
-    "source": "https://www.wikidata.org/entity/Q678"
+    "source": "https://www.wikidata.org/entity/Q678",
+    "name_en": "Tonga"
   },
   {
     "code": "TR",
@@ -3006,7 +3182,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q43"
+    "source": "https://www.wikidata.org/entity/Q43",
+    "name_en": "Türkiye"
   },
   {
     "code": "TT",
@@ -3023,7 +3200,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q754"
+    "source": "https://www.wikidata.org/entity/Q754",
+    "name_en": "Trinidad and Tobago"
   },
   {
     "code": "TV",
@@ -3040,7 +3218,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q672"
+    "source": "https://www.wikidata.org/entity/Q672",
+    "name_en": "Tuvalu"
   },
   {
     "code": "TZ",
@@ -3057,7 +3236,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q924"
+    "source": "https://www.wikidata.org/entity/Q924",
+    "name_en": "Tanzania"
   },
   {
     "code": "UA",
@@ -3074,7 +3254,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q212"
+    "source": "https://www.wikidata.org/entity/Q212",
+    "name_en": "Ukraine"
   },
   {
     "code": "UG",
@@ -3091,7 +3272,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q1036"
+    "source": "https://www.wikidata.org/entity/Q1036",
+    "name_en": "Uganda"
   },
   {
     "code": "US",
@@ -3108,7 +3290,8 @@
     "imports": "",
     "flag": "flags/US.svg",
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q30"
+    "source": "https://www.wikidata.org/entity/Q30",
+    "name_en": "United States"
   },
   {
     "code": "UY",
@@ -3125,7 +3308,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q77"
+    "source": "https://www.wikidata.org/entity/Q77",
+    "name_en": "Uruguay"
   },
   {
     "code": "UZ",
@@ -3142,7 +3326,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q265"
+    "source": "https://www.wikidata.org/entity/Q265",
+    "name_en": "Uzbekistan"
   },
   {
     "code": "VA",
@@ -3159,7 +3344,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q237"
+    "source": "https://www.wikidata.org/entity/Q237",
+    "name_en": "Vatican City"
   },
   {
     "code": "VC",
@@ -3176,7 +3362,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q757"
+    "source": "https://www.wikidata.org/entity/Q757",
+    "name_en": "Saint Vincent and the Grenadines"
   },
   {
     "code": "VE",
@@ -3193,7 +3380,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q717"
+    "source": "https://www.wikidata.org/entity/Q717",
+    "name_en": "Venezuela"
   },
   {
     "code": "VN",
@@ -3210,7 +3398,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q881"
+    "source": "https://www.wikidata.org/entity/Q881",
+    "name_en": "Vietnam"
   },
   {
     "code": "VU",
@@ -3227,7 +3416,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q686"
+    "source": "https://www.wikidata.org/entity/Q686",
+    "name_en": "Vanuatu"
   },
   {
     "code": "WS",
@@ -3244,7 +3434,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q683"
+    "source": "https://www.wikidata.org/entity/Q683",
+    "name_en": "Samoa"
   },
   {
     "code": "YE",
@@ -3261,7 +3452,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q805"
+    "source": "https://www.wikidata.org/entity/Q805",
+    "name_en": "Yemen"
   },
   {
     "code": "ZA",
@@ -3278,7 +3470,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q258"
+    "source": "https://www.wikidata.org/entity/Q258",
+    "name_en": "South Africa"
   },
   {
     "code": "ZM",
@@ -3295,7 +3488,8 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q953"
+    "source": "https://www.wikidata.org/entity/Q953",
+    "name_en": "Zambia"
   },
   {
     "code": "ZW",
@@ -3312,6 +3506,7 @@
     "imports": "",
     "flag": null,
     "review": "imported-unreviewed",
-    "source": "https://www.wikidata.org/entity/Q954"
+    "source": "https://www.wikidata.org/entity/Q954",
+    "name_en": "Zimbabwe"
   }
 ]

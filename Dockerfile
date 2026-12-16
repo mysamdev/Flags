@@ -1,7 +1,10 @@
 FROM python:3.13-slim
 WORKDIR /app
-COPY VERSION app.py ./
+COPY VERSION PWA_VERSION app.py ./
 COPY public ./public
+ARG FLAGS_SOURCE_COMMIT=unknown
+ARG FLAGS_SOURCE_BRANCH=unknown
+RUN python -c "import json;from pathlib import Path;Path('public/build-info.json').write_text(json.dumps({'web':Path('VERSION').read_text().strip(),'pwa':Path('PWA_VERSION').read_text().strip(),'commit':'$FLAGS_SOURCE_COMMIT','branch':'$FLAGS_SOURCE_BRANCH'}))"
 RUN mkdir -p /data && chown -R 10001:10001 /data
 USER 10001:10001
 EXPOSE 8000

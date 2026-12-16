@@ -1,11 +1,12 @@
 import json,sys,zipfile,mimetypes
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.0.0.apk')
+apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.0.1.apk')
 with zipfile.ZipFile(apk) as z:
     names=set(z.namelist()); assert 'classes.dex' in names and 'AndroidManifest.xml' in names
     base='assets/game/'
     countries=json.loads(z.read(base+'countries.json'))
+    assert all(c.get('name_en') for c in countries)
     assert len(countries)==195 and sum(bool(c['flag']) for c in countries)==45
     assert all(base+c['flag'] in names for c in countries if c['flag'])
     assert not any(n.endswith(('.p12','.pass','.jks')) for n in names)
@@ -38,7 +39,12 @@ with zipfile.ZipFile(apk) as z:
             page.locator('.quiz-side-arrow.next').click()
             assert page.locator('.quiz-swap-button').get_attribute('aria-pressed')=='true'
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
-            assert page.locator('footer').inner_text().find('1.0.0')>=0
+            assert page.locator('footer').inner_text().find('1.0.1')>=0
+            page.locator('#about-open').click()
+            page.wait_for_function("document.querySelector('#about-details').textContent.includes('1.0.1')")
+            assert 'ir.masirad.flags' in page.locator('#about-details').inner_text()
+            page.locator('#about-close').click()
+            assert page.locator('.options .name-en').count()==4
             print('PASS APK bundled web assets via synthetic offline origin',width)
             context.close()
         b.close()
