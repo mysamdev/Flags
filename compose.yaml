@@ -1,0 +1,17 @@
+services:
+  flags:
+    build: .
+    image: flags:0.1.0
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "127.0.0.1:8195:8000"
+    volumes:
+      - flags_data:/data
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    read_only: true
+    tmpfs: [/tmp]
+volumes:
+  flags_data:
