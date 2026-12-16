@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_rivers_lake_centerlines.geojson",
+      "sha256": "55aa4497405afc07cdc931b7fbe062c4d6693ba2a550c0d24899953f5d507c8d",
+      "license": "Public domain"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_lakes.geojson",
+      "sha256": "eb02ecc86c82004fccbf979058bfabbbd6c2d07968c7844d38eb1c9152d2ffc9",
+      "license": "Public domain"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_geography_marine_polys.geojson",
+      "sha256": "b9c3f7f557d0ff5217906adc82b66ecdac14aa7438df7e518cf6675d037bceb8",
+      "license": "Public domain"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_geography_regions_points.geojson",
+      "sha256": "203f19b6b690d4d1f6f2fd9a71ff0c93c2e31bc34c21f93a12ccf336f5b5ef4a",
+      "license": "Public domain"
+    }
+  ],
+  "points_source": "Wikidata structured data CC0; per-feature entity URLs",
+  "counts": {
+    "river": 13,
+    "lake": 24,
+    "sea": 22,
+    "waterfall": 4,
+    "mountain": 11,
+    "landmark": 14
+  },
+  "sha256": "ed869d96187deb1a4c2bab65eb7110ec6ff9c492eb5e24103920c87e8552ae0a",
+  "limitations": "Selected features only; simplified geometry at source scale; point landmarks are not exact site boundaries; no DEM/terrain or photography."
+}

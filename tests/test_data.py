@@ -21,4 +21,9 @@ class DataTest(unittest.TestCase):
  def test_oman_variants(self):
     rows=json.loads((ROOT/'public/countries.json').read_text());r=next(x for x in rows if x['code']=='OM');self.assertEqual(len(r['flag_variants']),2)
     a=json.loads((ROOT/'public/flag-provenance.json').read_text())['OM'];p=ROOT/'public/flags/OM-1995.svg';ET.parse(p);self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(),a['variants']['OM-1995.svg']['sha256'])
+ def test_geography(self):
+    from collections import Counter
+    p=ROOT/'public/geography-data.json';d=json.loads(p.read_text());a=d['features'];self.assertEqual(len(a),88);self.assertEqual(len({f['id'] for f in a}),88)
+    report=json.loads((ROOT/'docs/geography-source.json').read_text());self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(),report['sha256']);self.assertEqual(dict(Counter(f['properties']['kind'] for f in a)),report['counts'])
+    for f in a:self.assertTrue(all(f['properties'].get(k) for k in ('fa','en','source')))
 if __name__=='__main__':unittest.main()

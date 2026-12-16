@@ -1,3 +1,4 @@
+import {categories,geographyReady,geographyOverlay,locationOf} from './geography.js';
 import {flagVariants} from './flag-variants.js';
 import {studied,toggleStudy} from './progress.js';
 import {createGlobe} from './globe.js';
@@ -8,11 +9,11 @@ if(atlas){
  const paths=[...atlas.querySelectorAll('.atlas-country')],regions=[...atlas.querySelectorAll('.atlas-region')],legend=[...atlas.querySelectorAll('.atlas-legend button')];
  const info=$('#atlas-info'),tooltip=$('#atlas-tooltip'),search=$('#atlas-search'),results=$('#atlas-results'),filter=$('#atlas-filter'),mode=$('#atlas-mode');
  let globe=null,view='flat',activity='explore',paint={},quiz=null,data=[],scale=1,x=0,y=0,active=null,selected=null,dragged=false,gesture=null,expanded=false;
- const pointers=new Map(),W=920,H=470;
+ const pointers=new Map(),W=920,H=470;const overlay=geographyOverlay(world);const flatProjection=globalThis.d3?.geoEquirectangular().scale(450/Math.PI).translate([460,235]).precision(.5);
  const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
  const norm=s=>String(s||'').normalize('NFKC').replace(/ي/g,'ی').replace(/ك/g,'ک').toLowerCase().trim();
  const local=(cx,cy)=>{const p=svg.createSVGPoint();p.x=cx;p.y=cy;return p.matrixTransform(svg.getScreenCTM().inverse())};
- function draw(){x=clamp(x,W*(1-scale),0);y=clamp(y,H*(1-scale),0);world.setAttribute('transform','translate('+x+' '+y+') scale('+scale+')');$('#atlas-zoom').textContent=Math.round(scale*100)+'%';$('#atlas-minus').disabled=scale<=1;$('#atlas-plus').disabled=scale>=12;}
+ function draw(){x=clamp(x,W*(1-scale),0);y=clamp(y,H*(1-scale),0);world.setAttribute('transform','translate('+x+' '+y+') scale('+scale+')');$('#atlas-zoom').textContent=Math.round(scale*100)+'%';$('#atlas-minus').disabled=scale<=1;$('#atlas-plus').disabled=scale>=12;if(flatProjection)overlay.render(flatProjection,undefined,scale);}
  function zoom(k,p={x:W/2,y:H/2}){let n=clamp(scale*k,1,12),r=n/scale;x=p.x-(p.x-x)*r;y=p.y-(p.y-y)*r;scale=n;draw()}
  function reset(){scale=1;x=y=0;draw()}
  function fit(nodes){if(!nodes.length)return;let b=nodes.map(n=>n.getBBox());let l=Math.min(...b.map(v=>v.x)),t=Math.min(...b.map(v=>v.y)),r=Math.max(...b.map(v=>v.x+v.width)),d=Math.max(...b.map(v=>v.y+v.height));scale=clamp(Math.min(W/Math.max(1,r-l),H/Math.max(1,d-t))*.78,1,12);x=W/2-(l+r)/2*scale;y=H/2-(t+d)/2*scale;draw()}
@@ -32,9 +33,9 @@ if(atlas){
  svg.addEventListener('pointerover',e=>{if(e.pointerType==='mouse'&&!gesture){const p=e.target.closest('.atlas-country');if(p)showHover(p,e.clientX,e.clientY)}});
  svg.addEventListener('pointerleave',()=>{if(!gesture)showHover(null)});
  function snapshot(){const ps=[...pointers.values()];if(ps.length===1){const p=ps[0];gesture={x,y,scale,cx:p.cx,cy:p.cy,origin:p.origin}}else if(ps.length>=2){const [a,b]=ps;gesture={x,y,scale,cx:(a.cx+b.cx)/2,cy:(a.cy+b.cy)/2,d:Math.max(1,Math.hypot(a.cx-b.cx,a.cy-b.cy))};dragged=true}}
- svg.addEventListener('pointerdown',e=>{if(e.button!==0&&e.pointerType==='mouse')return;if(!pointers.size)dragged=false;pointers.set(e.pointerId,{cx:e.clientX,cy:e.clientY,origin:e.target.closest('.atlas-country')});svg.setPointerCapture(e.pointerId);snapshot()});
+ svg.addEventListener('pointerdown',e=>{if(e.button!==0&&e.pointerType==='mouse')return;if(!pointers.size)dragged=false;pointers.set(e.pointerId,{cx:e.clientX,cy:e.clientY,origin:e.target.closest('.atlas-country'),geo:e.target.closest('[data-geography]')?.dataset.geography});svg.setPointerCapture(e.pointerId);snapshot()});
  svg.addEventListener('pointermove',e=>{if(!pointers.has(e.pointerId)){if(e.pointerType==='mouse')showHover(e.target.closest('.atlas-country'),e.clientX,e.clientY);return}const old=pointers.get(e.pointerId);pointers.set(e.pointerId,{...old,cx:e.clientX,cy:e.clientY});const ps=[...pointers.values()];if(!gesture)return;let cx=ps[0].cx,cy=ps[0].cy,k=1;if(ps.length>=2){cx=(ps[0].cx+ps[1].cx)/2;cy=(ps[0].cy+ps[1].cy)/2;k=Math.hypot(ps[0].cx-ps[1].cx,ps[0].cy-ps[1].cy)/gesture.d}if(Math.hypot(cx-gesture.cx,cy-gesture.cy)>5||ps.length>=2)dragged=true;if(!dragged)return;showHover(null);const a=local(gesture.cx,gesture.cy),b=local(cx,cy);scale=clamp(gesture.scale*k,1,12);let r=scale/gesture.scale;x=b.x-(a.x-gesture.x)*r;y=b.y-(a.y-gesture.y)*r;draw()});
- function end(e,cancel=false){const p=pointers.get(e.pointerId);if(!p)return;pointers.delete(e.pointerId);if(!cancel&&!dragged&&!pointers.size)pick(p.origin);if(pointers.size)snapshot();else gesture=null}
+ function end(e,cancel=false){const p=pointers.get(e.pointerId);if(!p)return;pointers.delete(e.pointerId);if(!cancel&&!dragged&&!pointers.size){if(p.geo&&activity==='explore')selectGeo(p.geo,false);else pick(p.origin)}if(pointers.size)snapshot();else gesture=null}
  svg.addEventListener('pointerup',e=>end(e));svg.addEventListener('pointercancel',e=>end(e,true));svg.addEventListener('lostpointercapture',e=>end(e,true));
  svg.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-clamp(e.deltaY,-150,150)*.0025),local(e.clientX,e.clientY))},{passive:false});
  svg.addEventListener('dblclick',e=>zoom(1.7,local(e.clientX,e.clientY)));
@@ -54,7 +55,7 @@ if(atlas){
  function flatPath(p){return paths.find(n=>p?.code?n.dataset.code===p.code:n.dataset.en===p?.en)}
  const viewSelect=$('#atlas-view'),styleSelect=$('#atlas-style');
  try{
- globe=createGlobe(stage,{zoom:z=>{if(view!=='globe')return;$('#atlas-zoom').textContent=Math.round(z*100)+'%';$('#atlas-minus').disabled=z<=1;$('#atlas-plus').disabled=z>=6},hover:(p,x,y)=>{if(view==='globe')showHover(flatPath(p),x,y)},pick:p=>{const target=flatPath(p);if(target){if(activity==='explore'&&mode.value==='continent')setFilter(p.continent);else pick(target)}}});
+ globe=createGlobe(stage,{geography:id=>selectGeo(id,false),zoom:z=>{if(view!=='globe')return;$('#atlas-zoom').textContent=Math.round(z*100)+'%';$('#atlas-minus').disabled=z<=1;$('#atlas-plus').disabled=z>=6},hover:(p,x,y)=>{if(view==='globe')showHover(flatPath(p),x,y)},pick:p=>{const target=flatPath(p);if(target){if(activity==='explore'&&mode.value==='continent')setFilter(p.continent);else pick(target)}}});
  globe.ready.catch(()=>{viewSelect.value='flat';switchView('flat');viewSelect.querySelector('[value=globe]').disabled=true;$('#atlas-globe-status').textContent='کره زمین در دسترس نیست / Globe unavailable'});
  }catch{viewSelect.querySelector('[value=globe]').disabled=true;$('#atlas-globe-status').textContent='کره زمین در دسترس نیست / Globe unavailable'}
  function switchView(v){view=v==='globe'&&globe?'globe':'flat';viewSelect.value=view;svg.toggleAttribute('hidden',view==='globe');stage.classList.toggle('is-globe',view==='globe');globe?.enable(view==='globe');showHover(null);if(view==='globe'){globe.setMode(mode.value);globe.setFilter(filter.value);if(selected)globe.focus(selected.dataset)}else draw();try{localStorage.setItem('flags:atlas-view',view)}catch{}}
@@ -74,12 +75,37 @@ if(atlas){
  function showQuestion(){close();const p=quiz.deck[quiz.index];quiz.done=false;quizPrompt.textContent='روی نقشه پیدا کن: '+p.dataset.fa+' — Find '+p.dataset.en;quizScore.textContent=quiz.correct+' / '+quiz.answered+' · '+(quiz.index+1)+' / '+quiz.deck.length;quizResult.textContent='';quizNext.disabled=true;paths.forEach(p=>p.classList.remove('quiz-target','quiz-wrong'));globe?.setQuiz(null,null)}
  function answerQuiz(p){if(!quiz||quiz.done||!p.dataset.code)return;quiz.done=true;quiz.answered++;const target=quiz.deck[quiz.index],correct=p.dataset.code===target.dataset.code;if(correct)quiz.correct++;quizScore.textContent=quiz.correct+' / '+quiz.answered+' · '+(quiz.index+1)+' / '+quiz.deck.length;quizResult.textContent=(correct?'✓ درست / Correct: ':'پاسخ درست / Correct answer: ')+target.dataset.fa+' — '+target.dataset.en;paths.forEach(q=>{q.classList.toggle('quiz-target',q.dataset.code===target.dataset.code);q.classList.toggle('quiz-wrong',!correct&&q.dataset.code===p.dataset.code)});globe?.setQuiz(target.dataset.code,correct?null:p.dataset.code);quizNext.disabled=false;quizNext.textContent=quiz.index===quiz.deck.length-1?'شروع دوباره / Restart':'بعدی / Next'}
  quizNext.onclick=()=>{if(!quiz?.done)return;if(quiz.index===quiz.deck.length-1)startQuiz();else{quiz.index++;showQuestion()}};
- function changeActivity(){activity=activitySelect.value;globe?.setActivity(activity);atlas.dataset.activity=activity;close();paintTools.hidden=activity!=='paint';quizTools.hidden=activity!=='quiz';search.disabled=activity==='quiz';results.hidden=true;mode.disabled=activity!=='explore';filter.disabled=activity==='quiz';legend.forEach(b=>b.disabled=activity==='quiz');paths.forEach(p=>p.classList.remove('quiz-target','quiz-wrong'));globe?.setQuiz(null,null);if(activity!=='explore'){mode.value='country';globe?.setMode('country')}if(activity==='quiz')startQuiz();else quiz=null}
+ function changeActivity(){activity=activitySelect.value;syncGeography();globe?.setActivity(activity);atlas.dataset.activity=activity;close();paintTools.hidden=activity!=='paint';quizTools.hidden=activity!=='quiz';search.disabled=activity==='quiz';results.hidden=true;mode.disabled=activity!=='explore';filter.disabled=activity==='quiz';legend.forEach(b=>b.disabled=activity==='quiz');paths.forEach(p=>p.classList.remove('quiz-target','quiz-wrong'));globe?.setQuiz(null,null);if(activity!=='explore'){mode.value='country';globe?.setMode('country')}if(activity==='quiz')startQuiz();else quiz=null}
  activitySelect.onchange=changeActivity;
  function renderStudy(){const saved=studied(),valid=new Set(paths.map(p=>p.dataset.code).filter(Boolean)),done=new Set([...saved].filter(c=>valid.has(c)));for(const p of paths)p.classList.toggle('is-studied',done.has(p.dataset.code));globe?.setStudied(done);$('#atlas-study-count').textContent=done.size+' / '+valid.size+' · '+Math.round(100*done.size/valid.size)+'%';$('#atlas-study-progress').max=valid.size;$('#atlas-study-progress').value=done.size;const yes=done.has(selected?.dataset.code);$('#atlas-study').textContent=yes?'✓ مطالعه شد / Studied':'ثبت مطالعه / Mark studied';$('#atlas-study').setAttribute('aria-pressed',String(yes))}
  $('#atlas-study').onclick=()=>{if(selected?.dataset.code)toggleStudy(selected.dataset.code)};
  window.addEventListener('flags-study-change',renderStudy);window.addEventListener('storage',e=>{if(e.key==='flags:studied')renderStudy()});
  globe?.ready.then(()=>{renderPaint();renderStudy()}).catch(()=>{});
+ const geoPanel=$('#atlas-geography'),geoSelect=$('#atlas-geo-select'),geoDetails=$('#atlas-geo-details'),geoToggles=[...geoPanel.querySelectorAll('input[type=checkbox]')];
+ let geographicFeatures=[],geoSelected='';
+ let layerPrefs=[];try{const v=JSON.parse(localStorage.getItem('flags:geo-layers')||'[]');if(Array.isArray(v))layerPrefs=v.filter(k=>Object.hasOwn(categories,k))}catch{}
+ geoToggles.forEach(n=>{n.checked=layerPrefs.includes(n.value);n.onchange=()=>{syncGeography();try{localStorage.setItem('flags:geo-layers',JSON.stringify(geoToggles.filter(n=>n.checked).map(n=>n.value)))}catch{}}});
+ function syncGeography(){
+  const keys=geoToggles.filter(n=>n.checked).map(n=>n.value),enabled=activity==='explore';
+  geoPanel.disabled=!enabled;geoDetails.hidden=!enabled||!geoSelected;
+  overlay.setEnabled(enabled);overlay.setLayers(keys);globe?.setGeographyEnabled(enabled);globe?.setLayers(keys);
+  const prev=geoSelect.value;geoSelect.replaceChildren(new Option('انتخاب عارضه / Select feature',''));
+  for(const f of geographicFeatures.filter(f=>keys.includes(f.properties.kind)).sort((a,b)=>a.properties.en.localeCompare(b.properties.en))){geoSelect.add(new Option(f.properties.fa+' — '+f.properties.en,f.id))}
+  if([...geoSelect.options].some(o=>o.value===prev))geoSelect.value=prev;else{geoSelected='';geoDetails.hidden=true;overlay.setSelected('');globe?.selectGeography('')}
+  if(flatProjection)overlay.render(flatProjection,undefined,scale)
+ }
+ function selectGeo(id,focus=true){
+  if(activity!=='explore')return;const f=geographicFeatures.find(f=>f.id===id);if(!f)return;
+  geoSelected=id;geoSelect.value=id;overlay.setSelected(id);globe?.selectGeography(id);geoDetails.replaceChildren();
+  const p=f.properties,center=locationOf(f),title=node('strong',p.fa+' — '+p.en),desc=node('p',categories[p.kind].join(' / ')+' · '+center[1].toFixed(2)+'°, '+center[0].toFixed(2)+'°');
+  const link=node('a','منبع / Source');link.href=p.source.replace('https://raw.githubusercontent.com/nvkelso/natural-earth-vector/','https://github.com/nvkelso/natural-earth-vector/blob/');link.rel='noopener noreferrer';link.target='_self';
+  const closeGeo=node('button','بستن / Close');closeGeo.type='button';closeGeo.onclick=()=>{geoSelected='';geoSelect.value='';geoDetails.hidden=true;overlay.setSelected('');globe?.selectGeography('')};
+  geoDetails.append(title,desc,link,closeGeo);geoDetails.hidden=false;
+  if(focus){if(view==='globe')globe.focusGeography(center);else{const q=flatProjection(center);scale=2.5;x=W/2-q[0]*scale;y=H/2-q[1]*scale;draw()}}
+  else if(flatProjection)overlay.render(flatProjection,undefined,scale);
+ }
+ geoSelect.onchange=()=>{if(geoSelect.value)selectGeo(geoSelect.value);else{geoSelected='';geoDetails.hidden=true;overlay.setSelected('');globe?.selectGeography('')}};
+ geographyReady.then(features=>{geographicFeatures=features;overlay.setFeatures(features);globe?.setGeography(features);syncGeography();$('#atlas-geo-status').textContent=features.length+' عارضه / features'}).catch(()=>{$('#atlas-geo-status').textContent='داده لایه در دسترس نیست / Layers unavailable';geoPanel.disabled=true});
  renderStudy();
  renderPaint();draw();renderFilter();switchView(saved);
 }

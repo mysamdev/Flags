@@ -175,3 +175,10 @@
 #atlas-quiz-result{display:block;flex:1 1 100%;min-height:3em;overflow-wrap:anywhere}
 #atlas-quiz-result:empty{display:block}
 .flag-variants{margin:12px 0}.flag-variants h3{font-size:15px;margin:6px 0}.flag-variants-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.flag-variants figure{margin:0;padding:8px;border:1px solid var(--line);border-radius:10px;min-width:0}.flag-variants img{display:block;width:100%;height:100px;object-fit:contain}.flag-variants figcaption{font-size:12px;text-align:center;overflow-wrap:anywhere}.flag-variants figcaption bdi{display:block;color:var(--muted)}
+.atlas-geography{margin:10px 0;padding:10px;border:1px solid var(--line);border-radius:12px;min-width:0;font-size:13px}
+.geo-toggles{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px}.geo-toggles label{display:flex;align-items:center;gap:5px}.geo-toggles input{min-height:0}
+#atlas-geo-select{max-width:100%;min-width:0}#atlas-geo-status{display:block;color:var(--muted);margin:4px 0}
+#atlas-geo-details{margin-top:8px;border-top:1px solid var(--line);padding:8px;overflow-wrap:anywhere}#atlas-geo-details button{margin-inline-start:12px}
+.geo-feature{pointer-events:none}.geo-shape{fill:none;stroke:none;vector-effect:non-scaling-stroke}.geo-river .geo-shape{stroke:#157fc0;stroke-width:1.8;pointer-events:stroke}.geo-lake .geo-shape{fill:#289bd3;stroke:#d1efff;stroke-width:1;pointer-events:visiblePainted}.geo-sea .geo-shape{stroke:#79c6e9;stroke-dasharray:3 3;stroke-width:.8;fill:none}
+.geo-marker{pointer-events:none}.geo-marker circle{fill:#f8fbff;stroke:#17475b;stroke-width:1.2;pointer-events:visiblePainted}.geo-symbol{font-size:8px;fill:#17475b;pointer-events:none}.geo-mountain .geo-marker circle{fill:#e9bf91}.geo-landmark .geo-marker circle{fill:#ffcf55}.geo-waterfall .geo-marker circle{fill:#b8f3ff}.geo-selected .geo-shape{stroke:#ffb437;stroke-width:3}.geo-selected .geo-marker circle{stroke:#fa882a;stroke-width:2.5}
+#atlas-geography>label{display:grid;gap:5px;min-width:0;max-width:100%}#atlas-geo-select{display:block;width:100%;box-sizing:border-box}

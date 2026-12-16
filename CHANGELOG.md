@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.8.0
+- Six optional geographic overlays: 13 river features, 24 lakes, 22 seas/gulfs/bays, 11 mountains, 4 waterfalls, 14 landmarks. Bilingual names, selection, focus, sources and offline cache, quiz isolation. Natural Earth and Wikidata; no terrain or photographs. PWA 0.7.0; Android 1.4.0 (build 8).
+
 ## 0.7.1
 - Oman 2026 main flag plus earlier 1995 2:1 variant displayed together after reveal and in atlas details. 195 countries, 196 flag SVGs. Source license claims and restrictions documented; commercial clearance not established. PWA 0.6.1; Android 1.3.1 build 7.
 

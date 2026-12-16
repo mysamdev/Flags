@@ -22,3 +22,6 @@ Build 6; 194 flags, local study progress and Globe quiz selection fix. Same publ
 
 ## Android 1.3.1
 Build 7; both Oman variants offline. Educational display; commercial clearance in Oman not established.
+
+## Android 1.4.0
+Build 8, six offline geography layers (88 features), bilingual feature picker, both atlas views. Natural Earth and Wikidata sources; no terrain.

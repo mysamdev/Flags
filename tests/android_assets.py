@@ -1,7 +1,7 @@
 import json,sys,zipfile,mimetypes
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.3.1.apk')
+apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.4.0.apk')
 with zipfile.ZipFile(apk) as z:
     names=set(z.namelist()); assert 'classes.dex' in names and 'AndroidManifest.xml' in names
     base='assets/game/'
@@ -31,6 +31,12 @@ with zipfile.ZipFile(apk) as z:
             assert page.locator('.atlas-region').count()==7
             page.wait_for_function("() => document.querySelectorAll('.globe-country').length===242")
             assert page.locator('.atlas-globe').is_visible()
+            page.wait_for_function("() => document.querySelector('#atlas-geo-status').textContent.includes('88')")
+            page.locator('#atlas-geography input[value=mountain]').check()
+            page.locator('#atlas-geo-select').select_option('Q40758')
+            assert 'Damavand' in page.locator('#atlas-geo-details').inner_text()
+            page.locator('#atlas-geo-details button').click()
+            page.locator('#atlas-geography input[value=mountain]').uncheck()
             page.locator('#atlas-search').fill('Oman')
             page.get_by_role('button',name='عمان — Oman',exact=True).click()
             page.wait_for_function("() => [...document.querySelectorAll('#atlas-facts .flag-variants img')].length===2 && [...document.querySelectorAll('#atlas-facts .flag-variants img')].every(x=>x.naturalWidth>0)")
@@ -52,9 +58,9 @@ with zipfile.ZipFile(apk) as z:
             page.locator('.quiz-side-arrow.next').click()
             assert page.locator('.quiz-swap-button').get_attribute('aria-pressed')=='true'
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
-            assert page.locator('footer').inner_text().find('1.3.1')>=0
+            assert page.locator('footer').inner_text().find('1.4.0')>=0
             page.locator('#about-open').click()
-            page.wait_for_function("document.querySelector('#about-details').textContent.includes('1.3.1')")
+            page.wait_for_function("document.querySelector('#about-details').textContent.includes('1.4.0')")
             assert 'ir.masirad.flags' in page.locator('#about-details').inner_text()
             page.locator('#about-close').click()
             assert page.locator('.options .name-en').count()==4
