@@ -1,1 +1,3 @@
-# Flags
+# Flags 0.1.0
+Persian modular geography game. Educational alpha: 14 project-authored country drafts across six continents and original SVG drawings. The economy categories are illustrative, not verified current rankings; individual factual and flag geometry review pending. Reference sources: https://www.wikidata.org/wiki/Wikidata:Licensing (CC0 structured data), https://unstats.un.org/unsd/methodology/m49/ (regional taxonomy), https://european-union.europa.eu/principles-countries-history/eu-countries/greece_en (Greece). National symbol usage restrictions still apply. No commercial artwork copied. Full 195-country dataset is not included.
+Docker: run bash install.sh; expose only behind HTTPS reverse proxy. Admin: /admin.html. Embed via iframe or import game.js and use <flags-game> with same-origin API. Every version requires commit, tag and release before deployment.
