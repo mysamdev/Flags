@@ -4,3 +4,6 @@ Docker: run bash install.sh; expose only behind HTTPS reverse proxy. Admin: /adm
 
 ## Web 0.2.0 / PWA 0.1.0
 Flashcard UI contract: docs/UI-UX.md. PWA install via supported browser, offline public cards after first successful cache, explicit update button when a new worker waits. Admin remains online-only. Test: python3 -m unittest discover -s tests; FLAGS_TEST_URL=http://127.0.0.1:8196 python tests/browser_ui.py (Playwright Chromium). Native APKs are separate future builds, not PWA artifacts. Rollback: use previous tagged source and image, preserve .env and flags_data volume.
+
+## Web 0.3.0 / PWA 0.2.0
+195 country records with CC0 Wikidata metadata and original schema. Public-domain/CC0 flag files admitted only after individual Commons metadata and SVG safety checks; existing original artwork remains draft where no replacement is available. See public/flag-provenance.json and docs/data-import-report.json. Missing flags and missing economy/city data are explicitly shown as incomplete. National symbol restrictions still apply. The import was stopped by HTTP 429; respect rate limits before refreshing. No claim of exhaustive verified data or exclusive ownership of public domain assets. Country language fields may contain regional or disputed classifications and need individual review.

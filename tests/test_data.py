@@ -1,11 +1,18 @@
-import json,unittest,pathlib,xml.etree.ElementTree as ET
+import json,unittest,pathlib,xml.etree.ElementTree as ET,hashlib
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 class DataTest(unittest.TestCase):
- def test_seed(self):
+ def test_catalogue(self):
     rows=json.loads((ROOT/'public/countries.json').read_text())
-    self.assertEqual(len(rows),len({r['code'] for r in rows}))
+    prov=json.loads((ROOT/'public/flag-provenance.json').read_text())
+    self.assertEqual(len(rows),195)
+    self.assertEqual(len({r['code'] for r in rows}),195)
     self.assertEqual(len({r['continent'] for r in rows}),6)
     for r in rows:
-        self.assertTrue(all(r[f] for f in ['native','sample','language','currency','capital','cities','industry','exports','imports']))
-        ET.parse(ROOT/'public'/r['flag'])
+        self.assertTrue(all(r[f] for f in ['name','capital','currency','source','review']))
+        if r['flag']:
+            p=ROOT/'public'/r['flag'];ET.parse(p)
+            a=prov[r['code']]
+            self.assertIn(a['license'],['Public domain','CC0','CC0 1.0','project-authored draft'])
+            if 'sha256' in a:self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(),a['sha256'])
+        else:self.assertNotIn(r['code'],prov)
 if __name__=='__main__':unittest.main()
