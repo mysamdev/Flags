@@ -1,5 +1,5 @@
 
-const CACHE='flags-pwa-0.2.3-web-0.3.3';const CORE=['./','./index.html','./style.css','./game.js','./theme.js','./shell.js','./about.js','./build-info.json','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./api/countries','./api/config'];const urls=new Set(CORE.map(x=>new URL(x,self.registration.scope).href));
+const CACHE='flags-pwa-0.2.4-web-0.3.4';const CORE=['./','./index.html','./style.css','./game.js','./theme.js','./shell.js','./about.js','./build-info.json','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./api/countries','./api/config'];const urls=new Set(CORE.map(x=>new URL(x,self.registration.scope).href));
 self.addEventListener('install',e=>e.waitUntil((async()=>{let c=await caches.open(CACHE);await c.addAll(CORE);let d=await (await c.match(new URL('./api/countries',self.registration.scope))).json();await c.addAll(d.filter(r=>r.flag).map(r=>new URL(r.flag,self.registration.scope).href))})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(let k of await caches.keys())if(k.startsWith('flags-pwa-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
 self.addEventListener('message',e=>{if(e.data==='ACTIVATE')self.skipWaiting()});

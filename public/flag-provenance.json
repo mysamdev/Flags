@@ -14,11 +14,12 @@
     "sha256": "2eb3d53df8f3f845dfafff448fb165647c8e3ed2b2f08296af1080fece92ad35"
   },
   "AF": {
-    "file": "File:Flag of the Taliban.svg",
-    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg",
-    "license": "Public domain",
-    "restrictions": "terrorism|noresize|insignia",
-    "sha256": "fc326ebb964d9a50e31984495d1cf94f810a8af2ecaac5615001358404a389be"
+    "file": "File:Flag of Afghanistan (2004–2021, variant).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Afghanistan_(2004%E2%80%932021,_variant).svg",
+    "license": "CC0",
+    "restrictions": "insignia",
+    "sha256": "f05668f60d82e032d82767b1ca4f9655ba58d39f520466bc70519784abe704f8",
+    "variant": "Republic tricolor, 2004–2013 design; educational display choice"
   },
   "AG": {
     "file": "File:Flag of Antigua and Barbuda.svg",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.4
+- Afghanistan educational default: CC0 republic tricolor (2004–2013 design), with historical/current-use note after reveal. No claim that it is the current de facto government flag. PWA 0.2.4; Android 1.0.2, versionCode 3.
+
+
 ## 0.3.3
 - English country names for all 195 profiles, bilingual flag choices and card details, English search.
 - About dialog with platform-specific build metadata, release links and accessible dismissal.
