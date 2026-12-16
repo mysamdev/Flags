@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.6.0
+- Rotatable orthographic globe, local geometry, touch rotation/pinch, country selection, search focus, three map styles and ocean labels. Flat atlas remains available; preference saved. Paint mode with locally saved colors and JSON export; 10-question map quiz with one score per answer. No terrain/building model. PWA 0.5.0; Android source 1.2.0 (build 5).
+
 ## 0.5.0
 - Interactive 1:50m country atlas, pan, zoom, touch/pinch, bilingual hover, country info, search, continent filter, expanded view and flashcard link. 195 catalogue countries, 242 map units. Natural Earth public domain; approximate boundaries.
 - PWA 0.4.0. Android 1.1.0 source prepared, signed release pending.

@@ -5,7 +5,7 @@ with sync_playwright() as p:
  b=p.chromium.launch(args=['--no-sandbox'])
  for width in [320,390,1100,1440]:
   ctx=b.new_context(viewport={'width':width,'height':1000},reduced_motion='reduce')
-  page=ctx.new_page();page.goto(base);page.locator('.picture').wait_for()
+  page=ctx.new_page();page.goto(base);page.locator('.picture').wait_for();page.locator('#atlas-view').select_option('flat')
   assert page.locator('.atlas-country').count()==242
   assert page.locator('.atlas-region').count()==7
   assert page.locator('.atlas-country[data-code]:not([data-code=""])').count()>=195
@@ -44,7 +44,7 @@ with sync_playwright() as p:
   print('PASS map hover/click, pan, wheel, region, search, flashcard, expand',width)
   ctx.close()
  ctx=b.new_context(viewport={'width':390,'height':900},has_touch=True,is_mobile=True)
- page=ctx.new_page();page.goto(base);page.locator('.picture').wait_for()
+ page=ctx.new_page();page.goto(base);page.locator('.picture').wait_for();page.locator('#atlas-view').select_option('flat')
  svg=page.locator('.atlas-map');svg.scroll_into_view_if_needed();box=svg.bounding_box();x=box['x']+box['width']/2;y=box['y']+box['height']/2
  c=ctx.new_cdp_session(page)
  def touches(t,pts):c.send('Input.dispatchTouchEvent',{'type':t,'touchPoints':[{'x':a,'y':b,'id':i} for i,(a,b) in enumerate(pts)]})
@@ -56,7 +56,7 @@ with sync_playwright() as p:
  page.locator('#atlas-search').fill('Canada');page.locator('#atlas-results button').first.tap()
  assert 'Canada' in page.locator('#atlas-country-title').inner_text()
  page.evaluate('navigator.serviceWorker.ready');page.wait_for_function('!!navigator.serviceWorker.controller')
- ctx.set_offline(True);page.reload();page.locator('.picture').wait_for();page.locator('#atlas-search').fill('Iran');page.locator('#atlas-results button').first.tap()
+ ctx.set_offline(True);page.reload();page.locator('.picture').wait_for();page.locator('#atlas-view').select_option('flat');page.locator('#atlas-search').fill('Iran');page.locator('#atlas-results button').first.tap()
  assert 'Iran' in page.locator('#atlas-country-title').inner_text()
  print('PASS mobile touch and offline');ctx.close();b.close()
 

@@ -6,5 +6,14 @@
   "scale": "1:50m",
   "catalogue_coverage": 195,
   "map_units": 242,
-  "method": "Natural Earth admin-0 features; ISO_A2/EH match, catalogue continent convention; territories without catalogue data are labelled separately. Political boundaries not authoritative."
+  "method": "Natural Earth admin-0 features; ISO_A2/EH match, catalogue continent convention; territories without catalogue data are labelled separately. Political boundaries not authoritative.",
+  "globe": {
+    "projection": "orthographic; near hemisphere only",
+    "source_sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+    "simplification_degrees": 0.12,
+    "features": 242,
+    "geometry_sha256": "119eb35700296241c0f9f2c8fcaceae68a30931d0e98c67a3b986d02dd8c5a60",
+    "third_party_notices": "public/globe-licenses.json",
+    "limitations": "educational simplified geometry; no satellite imagery, terrain or building mesh"
+  }
 }

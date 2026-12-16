@@ -1,7 +1,7 @@
 import json,sys,zipfile,mimetypes
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.1.0.apk')
+apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.2.0.apk')
 with zipfile.ZipFile(apk) as z:
     names=set(z.namelist()); assert 'classes.dex' in names and 'AndroidManifest.xml' in names
     base='assets/game/'
@@ -28,9 +28,12 @@ with zipfile.ZipFile(apk) as z:
             page=context.new_page();page.route('**/*',handle);page.goto(host)
             page.locator('.picture').wait_for()
             assert page.locator('.atlas-region').count()==7
+            page.wait_for_function("() => document.querySelectorAll('.globe-country').length===242")
+            assert page.locator('.atlas-globe').is_visible()
             page.locator('#atlas-search').fill('Iran')
             page.locator('#atlas-results button').first.click()
             assert 'Iran' in page.locator('#atlas-country-title').inner_text()
+            page.wait_for_function("() => document.querySelector('.globe-country[data-code=IR]').getAttribute('d')?.length>0")
             page.locator('#atlas-close').click()
             assert '۱۹۵' in page.locator('.counter').inner_text()
             page.locator('.flip-button').click()
@@ -44,9 +47,9 @@ with zipfile.ZipFile(apk) as z:
             page.locator('.quiz-side-arrow.next').click()
             assert page.locator('.quiz-swap-button').get_attribute('aria-pressed')=='true'
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
-            assert page.locator('footer').inner_text().find('1.1.0')>=0
+            assert page.locator('footer').inner_text().find('1.2.0')>=0
             page.locator('#about-open').click()
-            page.wait_for_function("document.querySelector('#about-details').textContent.includes('1.1.0')")
+            page.wait_for_function("document.querySelector('#about-details').textContent.includes('1.2.0')")
             assert 'ir.masirad.flags' in page.locator('#about-details').inner_text()
             page.locator('#about-close').click()
             assert page.locator('.options .name-en').count()==4

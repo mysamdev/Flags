@@ -13,3 +13,6 @@ VersionCode 2, game 0.3.3, same package and publisher. Bilingual country names a
 
 ## Android 1.1.0
 VersionCode 4, game 0.4.0, fully bundled interactive atlas and bilingual existing catalogue values. Natural Earth map source in docs/atlas-source.json. No network permission. Real-device upgrade remains a separate test.
+
+## Android 1.2.0
+VersionCode 5, game engine 0.6.0; offline Globe and flat map, paint and map quiz. Local D3 libraries and notices bundled. Browser-only color export hidden in Android. Actual device installation/upgrade remains separate.
