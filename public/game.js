@@ -50,7 +50,20 @@ export class FlagsGame extends HTMLElement{
   inner.append(front,back);shell.append(inner);rail.append(prev,shell,next);visual.append(position,rail,flip,hint);
   const nav=el('div',undefined,'quiz-bottom-nav');nav.append(prevBtn,nextBtn);
   const restart=button('شروع مجدد آزمون',()=>{if(this.total&&!confirm('امتیاز و پاسخ‌های این آزمون پاک شود؟'))return;this.resetQuiz();this.show()},'quiz-restart');
-  side.append(score,progress,title,opts,status,nav,restart);layout.append(visual,side);p.append(layout);
+  side.append(score,progress,title,opts,status,nav,restart);
+  const toolbar=el('div',undefined,'quiz-layout-toolbar');
+  let swapped=pref('quiz-columns','flag-right')==='flag-left';
+  const swap=button('⇄ جابه‌جایی ستون‌ها',()=>{swapped=!swapped;save('quiz-columns',swapped?'flag-left':'flag-right');applyOrder()},'quiz-swap-button');
+  const layoutStatus=el('small',undefined,'quiz-layout-status muted');layoutStatus.setAttribute('aria-live','polite');
+  swap.setAttribute('aria-label','جابه‌جایی ستون‌ها');swap.title='تغییر جای کارت و گزینه‌ها';
+  function applyOrder(){
+    // Move existing nodes; never recreate a question or reset its reveal/score.
+    layout.classList.toggle('swapped',swapped);
+    if(swapped)layout.append(side,visual);else layout.append(visual,side);
+    swap.setAttribute('aria-pressed',String(swapped));
+    layoutStatus.textContent=swapped?'گزینه‌ها در اولویت نمایش':'پرچم در اولویت نمایش';
+  }
+  toolbar.append(swap,layoutStatus);p.append(toolbar,layout);applyOrder();
   function setReveal(value){
     if(state.answer===null)return;
     if(value&&!back.childElementCount)back.append(this.details(c));

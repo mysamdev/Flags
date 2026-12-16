@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2
+- Quiz column swap button, persisted layout preference, responsive stacked order; preserve existing answer, score, reveal and navigation.
+- PWA 0.2.2.
+
+
 ## 0.3.1
 - Two-column quiz: flip-card and side arrows on the right, options and score on the left; stacked mobile.
 - Answer-gated reveal and next, previous-question review without duplicate score, stable options, explicit restart.

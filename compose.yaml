@@ -1,7 +1,7 @@
 services:
   flags:
     build: .
-    image: flags:0.3.1
+    image: flags:0.3.2
     restart: unless-stopped
     env_file: .env
     ports:

@@ -29,3 +29,11 @@
 .quiz-restart{margin-top:10px;width:100%;color:var(--muted);background:transparent}
 @media(max-width:780px){.quiz-layout{grid-template-columns:1fr}.quiz-shell .face{min-height:200px}.quiz-shell .flag{height:clamp(120px,38vw,240px)}}
 @media(max-width:390px){.quiz-visual-col,.quiz-options-col{padding:8px}.quiz-card-rail{grid-template-columns:36px minmax(0,1fr) 36px;gap:4px}.quiz-side-arrow{width:36px}.quiz-shell .face{padding:5px}.quiz-shell .facts-table th,.quiz-shell .facts-table td{padding:5px 3px}}
+
+/* User-controlled quiz panel order; preserve RTL inside both panels. */
+.quiz-layout-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px;text-align:right}
+.quiz-swap-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:bold}
+.quiz-swap-button[aria-pressed=true]{background:var(--soft);border-color:var(--accent)}
+.quiz-layout-status{line-height:1.6}
+@media(min-width:781px){.quiz-layout.swapped{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}}
+@media(max-width:390px){.quiz-layout-toolbar{gap:6px}.quiz-swap-button{width:100%}}
