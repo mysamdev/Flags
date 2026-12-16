@@ -31,11 +31,11 @@ with sync_playwright() as p:
         assert page.locator('html').get_attribute('data-theme') in ['dark','light']
         page.locator('.controls select').nth(2).select_option('flag')
         assert page.locator('.options button').count()==4
-        assert page.get_by_role('button',name='سؤال بعدی').is_disabled()
+        assert page.get_by_role('button',name='سؤال بعدی',exact=True).is_disabled()
         page.locator('.options button').first.click()
         assert page.locator('.options button:disabled').count()==4
-        assert page.get_by_role('button',name='سؤال بعدی').is_enabled()
-        page.get_by_role('button',name='سؤال بعدی').click()
+        assert page.get_by_role('button',name='سؤال بعدی',exact=True).is_enabled()
+        page.get_by_role('button',name='سؤال بعدی',exact=True).click()
         assert page.locator('.options button:disabled').count()==0
         print('PASS UI',width)
         context.close()

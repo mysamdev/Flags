@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1
+- Two-column quiz: flip-card and side arrows on the right, options and score on the left; stacked mobile.
+- Answer-gated reveal and next, previous-question review without duplicate score, stable options, explicit restart.
+- PWA 0.2.1, public data unchanged.
+
+
 ## 0.3.0
 - 195-country factual catalogue, search and missing-data states; 45 available SVG flags, individually recorded provenance.
 - Flag quiz excludes absent artwork; PWA offline cache excludes missing assets. PWA 0.2.0.
