@@ -16,3 +16,6 @@ VersionCode 4, game 0.4.0, fully bundled interactive atlas and bilingual existin
 
 ## Android 1.2.0
 VersionCode 5, game engine 0.6.0; offline Globe and flat map, paint and map quiz. Local D3 libraries and notices bundled. Browser-only color export hidden in Android. Actual device installation/upgrade remains separate.
+
+## Android 1.3.0
+Build 6; 194 flags, local study progress and Globe quiz selection fix. Same publisher identity. Physical device verification pending.

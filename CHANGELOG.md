@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.0
+- 149 additional individual public-domain/CC0 flag SVGs, 194/195 coverage. Oman excluded pending compatible license. Preserve curated flags and existing data.
+- Explicit local study marks shared by atlas and flashcards, progress indicator, no map-quiz score changes. Fix globe selection marker during map quiz.
+- PWA 0.6.0, Android 1.3.0 (build 6).
+
 ## 0.6.0
 - Rotatable orthographic globe, local geometry, touch rotation/pinch, country selection, search focus, three map styles and ocean labels. Flat atlas remains available; preference saved. Paint mode with locally saved colors and JSON export; 10-question map quiz with one score per answer. No terrain/building model. PWA 0.5.0; Android source 1.2.0 (build 5).
 

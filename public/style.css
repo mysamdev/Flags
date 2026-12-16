@@ -167,3 +167,10 @@
 .atlas[data-activity=quiz] .atlas-country.is-painted,.atlas[data-activity=quiz] .globe-country.is-painted{fill:#99b8ae!important}
 .atlas[data-activity=quiz] .atlas-country.quiz-target,.atlas[data-activity=quiz] .globe-country.quiz-target{fill:#12804d!important}
 .atlas[data-activity=quiz] .atlas-country.quiz-wrong,.atlas[data-activity=quiz] .globe-country.quiz-wrong{fill:#b72f43!important}
+.atlas-study-summary{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;margin:12px 0;color:var(--muted)}
+.atlas-study-summary progress{flex:1;min-width:80px;accent-color:var(--accent);height:12px}
+.study-mark[aria-pressed=true],#atlas-study[aria-pressed=true]{background:var(--accent);color:var(--accent-text)}
+.atlas:not([data-activity=quiz]) .atlas-country.is-studied,.atlas:not([data-activity=quiz]) .globe-country.is-studied{stroke:#10634b;stroke-width:1.6}
+.atlas[data-activity=quiz] .globe-pin{visibility:hidden!important}
+#atlas-quiz-result{display:block;flex:1 1 100%;min-height:3em;overflow-wrap:anywhere}
+#atlas-quiz-result:empty{display:block}

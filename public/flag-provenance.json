@@ -290,5 +290,1197 @@
     "license": "Public domain",
     "restrictions": "insignia",
     "sha256": "1daaa17db7cab64e49bd4553ff0705cd7e480c533c628605789fe956ad57fa45"
+  },
+  "CD": {
+    "file": "File:Flag of the Democratic Republic of the Congo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "1726e2b7e9ddc9de5d9f851e84ea6df9c3c14bdb",
+    "sha256": "c862865e11e9bac140fa7d4a3b99c131bfedc98e178d747ac3fe8a0341dd3945"
+  },
+  "CG": {
+    "file": "File:Flag of the Republic of the Congo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_the_Congo.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "722928050e6d15c139c705034eaaf5a78da513b5",
+    "sha256": "79b0117de76bf4ba824f21dc1320584d9f74337b2290e4ac1c12eefd72820c5c"
+  },
+  "CH": {
+    "file": "File:Flag of Switzerland.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "b59554bc284833d9f890531c537d862210d2215f",
+    "sha256": "900a0befb655721c1b52b5ec2754f2f553f52b230443aaf016cc224e6a0707ce"
+  },
+  "CI": {
+    "file": "File:Flag of Côte d'Ivoire.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_C%C3%B4te_d%27Ivoire.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "61b0985070dadccab89b476503a94aa38f1393fd",
+    "sha256": "86101b1e1c4f9fe1caea981d5f81994c9939c005aef3d7af8c3a1c2620132736"
+  },
+  "CM": {
+    "file": "File:Flag of Cameroon.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cameroon.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "f51d50f8b4bda05e41463d108a4f11e59d0cbd15",
+    "sha256": "858909de3843d2a3755820310e57ebac2a442fba116f2dcda35e14659eff153e"
+  },
+  "CN": {
+    "file": "File:Flag of the People's Republic of China.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
+    "license": "Public domain",
+    "restrictions": "insignia|communist",
+    "source_sha1": "e8782cb5c16e9b68b3b1539267ae99f726da0227",
+    "sha256": "5fce7409cd290e6b3c5ecd09c0d2c400ae459e3d59c6c0539793ac0e803d0179"
+  },
+  "CR": {
+    "file": "File:Flag of Costa Rica.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Costa_Rica.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "c34ebf92545fbf770469c05c5d79fa1102cf2c1e",
+    "sha256": "fe4927d79e735bd7765cba91830b28c7e2aacc316365f5d8d2cea3f1e75167ac"
+  },
+  "CU": {
+    "file": "File:Flag of Cuba.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg",
+    "license": "Public domain",
+    "restrictions": "insignia|communist",
+    "source_sha1": "7602a27f1a47b84f621ed7fab13ed2451f31f7f8",
+    "sha256": "40bf19be4756ad71ee67f889b6c3880ac2114a105c608c9453d89a6064558886"
+  },
+  "CY": {
+    "file": "File:Flag of Cyprus.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "ba2288142abed21b6615f7ba24705c72972827c1",
+    "sha256": "6b7eb910db8e80c07b15c12875b3aab1e08882904461de46f7cde9711b683c5e"
+  },
+  "CZ": {
+    "file": "File:Flag of the Czech Republic.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg",
+    "license": "Public domain",
+    "restrictions": "communist",
+    "source_sha1": "1f52e6f58d295f3b764784cca775b96e86f45b2d",
+    "sha256": "b68e2109de7e1ead469214b96e3c9ee8b69a7e6e4e6ac1096998500ab7b02d1c"
+  },
+  "DJ": {
+    "file": "File:Flag of Djibouti.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Djibouti.svg",
+    "license": "Public domain",
+    "restrictions": "",
+    "source_sha1": "f744727d6cc835328afc6b5c5291ed1be79b471a",
+    "sha256": "3c59dd181f5701aebb4c1602ae39430932a1075ee1d23d3aaea221c3ed45584f"
+  },
+  "DK": {
+    "file": "File:Flag of Denmark.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Denmark.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "f22f7a2eb507e529f963ad514a03e0ca1bfd6cc6",
+    "sha256": "f27c3fa734ea66c662061219e8cc21f886cf36f798f822fca27e55c84afe8648"
+  },
+  "DM": {
+    "file": "File:Flag of Dominica.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Dominica.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "74b9a24488678b5afed1337bbd002a5d6d9bdf11",
+    "sha256": "2b4ef1688f9b154efc8d2018089da54758e5dad6adeb75059fe213c4209fe2e8"
+  },
+  "DO": {
+    "file": "File:Flag of the Dominican Republic.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Dominican_Republic.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "1593746a787f6d9d7e95068c14949a4cae211616",
+    "sha256": "abf70de3568a7ea4c502cf1d9972a8a7dc00ce05358eacc2336aff7851de3240"
+  },
+  "DZ": {
+    "file": "File:Flag of Algeria.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "8664749d5bd40091a7b408045f61da79175102fc",
+    "sha256": "35fe9924da28ee1efefce8c62f18d88fb890c1fbb247040d92291eb89bcd83d7"
+  },
+  "EC": {
+    "file": "File:Flag of Ecuador.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "784256b8eedc7c56fb0eb0557b06a66605b4dad9",
+    "sha256": "b6579b12e0f49555d608ee7a59e82aa932d4481af439f936bf1009e115f2d20e"
+  },
+  "EE": {
+    "file": "File:Flag of Estonia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "32a8f18b8dff63f48888bae1513ec1f235461380",
+    "sha256": "2ec2c11b0dc6c410a21bb1275930ee5403ffde4084b6733a3847a7027290119d"
+  },
+  "EG": {
+    "file": "File:Flag of Egypt.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "16fdb21de3768547227e8aecc3afb73387bd54eb",
+    "sha256": "031b7bebb493d69f092a6c9a4aed4b66d8ce13e72ab8dd99f1f8a040f4447e53"
+  },
+  "ER": {
+    "file": "File:Flag of Eritrea.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Eritrea.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "7adfdf3f7308e3aaf6eaec98a3a33e9ccd1bad34",
+    "sha256": "71b773bfa5b33e52eb020c7eff52736532aded5b354d01ff5b13d5f528251c08"
+  },
+  "ES": {
+    "file": "File:Flag of Spain.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "74282630c92cd0c990c0c32f09352a1ad927a342",
+    "sha256": "af0b860424a9bd6af63dce070d7f7cb4c7b490c6269fc1cd4f35c45679a20500"
+  },
+  "ET": {
+    "file": "File:Flag of Ethiopia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "26ad16f073f8bca5f5513701c2080f36bfbd9aec",
+    "sha256": "f1feaa7f773dfaf2e95787788922d4e4c768170fb3764860a26ec548a2acbd05"
+  },
+  "FI": {
+    "file": "File:Flag of Finland.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "4ba6e5300c3ddd64f581df014e3aea3ad7254882",
+    "sha256": "644a2d69b1a97f4e71b4a8341916a321ef9b2666774d3e12a7c0d95f56e7f2b3"
+  },
+  "FJ": {
+    "file": "File:Flag of Fiji.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "8b84e2748717be49d30aa7118419bcd2f8bbff6c",
+    "sha256": "e2c0c872c02b315510c6923a7913d1783accabab0ea1eef103a3f23165af320f"
+  },
+  "FM": {
+    "file": "File:Flag of the Federated States of Micronesia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Federated_States_of_Micronesia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "5d912fb3d8a68406cea70e2918b9d7355c0218ef",
+    "sha256": "1b77fbb8bdd4d4a11a8b3f020728844f7fbd75e2e9b844f56eabc98d09f95313"
+  },
+  "GA": {
+    "file": "File:Flag of Gabon.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Gabon.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "c2f2a45ff885946a5104d677c05b4b6a3a7909d3",
+    "sha256": "43e2be0bceff86a5e9611d197478256416e2ed1b106b9df24651d553bc87b41f"
+  },
+  "GB": {
+    "file": "File:Flag of the United Kingdom (3-5).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "18b6a6db1e9d736dbf26182edbe63b299134fd7c",
+    "sha256": "b93bb15033d6c2219f290121d40c0a741765bd4b077ebcf5a5b0d917ff725a28"
+  },
+  "GD": {
+    "file": "File:Flag of Grenada.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Grenada.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "b58f6e45838470a00038f4518a6d243d0739a6f6",
+    "sha256": "a2068c160dddaf85e5ac16423100c50d1970990a7468f3e81eed2d11426c689a"
+  },
+  "GE": {
+    "file": "File:Flag of Georgia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Georgia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "d2e14ff7685e68eba86f65731f10d827e45450a7",
+    "sha256": "0be14c9858af6deb6b913b42a091ee99b01405accc89acce3b88446422b2c951"
+  },
+  "GM": {
+    "file": "File:Flag of The Gambia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_The_Gambia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "914ff45b1f0d55300ef60d0cb7912db71631ce09",
+    "sha256": "1f95fb77a8b0965a07052d4dd19f18a0114a962194da8e9a1adb75d135c6ddda"
+  },
+  "GN": {
+    "file": "File:Flag of Guinea.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "f875245fffdc4f51c954976455093b97e2b53e72",
+    "sha256": "4932e18d832d6a781bc00400b69136cc9406234d3800e1e66ea809550a84b423"
+  },
+  "GQ": {
+    "file": "File:Flag of Equatorial Guinea.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Equatorial_Guinea.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "03062e98fb255b5c96760be9f91dc9d7a8e879b0",
+    "sha256": "88d8921155c8d8d664afc4a417b3947643d51428cff237dcd43c9d0a366af653"
+  },
+  "GT": {
+    "file": "File:Flag of Guatemala.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guatemala.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "c6eef241fbe63821ebf65572f4c709ea46a90dd1",
+    "sha256": "46f3b0c5a8db682596b47c2bb786c6f5a40f8b785b9d19572cb2040b3bdfe21a"
+  },
+  "GW": {
+    "file": "File:Flag of Guinea-Bissau.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea-Bissau.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "83a98160e6c20f2064f2799941628ab395853252",
+    "sha256": "198766a42c30435f0683a57cdfc5c3948d8ce1d011950a4a7f587bfae185057f"
+  },
+  "GY": {
+    "file": "File:Flag of Guyana.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guyana.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "70bf8e2dd672afab02ba486414d571f501634543",
+    "sha256": "680182ee72c03b97bf3d51650f8f0f85ef56365344d62a10b33397fbe7d11d8d"
+  },
+  "HN": {
+    "file": "File:Flag of Honduras (1949–2022, 2026–present).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Honduras_(1949%E2%80%932022,_2026%E2%80%93present).svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "f7beffafe4d697c80368c564007ed98d787e4bc6",
+    "sha256": "9b16a4626ae4f9a4f352b8ab1083643ada57eb3b92b5bc265ca4db4c47f3f772"
+  },
+  "HR": {
+    "file": "File:Flag of Croatia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "5327750b478604bb3e73f47c30ab08dfb196282d",
+    "sha256": "220af373c5701c4f4c09a6e1765305f571442940a3c921bd2daac483761b2a8f"
+  },
+  "HT": {
+    "file": "File:Flag of Haiti.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "c94c1bd328e4321c9f0f3872cdfd6b79bd42cac6",
+    "sha256": "3512c10d45823289a610da6477788847578e6ea9b70328bcc25e0d4cbef42dcb"
+  },
+  "HU": {
+    "file": "File:Flag of Hungary.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "a7f7e6bcf8b6a00cbd3f26459f97a83105a5579b",
+    "sha256": "2e52f26ef457b26f2b9c7716ba3e0b86ddbcd952052e04da38123a2c2ffbd870"
+  },
+  "ID": {
+    "file": "File:Flag of Indonesia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "0ca13a2bf4045886b3926eb9ed58bdf2245da7d3",
+    "sha256": "2ab57d2d418baba7b0ff55729435d0c780ca52a98b754f92d44e96cd1399dae5"
+  },
+  "IE": {
+    "file": "File:Flag of Ireland.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "fb73800615b9414c8f48323c96b121898523fea0",
+    "sha256": "96c46e68d8588fd10d30bcb3ff7b9ab4ffb08c41902aa5455c99722bce676e69"
+  },
+  "IL": {
+    "file": "File:Flag of Israel.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg",
+    "license": "Public domain",
+    "restrictions": "israelflag|insignia",
+    "source_sha1": "c1bcb4a8adaf066ad105f8c48a17a2f947b3f14a",
+    "sha256": "a5732410968d238f8a506a455bd7be7fea2908d0abcf638020fbe7b58bd4ad2f"
+  },
+  "IN": {
+    "file": "File:Flag of India.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "e69ebcb30211f4f175bd61942547946a97c7340e",
+    "sha256": "95d7239707482165fbc0f685d5f493633639f16771c1fef9701f7ee66dcdf343"
+  },
+  "IQ": {
+    "file": "File:Flag of Iraq.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "cd3e16ff42b30a1bd464dc8d1321a516d48e513c",
+    "sha256": "2a3ac265b9efcfb0b8761b753b8dba85b63af329deed39dc7a363e61dad70667"
+  },
+  "IR": {
+    "file": "File:Flag of Iran.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Iran.svg",
+    "license": "Public domain",
+    "restrictions": "insignia|noresize",
+    "source_sha1": "41993e3fe7cd02a33f2b8ff95f3403ceb2accec8",
+    "sha256": "c1d6eb64f7060fb362ad8efd0205cdd37c7443fa1f009b9882feede56022009c"
+  },
+  "IS": {
+    "file": "File:Flag of Iceland.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "4fcd6e0f507312e9c58cf342abc97569a6d6af0e",
+    "sha256": "225f2c249cb0ae48bb954cc768c49f3f7143ae6150c0a44f58cedbb6a9a995b4"
+  },
+  "JO": {
+    "file": "File:Flag of Jordan.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Jordan.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "db728803f7a54a7d8ad2ddb6ffd9f0bb2cff8d88",
+    "sha256": "7a044c4d0f995a5dafe157e4554e4b9bc5e77ab303c6a04685999cc1930f79dc"
+  },
+  "KE": {
+    "file": "File:Flag of Kenya.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "e54aa68b93edb5a61e5c23a9fd480c9f4cc85905",
+    "sha256": "4e750d2b4aba128580e40052630883aee27419dcbd87ea44a4ede609e7c42a1b"
+  },
+  "KG": {
+    "file": "File:Flag of Kyrgyzstan.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "5cd47b048e3b7314ac62f97b7415faab2741410c",
+    "sha256": "d6baff517bb0b83b0a6e8b8e650534b8420da5940dd758646e239e7429f7e29e"
+  },
+  "KH": {
+    "file": "File:Flag of Cambodia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "2912059b3cbe85eb379a3317aa1d824f5c3ac352",
+    "sha256": "d3e7df02fdb48d08e6784f4c3eead2c026fe458a8cdea8d09c78cded471eac35"
+  },
+  "KI": {
+    "file": "File:Flag of Kiribati.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kiribati.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "18fbc14a413988b646dd1ef557dd8c2aa6369093",
+    "sha256": "ddefae7f5a49fffb9228ce2a47016d6b5390fb5bf2ff441df66867f20c2b51e3"
+  },
+  "KM": {
+    "file": "File:Flag of the Comoros.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Comoros.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "bbb26f3bc09901ba55c0b63e4f8298398b525553",
+    "sha256": "0ffec041c6beb361c09810fac90016894c475049f956675af45ae90340a69d2c"
+  },
+  "KN": {
+    "file": "File:Flag of Saint Kitts and Nevis.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Kitts_and_Nevis.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "5935e9985294bebe291d30bc099d68c08bbf2805",
+    "sha256": "c1b62da9d8c296b824f6ec45839f983f865ae2e1e04dbe873ee915d8bd06430b"
+  },
+  "KP": {
+    "file": "File:Flag of North Korea (Naenara Oct 2026).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Korea_(Naenara_Oct_2026).svg",
+    "license": "Public domain",
+    "restrictions": "insignia|communist",
+    "source_sha1": "e20dafa7d2f87316ac898cc0e5851f6a2b12a0f1",
+    "sha256": "0d8021dcac4c1977c37a64f6614081a782879489e0f85f47b37051bcecb8677e"
+  },
+  "KR": {
+    "file": "File:Flag of South Korea.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "c2586af8d4b164b684d206037e4278af3c8d53c2",
+    "sha256": "d8ec2a77a317c28617cbd5e7114c3ec9697120670e343ede5ee5bd0b1b4cd110"
+  },
+  "KW": {
+    "file": "File:Flag of Kuwait.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kuwait.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "589656efc705b4306eb65712f0b673832c4d0f7b",
+    "sha256": "b550075b6f53c591fabdcd505be66c5085dff0168edd9a96c6b3c1d939e8bcbb"
+  },
+  "KZ": {
+    "file": "File:Flag of Kazakhstan.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "afc986e83e8d8f0993c1be542565f013a5a532e4",
+    "sha256": "bcf331e5a92785976aabe77aeac25de912e97d4e20557c521359e1033d1450af"
+  },
+  "LA": {
+    "file": "File:Flag of Laos.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Laos.svg",
+    "license": "Public domain",
+    "restrictions": "insignia|communist",
+    "source_sha1": "174a0ea4f9a200823118a05c0101a04be42a7ec6",
+    "sha256": "4d8b2ffd9f0565f534f6cafb6c389b31d538465ae8fefc72a42797959884b44a"
+  },
+  "LB": {
+    "file": "File:Flag of Lebanon.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "9a84bbac85fa8a4f4b66c1320c4f814786b07292",
+    "sha256": "ad184d36e7183828aecb2b3e6d05a92d454a4f01d478e38ce8c7db78d83e913c"
+  },
+  "LC": {
+    "file": "File:Flag of Saint Lucia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Lucia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "8d9b8d93b577570f5c44a45b7283440dac929d97",
+    "sha256": "79d6eec40542439c9e1c848f6c607209a1b8e7c36cb973267df69a6a3c612e74"
+  },
+  "LI": {
+    "file": "File:Flag of Liechtenstein.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Liechtenstein.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "645caaad65fc55c3dc5bd8daaa1dc7f16b691674",
+    "sha256": "b103062879cf21eafa60bbeb78f9974b26a656d49285eee9792c3fb4662478d1"
+  },
+  "LK": {
+    "file": "File:Flag of Sri Lanka.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "0047be60534be7ebe93dd3d870aea76de6f5ad7b",
+    "sha256": "eea9217df822c4b9a50001821453f73cb45d61df96086cec87cb4a2be2e066fd"
+  },
+  "LR": {
+    "file": "File:Flag of Liberia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Liberia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "3eb8d20b0e144a48bd9e7bd80a054a8d7cc84483",
+    "sha256": "278a8dc3053e743c55c46314226cce30a92e0d83aa47406a7f70df8c43aed3a7"
+  },
+  "LS": {
+    "file": "File:Flag of Lesotho.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Lesotho.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "fe5597e9fae3723f8b1401d829d314e0f58910ea",
+    "sha256": "5a7712cdaafa9b729531d9429f2eff4cc9d73542dd853b45d1239431478287cb"
+  },
+  "LT": {
+    "file": "File:Flag of Lithuania.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "b862c1efd7aa3166903f105493541b7e60f1e7a5",
+    "sha256": "9743f780184a60fc75a312b34151ff1a2699e0bf0d456eb91dcbae0472b4d566"
+  },
+  "LU": {
+    "file": "File:Flag of Luxembourg.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "82b0809e9809ce0ed139451900d498814ff9ccd1",
+    "sha256": "57c7d95e31cbb37cc41072b7c4c6149cc2286b37758c908e8335a4a7449cdf5e"
+  },
+  "LV": {
+    "file": "File:Flag of Latvia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "3ecc84528084eca74366107c211584d36ae9f451",
+    "sha256": "cf4a4e4291180ebb8c4af4970a3f74a6bd9693eed357c032be210c8d36f94b7b"
+  },
+  "LY": {
+    "file": "File:Flag of Libya.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "126b836bd743fa454520ece5851324a7da4db124",
+    "sha256": "f2a61cb08640dbdf133f21e02c69b89fe601ec415bb9785e6cdad492ff47987a"
+  },
+  "MA": {
+    "file": "File:Flag of Morocco.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "13012b16d6e31cbf00f6a935227078d23d7447f6",
+    "sha256": "576f97976dfd505c002d39b34eeef0f95f29e6396e26870b0a3887d7bb8e42b4"
+  },
+  "MC": {
+    "file": "File:Flag of Monaco.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Monaco.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "9ef05499283f6841cbd8d04d6c1b80d53f4198f4",
+    "sha256": "28d1941e74f7b9e235ad7b5ad740cbb33d6564394b8efa2cbd6a8701504b68af"
+  },
+  "MD": {
+    "file": "File:Flag of Moldova.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Moldova.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "869c141fd01ec0ae4f6d911b535b1e6e18049e74",
+    "sha256": "267604cb305206bdcc7856d49dab197ea4b1515fd4d200c29cdbdb07045055c8"
+  },
+  "ME": {
+    "file": "File:Flag of Montenegro.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Montenegro.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "f86b0fe1d4ea92663be574f03404f498c63cc254",
+    "sha256": "53761b966181c55a3c3853292cb55705ff4d9879f9b59f06601bd29d846a3bf6"
+  },
+  "MG": {
+    "file": "File:Flag of Madagascar.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Madagascar.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "c1010f7b8e3f10aa017af5f582d5c9190fe48b56",
+    "sha256": "a302a82027fb4c1739350e49505791537ed26a3b6326558b09bdc87dcf2b6cb8"
+  },
+  "MH": {
+    "file": "File:Flag of the Marshall Islands.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Marshall_Islands.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "97e7466c8ef1cc836e036dc6f405691d696f0b6f",
+    "sha256": "36253e5f47caa0830e65cbc36c26f9fe2f8d78a3e22bb020fede6bd43fc2f258"
+  },
+  "MK": {
+    "file": "File:Flag of North Macedonia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "420fa7911079e27df35a54d6c99b8d7217dcdc45",
+    "sha256": "f9a526edefb4278f21377c34e090de0f7c790800c9f4b1007007bf64d0064a1d"
+  },
+  "ML": {
+    "file": "File:Flag of Mali.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mali.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "e68d58b380f519b892acb191fd89f405977f087b",
+    "sha256": "ae9516c41b4bb5385e047fc66da8e0e3e3b9360a5850c36d4b5c21950be3853c"
+  },
+  "MM": {
+    "file": "File:Flag of Myanmar.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Myanmar.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "c9a2ee36d963bc30ff2b8b6f1034bad7eb654ce2",
+    "sha256": "b96625d297f111bf6f588251780f972d3f6e3b1f663831c164bd35e93a06ba2a"
+  },
+  "MN": {
+    "file": "File:Flag of Mongolia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "ca10436a9346fa3a8d94d863b139d10e56dab922",
+    "sha256": "b7ccaa99a79fe613cb0a8953ef2f49b25f5e56c5c2b05b5725627ff01d60af6f"
+  },
+  "MR": {
+    "file": "File:Flag of Mauritania.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritania.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "e6d4340c516a4736dee9ce4910a7b5e2d913e2cf",
+    "sha256": "fd715836861147eb68371fb8eface9938a5a74e392fb993ff6342ec0a57a5caf"
+  },
+  "MT": {
+    "file": "File:Flag of Malta.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Malta.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "7b014787bfc118cca00268e8d8808c8c92315ecf",
+    "sha256": "a5c2eee915ed72695afcc7898018bf57c41e62c9b7b964e8de8bbbec9e895d2d"
+  },
+  "MU": {
+    "file": "File:Flag of Mauritius.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritius.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "571de69df65b5eb36c7b0faf36ba444f10dc95ea",
+    "sha256": "37ba98746c41bd488e49afc59ce98312a5bfa91be289cbcca5827c0a7a7c4e6d"
+  },
+  "MV": {
+    "file": "File:Flag of Maldives.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "8fd5a0ec567bd781adafa377ffa6e4f39f7ec174",
+    "sha256": "45f64c4eecbda57c8f419eb222be5c5e64b03f721fc171db01a408144da332c0"
+  },
+  "MW": {
+    "file": "File:Flag of Malawi.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Malawi.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "93a63a88897f215eee278063f0fe09a43751e188",
+    "sha256": "2d982e9605bf72b7ecaa7d286b4f0c17fe1914aba83c393a40af57e323d2914c"
+  },
+  "MX": {
+    "file": "File:Flag of Mexico.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "580aa7f038cdab20cf0b91dccd4d23bbdeb44b1c",
+    "sha256": "bcfebaa9d94827919e65c5414e4ee35a076f89520a1b57d75e0949e1ca81c3b9"
+  },
+  "MY": {
+    "file": "File:Flag of Malaysia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "3b364de786db1f3473a19f4c6b2f178e1a89a7a8",
+    "sha256": "53b0aa224ba67a2d32be58aab6eb2e4395ac3df66e62692ac83a30bc296ee3a2"
+  },
+  "MZ": {
+    "file": "File:Flag of Mozambique.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg",
+    "license": "Public domain",
+    "restrictions": "insignia|communist",
+    "source_sha1": "31416d6df6156eef3017ae9095c23d0273db56d9",
+    "sha256": "391e69a4674df584930d705369103aed29cbfb338572894aac1278cd53715bdd"
+  },
+  "NA": {
+    "file": "File:Flag of Namibia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Namibia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "e4af9b0de3c177a870004bcc9c1b7782bd18bd76",
+    "sha256": "33c2a98ecf5a8e2ed5890dfcc4a6f4f5c0ce3ee2173a783fca0fbe0be25462b2"
+  },
+  "NE": {
+    "file": "File:Flag of Niger.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Niger.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "24ab5136a2c593ac56b9dcc512be5da5de9c58b6",
+    "sha256": "841f8f45796be4e970b29b790eb198bd666335c03393147d2a1e7838c37ee2ce"
+  },
+  "NI": {
+    "file": "File:Flag of Nicaragua.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nicaragua.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "d81065bcb258a573ac1a66691e55b8e990b0988b",
+    "sha256": "fdb152e6dcb6090b662d14d41c6c04edb3ecc4368c0825b8cf49eb87e5a5f3e5"
+  },
+  "NL": {
+    "file": "File:Flag of the Netherlands.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "e9d6d9f2ffe57c6a8109651ecccb442e14e9a2fd",
+    "sha256": "9c2a624a9ca5a82940d8902a7b818230d7bc2efde991837d6f78bc78c1b27110"
+  },
+  "NO": {
+    "file": "File:Flag of Norway.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "905b385ab20e146fbec17b14187c999d03970b30",
+    "sha256": "be906b906b9063a909154d9bae757ef6aa5927c67f678200d4e846101b1adc09"
+  },
+  "NP": {
+    "file": "File:Flag of Nepal.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "9ac8959c438341344230134b748f5ec57d9603c6",
+    "sha256": "98b33ea847a3f6e6f21c777423acc9d80512a85f858d967ceaf56d206c10be1e"
+  },
+  "NR": {
+    "file": "File:Flag of Nauru.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nauru.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "4a369ac3a20b11c3bc4f83406d77dad33d724f12",
+    "sha256": "473c54044f8e2c935c6e2110a57affb44c3625be75702558b621340a39c6a0d6"
+  },
+  "NZ": {
+    "file": "File:Flag of New Zealand.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "ff6fceb20bbdf90878d8eb866a44d0edd281dfd2",
+    "sha256": "e4b1bc62d8283cbefc000b9538d6cb58019b18651bb9e0818ccaffa9ed8716f1"
+  },
+  "PA": {
+    "file": "File:Flag of Panama.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Panama.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "a8422372fc1fe3b566cb75c3e5bf43719c1374af",
+    "sha256": "464fc8f974b506c5a8353899dba96d68154f2f991a5a9319f68184be86c31556"
+  },
+  "PE": {
+    "file": "File:Flag of Peru.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "9bd26bf3325a894c32971cb4630322a611dcd15c",
+    "sha256": "4358cec747829a0009dac86055e74e60b05e6eb57eba5f7bc30da2c88168a7f2"
+  },
+  "PG": {
+    "file": "File:Flag of Papua New Guinea.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "e906d0ea050b1e5177189c0eef26d8ee8ba98638",
+    "sha256": "6ee1b87f3ea1eb7f1a12bda84304e82c5588d3223649b63410c953edffa4a3cb"
+  },
+  "PH": {
+    "file": "File:Flag of the Philippines.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Philippines.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "6da179a4631c8339eacccfa432ffe0ea69297f3a",
+    "sha256": "b0010e0b5f5945506e98b76f3469faf964c1ce30de75673186d303f9112b5454"
+  },
+  "PK": {
+    "file": "File:Flag of Pakistan.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "2d0be025bcc070cf2a03cef120d8982dcb48431d",
+    "sha256": "d6ace20003ef4172b2cb2f090614f06602fb139a900cd1c65c4f8cc17367bc37"
+  },
+  "PL": {
+    "file": "File:Flag of Poland.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "55b10f15941c2e8e8c8bb5501567cf96958d1a36",
+    "sha256": "c6a5131abfd6eede2c632b5b042e658266676fd072295acd4eaa6debd53755af"
+  },
+  "PS": {
+    "file": "File:Flag of Palestine.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg",
+    "license": "Public domain",
+    "restrictions": "insignia|noresize",
+    "source_sha1": "623688ac28148e99c34a0c7fe1b2ffc534407d61",
+    "sha256": "df299146faffa45913ac8677931f4a5cd94b60fc99e39a51eb9ef922ca6da182"
+  },
+  "PT": {
+    "file": "File:Flag of Portugal (official).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "4b389a5d76170ffb8c106cc89b3adc0e877af41b",
+    "sha256": "211074edc5a100b857e52521993ba68929bad8e67fe78de47c06705b1a86c3ba"
+  },
+  "PY": {
+    "file": "File:Flag of Paraguay.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Paraguay.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "14034d186581df411b137d912f00ae1d1ff6de4e",
+    "sha256": "f564b33791a5612195cbbb8e58d4d7ba4235cecc9778111404bb3758bd144441"
+  },
+  "QA": {
+    "file": "File:Flag of Qatar.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "980eba023e7e12dc9a4f06491e0b6806c8fb69e9",
+    "sha256": "92a082037fa252496f22e40bd52909678dec793fb31fcb8e9c4abd73b154f613"
+  },
+  "RO": {
+    "file": "File:Flag of Romania.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "36b353013c3044eb705d37975db75f489f08e8fc",
+    "sha256": "57e1c4d27feec8e7a459e2dc522b9e6ec3eec996d9504733a9a17d9b4fce3026"
+  },
+  "RS": {
+    "file": "File:Flag of Serbia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "43e029719ff3f5d517228da856669498dc79e9b2",
+    "sha256": "e0a8bff6ee5445d6676a788c3761b412275688196abdd4bd149d74d6c723040c"
+  },
+  "RU": {
+    "file": "File:Flag of Russia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "82d5af67d5fa23efd124d8a24941f7cc615907d4",
+    "sha256": "eb1dbd977fdb824dcae7767ce9ec3a023e41158e81b5f524772609ddcb622025"
+  },
+  "RW": {
+    "file": "File:Flag of Rwanda.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "8ac797f66f01997959252bad208a3010312759dd",
+    "sha256": "4b2b50d1a73c4889b13721f23bfe597fd61962c14952d062e504acaa734d6792"
+  },
+  "SA": {
+    "file": "File:Flag of Saudi Arabia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia|noresize",
+    "source_sha1": "6dd7dc77fe79e821a28d8322afce4c1b68f2e6bb",
+    "sha256": "b0b36326e3e5b74624ee8b5de8273ea00f7bbe9b5ba0da6250cbe7b3c637505e"
+  },
+  "SB": {
+    "file": "File:Flag of the Solomon Islands.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "0cb201d2aedda2a15b24efb1dbb3c307a024bb8b",
+    "sha256": "c893758e4935ab9be6b17bcfd8722d8c279b89c2a64e3d269a403e2b50fee878"
+  },
+  "SC": {
+    "file": "File:Flag of Seychelles.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "978c19d2d1f86d6e45834932a0bf7f15abc8ebbb",
+    "sha256": "b55c102d24e3963a45a4c24243c00032381e88cf42c9b2fa49062d7abb202321"
+  },
+  "SD": {
+    "file": "File:Flag of Sudan.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "e517c2f8e34388f9cc28998dc7f041468a1bb98b",
+    "sha256": "1f7504f8d4b352eb1726d81a563212c650a8d316d67c97c6167b96895ffa703d"
+  },
+  "SE": {
+    "file": "File:Flag of Sweden.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "e2717718a2b2089843c6fc487d65cbe6fdceb9c3",
+    "sha256": "350fa9d5023de2ed2fd7fd0f9d0de04e25551d6154aab859949bb7c81543f10b"
+  },
+  "SG": {
+    "file": "File:Flag of Singapore.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "dab1659cd1ddca9d59ab430c9fef2dfb84bef9be",
+    "sha256": "261a4507c08c834e8e335ae147bde951010d92ef05330ff39f0d0eb713d2f617"
+  },
+  "SI": {
+    "file": "File:Flag of Slovenia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Slovenia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "e303bd704bf87d97b874f4c34e1877aafa7eda33",
+    "sha256": "aa4fda18694f1e60c937933eebd752cc3ed0701652f0dfca84677c3267b26db9"
+  },
+  "SK": {
+    "file": "File:Flag of Slovakia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Slovakia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "b1320ef1eaa040af15a572f038a68f804dc32338",
+    "sha256": "de60b8f1ba41a4985756b81d42f52d0b52bf61a54f2260b674412f3d2f358577"
+  },
+  "SL": {
+    "file": "File:Flag of Sierra Leone.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sierra_Leone.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "6bb138080e9a82c8cc1cb87cc3f63290a37e1cbe",
+    "sha256": "21d7e0663d2b8e1d455a0e1456c63dfbb273becdacbf7c1fa0e22d915f136cf4"
+  },
+  "SM": {
+    "file": "File:Flag of San Marino.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_San_Marino.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "42f77cb42dff2ebfffaa5e90dca39abfa3a6e558",
+    "sha256": "050539f131fb13e8d0bf192a5130f4a08866fc71762f409c6656806b23a19be4"
+  },
+  "SN": {
+    "file": "File:Flag of Senegal.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Senegal.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "4eae3c0128eb5a07222213e959a269067d00027a",
+    "sha256": "c9fb30d11cf7e230ee44d5cf663b7dce52a11c58798155b37fabec4158441497"
+  },
+  "SO": {
+    "file": "File:Flag of Somalia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Somalia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "15cf319492ff27593cdbf23cba4477452e6b6053",
+    "sha256": "dcae884cb3f44354da055e01d5163f8f356314e68b5328b9ac01f7c15ce10f90"
+  },
+  "SR": {
+    "file": "File:Flag of Suriname.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Suriname.svg",
+    "license": "Public domain",
+    "restrictions": "",
+    "source_sha1": "b1bb21ac15859de28d94e9c0fe4bee752c35d9ca",
+    "sha256": "1dc6655865009e3a89ad49b18ed9e76bb6b723722ea254bb38e78b2f52484f83"
+  },
+  "SS": {
+    "file": "File:Flag of South Sudan.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Sudan.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "d4500bc3c79de1ac692bc69f4acac9769b8ab4a3",
+    "sha256": "40337cecf575fed94a7840765de29af7a51c9ff8fb6bec6a31b3fb014acb3dfa"
+  },
+  "ST": {
+    "file": "File:Flag of São Tomé and Príncipe.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "6ca03dc3b13558e52e28bda665e178f0ce7ce005",
+    "sha256": "4bf0fca47d1233993f79f9489c2a18ced26e577ff137b3a54500188ebd81b0a7"
+  },
+  "SV": {
+    "file": "File:Flag of El Salvador.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_El_Salvador.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "a4d2dd4c90057dfc75b9bc865fe10d60a70d9faf",
+    "sha256": "20bf4c3b91d2ec2a08e60f90797db1a45efd59601bd9036ffd4a55477d5e5f6f"
+  },
+  "SY": {
+    "file": "File:Flag of Syria (2025-).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Syria_(2025-).svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "ce342b675fcf2604f3cad0355397d72caf52a658",
+    "sha256": "60bdbf2beb6d61fb03084ba177891215def2d7c8dee74e4fff11b0f3dc6594df"
+  },
+  "SZ": {
+    "file": "File:Flag of Eswatini.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Eswatini.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "a277a61b9ea21d38692b64585b0f71fb3dd58870",
+    "sha256": "ff1aba207b351f7c045037ba506c62aeb493c489742e58a59982a72af44e5c4e"
+  },
+  "TD": {
+    "file": "File:Flag of Chad.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Chad.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "228a81ce9adb18da5a1d443eb5e3979a16a013f2",
+    "sha256": "46d9a786225c476c021be32564d43497ec48d654694379969ac86d4aec8cf8a0"
+  },
+  "TH": {
+    "file": "File:Flag of Thailand.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "271c0de39c27dee3efd2d49344e235ab5bf1eace",
+    "sha256": "f137bb494e00c3c29e9d03fbf4d15c2650d82f2a8f02cf51341f6a4557117db9"
+  },
+  "TJ": {
+    "file": "File:Flag of Tajikistan.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tajikistan.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "5fd7fa205dd3f106a542bb47b97b3530e0d584c0",
+    "sha256": "46508117e00c52476ba18463dfeefeb8ede13c2daaa4227cc886ca9bdd40def3"
+  },
+  "TL": {
+    "file": "File:Flag of East Timor.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_East_Timor.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "f84542c2c7b0410e844dbea3119215955c4e29af",
+    "sha256": "086a0f322643bef67059a6b64be35c788aef86a9941f6640b220255e7180ae93"
+  },
+  "TM": {
+    "file": "File:Flag of Turkmenistan.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkmenistan.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "a15a2a9b9e524f0649167c4c13efdd2aacd784aa",
+    "sha256": "f0bf471d0f3070cd1ece9c66ccb7bfc5e86e32072b657e9a3a426a624dd72510"
+  },
+  "TN": {
+    "file": "File:Flag of Tunisia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "56d919e494164260a26c62e2f9ce4e216b1b9662",
+    "sha256": "0e8dd5d1b2a821a2669b3e7569db96681d86194e396682953e658ca018eb5e19"
+  },
+  "TR": {
+    "file": "File:Flag of Turkey.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "09edc7fca05aa88c1b316f1d3f97c587cdec5adb",
+    "sha256": "5a47e932cdb371d9708d8c9a209d3acfd006cdd3ee7dd38ae44df6180e170e90"
+  },
+  "TT": {
+    "file": "File:Flag of Trinidad and Tobago.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Trinidad_and_Tobago.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "52de7eb7e6f97943891cdcb7b2c9036f1d8531f6",
+    "sha256": "71f6d39d7ea27b3201321eec6a22b3529f9ba96d2acd59e440c6484873121baa"
+  },
+  "TV": {
+    "file": "File:Flag of Tuvalu.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "d14310d90a8235c26f449f938e341fb6df9b124b",
+    "sha256": "837c091d5749eedb3637f5fd6d796d66b4e960b91df0c84f3ff21b50da313bb5"
+  },
+  "TZ": {
+    "file": "File:Flag of Tanzania.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tanzania.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "f8ab9d6fec72a07b96ac733ce0a265dd7f5bd389",
+    "sha256": "88760e4ce561a916b6cb71688301e6bb07844843833ce63b18974916d2a6d0c1"
+  },
+  "UA": {
+    "file": "File:Flag of Ukraine.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "28a07f3458e9c0c86fd252551e01e67ecc0f23ec",
+    "sha256": "77e3eb29bbc7d4bae51f2e959d4ef4656eb1e34484cf772b4081a22f4af5256b"
+  },
+  "UG": {
+    "file": "File:Flag of Uganda.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "404c124b5ae693a62742c6f9dbe1cd3e9c3a0df3",
+    "sha256": "3b2508f07d951809da7988321172c27d97a244499713e57e691111df4e9ecb64"
+  },
+  "UY": {
+    "file": "File:Flag of Uruguay.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Uruguay.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "61484b40376000c504e8ba273d4d521727c78749",
+    "sha256": "34b6a6675698eaadafdafffbf9d3cfa72761b893e49659e3a0e8523f5b7fc1f7"
+  },
+  "UZ": {
+    "file": "File:Flag of Uzbekistan.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Uzbekistan.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "77bfa0e017ab89bc12e8744467d99dae5e88e4d6",
+    "sha256": "0d3896a8497bbc77320977236f689e563454f58c2757ed020a82f6ed33989994"
+  },
+  "VA": {
+    "file": "File:Flag of Vatican City (2023–present).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Vatican_City_(2023%E2%80%93present).svg",
+    "license": "Public domain",
+    "restrictions": "",
+    "source_sha1": "00563363b792470c5718400439675a556beb20e5",
+    "sha256": "59ac80ec65dde9fbbf6456609baa583218bf4290bd2a50b2616c354b1660724e"
+  },
+  "VC": {
+    "file": "File:Flag of Saint Vincent and the Grenadines.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Vincent_and_the_Grenadines.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "97d130ac5e0214c6bf5af0ec5bcc930a77de314b",
+    "sha256": "91dd575f767f29bfb5a1ffa8fb9771413edb03449ab77eafe900ea675d66c6bf"
+  },
+  "VE": {
+    "file": "File:Flag of Venezuela.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Venezuela.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "2cc53adfde42fda71450e863301ce1c97e0cd136",
+    "sha256": "facdf9d3992996b00daa7cd1749d2f583528f7bcc9c4b4c88bc7b9cd16f2712c"
+  },
+  "VN": {
+    "file": "File:Flag of Vietnam.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg",
+    "license": "Public domain",
+    "restrictions": "communist|insignia",
+    "source_sha1": "2780a2913815d3a9d69b5a516bef398c297d1ea6",
+    "sha256": "175120e06bb95dda22133758395f352acb46433ff81eee449326db54e78af2c4"
+  },
+  "VU": {
+    "file": "File:Flag of Vanuatu.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "6628e03dadb834bca3c35ebdfca991fb9c1427f9",
+    "sha256": "dda80df857425b07d5d227e11e34e9b4d8ca55b23221f84ee4dfbdccc33865e4"
+  },
+  "WS": {
+    "file": "File:Flag of Samoa.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Samoa.svg",
+    "license": "Public domain",
+    "restrictions": "",
+    "source_sha1": "db839f02df40768bba8515d9005031e5160204d2",
+    "sha256": "3b7f004e35c7de0075a76901afafe33f1e7f8cebe5dbbe15b40eee48c155f527"
+  },
+  "YE": {
+    "file": "File:Flag of Yemen.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "71e5a98c556e943dab98773790d874677fed80ad",
+    "sha256": "a92f3989182049dc218f7698c45d8cdfc64e6f945c71f20a9d188dd01698df2d"
+  },
+  "ZA": {
+    "file": "File:Flag of South Africa.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "a6492326c0f2734ba0e35089a50e97cb476df574",
+    "sha256": "90a3147fd9e2f81d659d247d7aa518b138901f73505bd72c1e6668178f749815"
+  },
+  "ZM": {
+    "file": "File:Flag of Zambia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Zambia.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "c1e13ce96a9ee17c37a70126bb85d6df24297a18",
+    "sha256": "5a49c51dc87ec82838e3aadd45ac525cb4e0e7b85c4006c221e389a4125e6d56"
+  },
+  "ZW": {
+    "file": "File:Flag of Zimbabwe.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Zimbabwe.svg",
+    "license": "Public domain",
+    "restrictions": "insignia",
+    "source_sha1": "4e413e51b8be7ee5b97d431f1dd31832529e0f83",
+    "sha256": "81548edd2e9340b07f67219b2185ececb93466e4e4da96cbea3e61f0dca65067"
   }
 }
