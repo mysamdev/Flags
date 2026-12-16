@@ -1,0 +1,46 @@
+import json,sys,zipfile,mimetypes
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.0.0.apk')
+with zipfile.ZipFile(apk) as z:
+    names=set(z.namelist()); assert 'classes.dex' in names and 'AndroidManifest.xml' in names
+    base='assets/game/'
+    countries=json.loads(z.read(base+'countries.json'))
+    assert len(countries)==195 and sum(bool(c['flag']) for c in countries)==45
+    assert all(base+c['flag'] in names for c in countries if c['flag'])
+    assert not any(n.endswith(('.p12','.pass','.jks')) for n in names)
+    assert 'admin.html' not in names and base+'admin.html' not in names
+    host='https://appassets.androidplatform.net/'
+    def handle(route):
+        url=route.request.url
+        if not url.startswith(host):return route.abort()
+        path=url[len(host):] or 'index.html'
+        path={'api/countries':'countries.json','api/config':'config.json'}.get(path,path)
+        name=base+path
+        if name not in names:return route.fulfill(status=404,body='')
+        mime='application/javascript' if path.endswith('.js') else mimetypes.guess_type(path)[0] or 'application/octet-stream'
+        route.fulfill(status=200,content_type=mime,body=z.read(name))
+    with sync_playwright() as p:
+        b=p.chromium.launch(args=['--no-sandbox'])
+        for width in [320,390,1100]:
+            context=b.new_context(viewport={'width':width,'height':850},reduced_motion='reduce')
+            page=context.new_page();page.route('**/*',handle);page.goto(host)
+            page.locator('.picture').wait_for()
+            assert '۱۹۵' in page.locator('.counter').inner_text()
+            page.locator('.flip-button').click()
+            assert page.locator('.facts-table').count()==1
+            page.locator('.controls select').nth(1).select_option('3')
+            page.locator('.controls select').nth(2).select_option('flag')
+            page.locator('.quiz-swap-button').click()
+            page.locator('.options button').first.click()
+            assert page.locator('.quiz-shell .back').get_attribute('aria-hidden')=='false'
+            assert page.locator('.counter').inner_text().endswith('/ 1')
+            page.locator('.quiz-side-arrow.next').click()
+            assert page.locator('.quiz-swap-button').get_attribute('aria-pressed')=='true'
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+            assert page.locator('footer').inner_text().find('1.0.0')>=0
+            print('PASS APK bundled web assets via synthetic offline origin',width)
+            context.close()
+        b.close()
+print('PASS APK file structure, bundled data and no bundled signing material')
+
