@@ -31,3 +31,6 @@ Build 9; 284 selected cities and geography quiz with seven topics, offline. Same
 
 ## Android 1.6.0
 Build 10; optional illustrated atlas and decorative motion. Offline original SVG pictograms; no new permissions. Physical device test pending.
+
+## Android 1.7.0
+Build 11; Ranked bilingual search including capitals and native names, keyboard navigation and feature filter. Physical device test pending.

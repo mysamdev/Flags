@@ -202,3 +202,4 @@
 .atlas-animated .atlas-ship{animation:atlas-sail 4s ease-in-out infinite alternate}
 @keyframes atlas-drift{to{transform:translateX(24px)}}@keyframes atlas-flight{to{transform:translate(24px,-3px)}}@keyframes atlas-sail{to{transform:translate(-18px,2px)}}
 @media(prefers-reduced-motion:reduce){.atlas-scene-art *{animation:none!important}}
+#atlas-feature-search{width:100%;min-width:0;box-sizing:border-box}#atlas-results button:focus-visible{outline:3px solid #e3a328;outline-offset:2px}

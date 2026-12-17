@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.0
+- Ranked bilingual search including capitals and native names, keyboard navigation and feature filter.
+- PWA 0.10.0; Android 1.7.0 build 11.
+
 ## 0.10.0
 - Optional illustrated atlas: 14 original schematic landmark pictograms and seven category icons, both map views and detail panel. Optional decorative cloud/plane/ship animation, off by default, reduced-motion and hidden-tab guard. No real routes or photographic images. Quiz isolation and offline assets. PWA 0.9.0; Android 1.6.0 build 10.
 

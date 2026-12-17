@@ -1,3 +1,4 @@
+import {normalizeSearch,rankSearch,attachResultKeys} from './atlas-navigation.js';
 import {illustration,decorativeScene} from './atlas-art.js';
 import {categories,geographyReady,geographyOverlay,locationOf} from './geography.js';
 import {flagVariants} from './flag-variants.js';
@@ -44,7 +45,8 @@ if(atlas){
  $('#atlas-expand').onclick=()=>{expanded=!expanded;atlas.classList.toggle('atlas-expanded',expanded);$('#atlas-expand').setAttribute('aria-pressed',String(expanded));$('#atlas-expand').textContent=expanded?'⛶ بازگشت / Exit':'⛶ بزرگ‌نمایی صفحه'};
  $('#atlas-close').onclick=close;filter.onchange=()=>setFilter(filter.value);mode.onchange=()=>{globe?.setMode(mode.value);close();showHover(null)};
  legend.forEach(b=>{b.onclick=()=>setFilter(filter.value===b.dataset.continent?'All':b.dataset.continent)});
- search.oninput=()=>{const q=norm(search.value);results.replaceChildren();results.hidden=!q;if(!q)return;let matches=paths.filter(p=>[p.dataset.fa,p.dataset.en,p.dataset.code].some(s=>norm(s).includes(q))).sort((a,b)=>{const rank=p=>[p.dataset.fa,p.dataset.en,p.dataset.code].some(s=>norm(s)===q)?0:1;return rank(a)-rank(b)}).slice(0,12);for(const p of matches){const b=node('button',p.dataset.fa+' — '+p.dataset.en);b.type='button';b.onclick=()=>{mode.value='country';filter.value='All';renderFilter();globe?.setMode('country');globe?.setFilter('All');if(view==='globe')globe.focus(p.dataset);else fit([p]);pick(p,true);results.hidden=true;search.value=p.dataset.fa};results.append(b)}if(!matches.length)results.append(node('p','کشوری یافت نشد / No matches'))};
+ search.oninput=()=>{const q=normalizeSearch(search.value);results.replaceChildren();results.hidden=!q;if(!q)return;let matches=paths.map(p=>{const c=data.find(r=>r.code===p.dataset.code);return {p,rank:rankSearch(q,[p.dataset.fa,p.dataset.en,p.dataset.code,c?.capital,c?.capital_en,c?.native])}}).filter(x=>x.rank>=0).sort((a,b)=>a.rank-b.rank).slice(0,12);for(const {p} of matches){const b=node('button',p.dataset.fa+' — '+p.dataset.en);b.type='button';b.onclick=()=>{mode.value='country';filter.value='All';renderFilter();globe?.setMode('country');globe?.setFilter('All');if(view==='globe')globe.focus(p.dataset);else fit([p]);pick(p,true);results.hidden=true;search.value=p.dataset.fa;search.focus()};results.append(b)}if(!matches.length)results.append(node('p','کشوری یافت نشد / No matches'))};
+ attachResultKeys(search,results);
  $('#atlas-learn').onclick=()=>{const g=document.querySelector('flags-game');if(g&&selected?.dataset.code){g.region='All';g.mode='learn';g.search=selected.dataset.code;g.index=0;g.resetQuiz();g.render();g.scrollIntoView({block:'start',behavior:'smooth'})}};
  atlas.addEventListener('keydown',e=>{if(e.key==='Escape'){results.hidden=true;close();if(expanded)$('#atlas-expand').click()}});
  paths[0].setAttribute('tabindex','0');
@@ -82,7 +84,7 @@ if(atlas){
  $('#atlas-study').onclick=()=>{if(selected?.dataset.code)toggleStudy(selected.dataset.code)};
  window.addEventListener('flags-study-change',renderStudy);window.addEventListener('storage',e=>{if(e.key==='flags:studied')renderStudy()});
  globe?.ready.then(()=>{renderPaint();renderStudy()}).catch(()=>{});
- const geoPanel=$('#atlas-geography'),geoSelect=$('#atlas-geo-select'),geoDetails=$('#atlas-geo-details'),geoToggles=[...geoPanel.querySelectorAll('input[type=checkbox]')];
+ const geoSearch=$('#atlas-feature-search');const geoPanel=$('#atlas-geography'),geoSelect=$('#atlas-geo-select'),geoDetails=$('#atlas-geo-details'),geoToggles=[...geoPanel.querySelectorAll('input[type=checkbox]')];
  let geographicFeatures=[],geoSelected='';
  let layerPrefs=[];try{const v=JSON.parse(localStorage.getItem('flags:geo-layers')||'[]');if(Array.isArray(v))layerPrefs=v.filter(k=>Object.hasOwn(categories,k))}catch{}
  geoToggles.forEach(n=>{n.checked=layerPrefs.includes(n.value);n.onchange=()=>{syncGeography();try{localStorage.setItem('flags:geo-layers',JSON.stringify(geoToggles.filter(n=>n.checked).map(n=>n.value)))}catch{}}});
@@ -91,7 +93,7 @@ if(atlas){
   geoPanel.disabled=!enabled;geoDetails.hidden=!enabled||!geoSelected;
   overlay.setEnabled(enabled);overlay.setLayers(keys);globe?.setGeographyEnabled(enabled);globe?.setLayers(keys);
   const prev=geoSelect.value;geoSelect.replaceChildren(new Option('انتخاب عارضه / Select feature',''));
-  for(const f of geographicFeatures.filter(f=>keys.includes(f.properties.kind)).sort((a,b)=>a.properties.en.localeCompare(b.properties.en))){geoSelect.add(new Option(f.properties.fa+' — '+f.properties.en,f.id))}
+  for(const f of geographicFeatures.filter(f=>keys.includes(f.properties.kind)&&(!geoSearch.value.trim()||rankSearch(geoSearch.value,[f.properties.fa,f.properties.en])>=0)).sort((a,b)=>a.properties.en.localeCompare(b.properties.en))){geoSelect.add(new Option(f.properties.fa+' — '+f.properties.en,f.id))}
   if([...geoSelect.options].some(o=>o.value===prev))geoSelect.value=prev;else{geoSelected='';geoDetails.hidden=true;overlay.setSelected('');globe?.selectGeography('')}
   if(flatProjection)overlay.render(flatProjection,undefined,scale)
  }
@@ -105,6 +107,7 @@ if(atlas){
   if(focus){if(view==='globe')globe.focusGeography(center);else{const q=flatProjection(center);scale=2.5;x=W/2-q[0]*scale;y=H/2-q[1]*scale;draw()}}
   else if(flatProjection)overlay.render(flatProjection,undefined,scale);
  }
+ geoSearch.oninput=syncGeography;
  geoSelect.onchange=()=>{if(geoSelect.value)selectGeo(geoSelect.value);else{geoSelected='';geoDetails.hidden=true;overlay.setSelected('');globe?.selectGeography('')}};
 
  const gq=$('#atlas-geoquiz-tools'),gqKind=$('#atlas-geoquiz-kind'),gqPrompt=$('#atlas-geoquiz-prompt'),gqOptions=$('#atlas-geoquiz-options'),gqScore=$('#atlas-geoquiz-score'),gqResult=$('#atlas-geoquiz-result'),gqNext=$('#atlas-geoquiz-next');
