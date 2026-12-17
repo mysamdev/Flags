@@ -1,7 +1,7 @@
 import json,sys,zipfile,mimetypes
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.7.0.apk')
+apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.8.0.apk')
 with zipfile.ZipFile(apk) as z:
     names=set(z.namelist()); assert 'classes.dex' in names and 'AndroidManifest.xml' in names
     base='assets/game/'
@@ -71,9 +71,9 @@ with zipfile.ZipFile(apk) as z:
             page.locator('.quiz-side-arrow.next').click()
             assert page.locator('.quiz-swap-button').get_attribute('aria-pressed')=='true'
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
-            assert page.locator('footer').inner_text().find('1.7.0')>=0
+            assert page.locator('footer').inner_text().find('1.8.0')>=0
             page.locator('#about-open').click()
-            page.wait_for_function("document.querySelector('#about-details').textContent.includes('1.7.0')")
+            page.wait_for_function("document.querySelector('#about-details').textContent.includes('1.8.0')")
             assert 'ir.masirad.flags' in page.locator('#about-details').inner_text()
             page.locator('#about-close').click()
             assert page.locator('.options .name-en').count()==4

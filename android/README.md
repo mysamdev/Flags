@@ -34,3 +34,6 @@ Build 10; optional illustrated atlas and decorative motion. Offline original SVG
 
 ## Android 1.7.0
 Build 11; Ranked bilingual search including capitals and native names, keyboard navigation and feature filter. Physical device test pending.
+
+## Android 1.8.0
+Build 12; Local country bookmarks and educational review lists for saved, studied and remaining countries. Physical device test pending.

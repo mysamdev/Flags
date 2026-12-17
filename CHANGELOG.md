@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.0
+- Local country bookmarks and educational review lists for saved, studied and remaining countries.
+- PWA 0.11.0; Android 1.8.0 build 12.
+
 ## 0.11.0
 - Ranked bilingual search including capitals and native names, keyboard navigation and feature filter.
 - PWA 0.10.0; Android 1.7.0 build 11.

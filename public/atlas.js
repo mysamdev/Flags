@@ -1,3 +1,4 @@
+import {bookmarks,toggleBookmark} from './atlas-review.js';
 import {normalizeSearch,rankSearch,attachResultKeys} from './atlas-navigation.js';
 import {illustration,decorativeScene} from './atlas-art.js';
 import {categories,geographyReady,geographyOverlay,locationOf} from './geography.js';
@@ -29,7 +30,7 @@ if(atlas){
   $('#atlas-country-title').textContent=p.dataset.fa+' — '+p.dataset.en;const box=$('#atlas-facts');box.replaceChildren();
   if(c?.flag){const im=node('img');im.src=new URL(c.flag,location.href);im.alt=c.name+' — '+c.name_en;im.className='atlas-mini-flag';box.append(im)}
   const fields=[['قاره / Continent',regionName(p.dataset.continent),p.dataset.continent],...([['پایتخت / Capital','capital'],['واحد پول / Currency','currency'],['زبان / Language','language'],['شهرها / Cities','cities'],['صنایع / Industries','industry'],['صادرات / Exports','exports'],['واردات / Imports','imports']].map(([l,k])=>[l,c?.[k],c?.[k+'_en']]))];
-  const dl=node('dl');for(const [l,fa,en] of fields){const dt=node('dt',l),dd=node('dd'),a=node('span',fa||'هنوز تکمیل نشده'),b=node('bdi',en||'Not yet available');b.dir='ltr';b.lang='en';dd.append(a,b);dl.append(dt,dd)}box.append(dl);const variants=flagVariants(c);if(variants)box.append(variants);if(c?.flag_note)box.append(node('p',c.flag_note));info.hidden=false;$('#atlas-learn').hidden=!c||!document.querySelector('flags-game');$('#atlas-study').hidden=!c;renderStudy();showHover(p);
+  const dl=node('dl');for(const [l,fa,en] of fields){const dt=node('dt',l),dd=node('dd'),a=node('span',fa||'هنوز تکمیل نشده'),b=node('bdi',en||'Not yet available');b.dir='ltr';b.lang='en';dd.append(a,b);dl.append(dt,dd)}box.append(dl);const variants=flagVariants(c);if(variants)box.append(variants);if(c?.flag_note)box.append(node('p',c.flag_note));info.hidden=false;$('#atlas-learn').hidden=!c||!document.querySelector('flags-game');$('#atlas-study').hidden=!c;$('#atlas-bookmark').hidden=!c;renderReview();renderStudy();showHover(p);
  }
  function close(){globe?.clear();info.hidden=true;selected=null;paths.forEach(n=>n.classList.remove('is-selected'));showHover(null)}
  svg.addEventListener('pointerover',e=>{if(e.pointerType==='mouse'&&!gesture){const p=e.target.closest('.atlas-country');if(p)showHover(p,e.clientX,e.clientY)}});
@@ -78,7 +79,7 @@ if(atlas){
  function showQuestion(){close();const p=quiz.deck[quiz.index];quiz.done=false;quizPrompt.textContent='روی نقشه پیدا کن: '+p.dataset.fa+' — Find '+p.dataset.en;quizScore.textContent=quiz.correct+' / '+quiz.answered+' · '+(quiz.index+1)+' / '+quiz.deck.length;quizResult.textContent='';quizNext.disabled=true;paths.forEach(p=>p.classList.remove('quiz-target','quiz-wrong'));globe?.setQuiz(null,null)}
  function answerQuiz(p){if(!quiz||quiz.done||!p.dataset.code)return;quiz.done=true;quiz.answered++;const target=quiz.deck[quiz.index],correct=p.dataset.code===target.dataset.code;if(correct)quiz.correct++;quizScore.textContent=quiz.correct+' / '+quiz.answered+' · '+(quiz.index+1)+' / '+quiz.deck.length;quizResult.textContent=(correct?'✓ درست / Correct: ':'پاسخ درست / Correct answer: ')+target.dataset.fa+' — '+target.dataset.en;paths.forEach(q=>{q.classList.toggle('quiz-target',q.dataset.code===target.dataset.code);q.classList.toggle('quiz-wrong',!correct&&q.dataset.code===p.dataset.code)});globe?.setQuiz(target.dataset.code,correct?null:p.dataset.code);quizNext.disabled=false;quizNext.textContent=quiz.index===quiz.deck.length-1?'شروع دوباره / Restart':'بعدی / Next'}
  quizNext.onclick=()=>{if(!quiz?.done)return;if(quiz.index===quiz.deck.length-1)startQuiz();else{quiz.index++;showQuestion()}};
- function changeActivity(){activity=activitySelect.value;syncArt();syncGeography();globe?.setActivity(activity);atlas.dataset.activity=activity;close();paintTools.hidden=activity!=='paint';quizTools.hidden=activity!=='quiz';search.disabled=['quiz','geoquiz'].includes(activity);results.hidden=true;mode.disabled=activity!=='explore';filter.disabled=['quiz','geoquiz'].includes(activity);legend.forEach(b=>b.disabled=['quiz','geoquiz'].includes(activity));paths.forEach(p=>p.classList.remove('quiz-target','quiz-wrong'));globe?.setQuiz(null,null);if(activity!=='explore'){mode.value='country';globe?.setMode('country')}if(activity==='quiz')startQuiz();else quiz=null;changeGeoQuiz()}
+ function changeActivity(){activity=activitySelect.value;syncArt();renderReview();syncGeography();globe?.setActivity(activity);atlas.dataset.activity=activity;close();paintTools.hidden=activity!=='paint';quizTools.hidden=activity!=='quiz';search.disabled=['quiz','geoquiz'].includes(activity);results.hidden=true;mode.disabled=activity!=='explore';filter.disabled=['quiz','geoquiz'].includes(activity);legend.forEach(b=>b.disabled=['quiz','geoquiz'].includes(activity));paths.forEach(p=>p.classList.remove('quiz-target','quiz-wrong'));globe?.setQuiz(null,null);if(activity!=='explore'){mode.value='country';globe?.setMode('country')}if(activity==='quiz')startQuiz();else quiz=null;changeGeoQuiz()}
  activitySelect.onchange=changeActivity;
  function renderStudy(){const saved=studied(),valid=new Set(paths.map(p=>p.dataset.code).filter(Boolean)),done=new Set([...saved].filter(c=>valid.has(c)));for(const p of paths)p.classList.toggle('is-studied',done.has(p.dataset.code));globe?.setStudied(done);$('#atlas-study-count').textContent=done.size+' / '+valid.size+' · '+Math.round(100*done.size/valid.size)+'%';$('#atlas-study-progress').max=valid.size;$('#atlas-study-progress').value=done.size;const yes=done.has(selected?.dataset.code);$('#atlas-study').textContent=yes?'✓ مطالعه شد / Studied':'ثبت مطالعه / Mark studied';$('#atlas-study').setAttribute('aria-pressed',String(yes))}
  $('#atlas-study').onclick=()=>{if(selected?.dataset.code)toggleStudy(selected.dataset.code)};
@@ -157,6 +158,23 @@ if(atlas){
  try{artToggle.checked=localStorage.getItem('flags:atlas-illustrated')==='1';motionToggle.checked=localStorage.getItem('flags:atlas-motion')==='1'}catch{}
  for(const [n,k] of [[artToggle,'flags:atlas-illustrated'],[motionToggle,'flags:atlas-motion']])n.onchange=()=>{try{localStorage.setItem(k,n.checked?'1':'0')}catch{}syncArt()};
  reduced.addEventListener('change',syncArt);document.addEventListener('visibilitychange',syncArt);syncArt();
+ const review=$('#atlas-review'),reviewKind=$('#atlas-review-kind'),reviewSelect=$('#atlas-review-country'),reviewCount=$('#atlas-review-count'),bookmarkButton=$('#atlas-bookmark');
+ function renderReview(){
+  review.disabled=activity!=='explore';bookmarkButton.hidden=!selected?.dataset.code;
+  const marked=bookmarks(),done=studied(),valid=[...new Map(paths.filter(p=>p.dataset.code).map(p=>[p.dataset.code,p])).values()];
+  const yes=marked.has(selected?.dataset.code);bookmarkButton.textContent=yes?'★ نشان‌شده / Saved':'☆ نشان کردن / Bookmark';bookmarkButton.setAttribute('aria-pressed',String(yes));
+  const list=valid.filter(p=>reviewKind.value==='saved'?marked.has(p.dataset.code):reviewKind.value==='studied'?done.has(p.dataset.code):!done.has(p.dataset.code)).sort((a,b)=>a.dataset.en.localeCompare(b.dataset.en));
+  const old=reviewSelect.value;reviewSelect.replaceChildren(new Option('انتخاب کشور / Select country',''));
+  for(const p of list)reviewSelect.add(new Option(p.dataset.fa+' — '+p.dataset.en,p.dataset.code));
+  if(list.some(p=>p.dataset.code===old))reviewSelect.value=old;
+  reviewCount.textContent=list.length+' کشور / countries';$('#atlas-review-open').disabled=!reviewSelect.value;
+ }
+ bookmarkButton.onclick=()=>{if(activity==='explore'&&selected?.dataset.code)toggleBookmark(selected.dataset.code)};
+ reviewKind.onchange=renderReview;reviewSelect.onchange=()=>{$('#atlas-review-open').disabled=!reviewSelect.value};
+ $('#atlas-review-open').onclick=()=>{if(activity!=='explore')return;const p=paths.find(p=>p.dataset.code===reviewSelect.value);if(!p)return;mode.value='country';filter.value='All';renderFilter();globe?.setMode('country');globe?.setFilter('All');if(view==='globe')globe.focus(p.dataset);else fit([p]);pick(p,true)};
+ for(const e of ['flags-study-change','flags-bookmarks-change'])window.addEventListener(e,renderReview);
+ window.addEventListener('storage',e=>{if(['flags:studied','flags:atlas-bookmarks'].includes(e.key))renderReview()});
+ renderReview();
  geographyReady.then(features=>{geographicFeatures=features;$('#atlas-activity').querySelector('[value=geoquiz]').disabled=false;overlay.setFeatures(features);globe?.setGeography(features);syncGeography();$('#atlas-geo-status').textContent=features.length+' عارضه / features'}).catch(()=>{$('#atlas-geo-status').textContent='داده لایه در دسترس نیست / Layers unavailable';geoPanel.disabled=true});
  renderStudy();
  renderPaint();draw();renderFilter();switchView(saved);

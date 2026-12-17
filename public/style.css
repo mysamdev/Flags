@@ -203,3 +203,4 @@
 @keyframes atlas-drift{to{transform:translateX(24px)}}@keyframes atlas-flight{to{transform:translate(24px,-3px)}}@keyframes atlas-sail{to{transform:translate(-18px,2px)}}
 @media(prefers-reduced-motion:reduce){.atlas-scene-art *{animation:none!important}}
 #atlas-feature-search{width:100%;min-width:0;box-sizing:border-box}#atlas-results button:focus-visible{outline:3px solid #e3a328;outline-offset:2px}
+.atlas-review-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:0}.atlas-review-controls label{display:flex;flex-wrap:wrap;align-items:center;gap:4px}#atlas-review-country{max-width:100%;min-width:0;flex:1 1 200px}#atlas-bookmark[aria-pressed=true]{color:#835310;background:#fff2cb}
