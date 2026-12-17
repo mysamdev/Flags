@@ -46,3 +46,6 @@ Build 14; Portable local atlas backup and validated restore; explicit confirmati
 
 ## Android 1.11.0
 Build 15; Selected city facts for 178 additional countries, per-field source provenance and visible draft coverage. Physical device test pending.
+
+## Android 1.12.0
+Build 16; Local correct and incorrect answer counts and priority practice list. Physical device test pending.

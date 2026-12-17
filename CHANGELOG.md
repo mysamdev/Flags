@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.16.0
+- Local correct and incorrect answer counts and priority practice list.
+- PWA 0.15.0; Android 1.12.0 build 16.
+
 ## 0.15.0
 - Selected city facts for 178 additional countries, per-field source provenance and visible draft coverage.
 - PWA 0.14.0; Android 1.11.0 build 15.

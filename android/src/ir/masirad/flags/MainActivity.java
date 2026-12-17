@@ -40,7 +40,7 @@ public final class MainActivity extends Activity {
                 if(path==null||"/".equals(path))path="/index.html";
                 if("/api/countries".equals(path))path="/countries.json";
                 if("/api/config".equals(path))path="/config.json";
-                if(!path.matches("/(index\\.html|game\\.js|theme\\.js|shell-android\\.js|about\\.js|atlas\\.js|atlas-profile\\.js|atlas-tv\\.js|atlas-review\\.js|atlas-navigation\\.js|progress\\.js|flag-variants\\.js|geography\\.js|atlas-art\\.js|geography-data\\.json|globe\\.js|d3-array\\.min\\.js|d3-geo\\.min\\.js|globe-data\\.json|globe-licenses\\.json|build-info\\.json|style\\.css|icon\\.svg|countries\\.json|config\\.json|flags/[A-Z]{2}(?:-[0-9]{4})?\\.svg)"))return missing();
+                if(!path.matches("/(index\\.html|game\\.js|theme\\.js|shell-android\\.js|about\\.js|atlas\\.js|atlas-practice\\.js|atlas-profile\\.js|atlas-tv\\.js|atlas-review\\.js|atlas-navigation\\.js|progress\\.js|flag-variants\\.js|geography\\.js|atlas-art\\.js|geography-data\\.json|globe\\.js|d3-array\\.min\\.js|d3-geo\\.min\\.js|globe-data\\.json|globe-licenses\\.json|build-info\\.json|style\\.css|icon\\.svg|countries\\.json|config\\.json|flags/[A-Z]{2}(?:-[0-9]{4})?\\.svg)"))return missing();
                 try{
                     InputStream stream=getAssets().open("game"+path);
                     String type=path.endsWith(".html")?"text/html":path.endsWith(".js")?"application/javascript":path.endsWith(".css")?"text/css":path.endsWith(".svg")?"image/svg+xml":"application/json";
