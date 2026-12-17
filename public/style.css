@@ -211,3 +211,4 @@
 .atlas-tv-mode .atlas-map,.atlas-tv-mode .atlas-globe{max-height:70vh}
 .atlas-tv-mode .atlas-stage:focus-visible{outline-offset:0}
 #atlas-profile[hidden]{display:none}#atlas-profile summary{cursor:pointer;font-weight:600}#atlas-profile-json{width:100%;box-sizing:border-box;font-family:monospace;font-size:13px;resize:vertical;min-width:0}.atlas-profile-actions{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.atlas-review-controls label{max-width:100%;min-width:0}#atlas-review-kind{max-width:100%;min-width:0;box-sizing:border-box}
