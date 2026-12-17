@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.0
+- Selected city facts for 178 additional countries, per-field source provenance and visible draft coverage.
+- PWA 0.14.0; Android 1.11.0 build 15.
+
 ## 0.14.0
 - Portable local atlas backup and validated restore; explicit confirmation, schema allowlist and release verification documentation.
 - PWA 0.13.0; Android 1.10.0 build 14.

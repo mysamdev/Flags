@@ -43,3 +43,6 @@ Build 13; Optional TV-friendly layout, directional focus, native inputs and map 
 
 ## Android 1.10.0
 Build 14; Portable local atlas backup and validated restore; explicit confirmation, schema allowlist and release verification documentation. Physical device test pending.
+
+## Android 1.11.0
+Build 15; Selected city facts for 178 additional countries, per-field source provenance and visible draft coverage. Physical device test pending.

@@ -8,7 +8,7 @@
     "capital": "آندورا لاولا",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "آندورا لاولا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -17,7 +17,7 @@
     "source": "https://www.wikidata.org/entity/Q228",
     "name_en": "Andorra",
     "capital_en": "Andorra la Vella",
-    "cities_en": "",
+    "cities_en": "Andorra la Vella",
     "currency_en": "Euro",
     "language_en": "Catalan",
     "industry_en": "",
@@ -25,7 +25,11 @@
     "imports_en": "",
     "native_en": "Andorra",
     "sample_en": "Andorra",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149089"
+    ]
   },
   {
     "code": "AE",
@@ -36,7 +40,7 @@
     "capital": "ابوظبی",
     "currency": "درهم امارات",
     "continent": "Asia",
-    "cities": "",
+    "cities": "ابوظبی، شهر دبی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -45,7 +49,7 @@
     "source": "https://www.wikidata.org/entity/Q878",
     "name_en": "United Arab Emirates",
     "capital_en": "Abu Dhabi",
-    "cities_en": "",
+    "cities_en": "Abu Dhabi, Dubai",
     "currency_en": "UAE dirham",
     "language_en": "Arabic",
     "industry_en": "",
@@ -53,7 +57,12 @@
     "imports_en": "",
     "native_en": "United Arab Emirates",
     "sample_en": "United Arab Emirates",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150565",
+      "ne-city-1159151497"
+    ]
   },
   {
     "code": "AF",
@@ -64,7 +73,7 @@
     "capital": "کابل",
     "currency": "افغانی",
     "continent": "Asia",
-    "cities": "",
+    "cities": "کابل",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -74,7 +83,7 @@
     "name_en": "Afghanistan",
     "flag_note": "پرچم سه‌رنگ جمهوری افغانستان (طرح ۲۰۰۴ تا ۲۰۱۳). نسخه دیگری از سه‌رنگ در ۲۰۱۳ تصویب شد. از اوت ۲۰۲۱ حکومت طالبان از پرچم سفید استفاده می‌کند. در این بازی سه‌رنگ برای آموزش انتخاب شده است.",
     "capital_en": "Kabul",
-    "cities_en": "",
+    "cities_en": "Kabul",
     "currency_en": "Afghan afghani",
     "language_en": "Uzbek, Balochi, Turkmen, Arabic, Nuristani, Pashto, Pashayi, Pamiri languages, Dari",
     "industry_en": "",
@@ -82,7 +91,11 @@
     "imports_en": "",
     "native_en": "Afghanistan",
     "sample_en": "Afghanistan",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151561"
+    ]
   },
   {
     "code": "AG",
@@ -93,7 +106,7 @@
     "capital": "سینت جانز",
     "currency": "دلار کارائیب شرقی",
     "continent": "North America",
-    "cities": "",
+    "cities": "سینت جانز",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -102,7 +115,7 @@
     "source": "https://www.wikidata.org/entity/Q781",
     "name_en": "Antigua and Barbuda",
     "capital_en": "Saint John's",
-    "cities_en": "",
+    "cities_en": "Saint John's",
     "currency_en": "East Caribbean dollar",
     "language_en": "Spanish, English",
     "industry_en": "",
@@ -110,7 +123,11 @@
     "imports_en": "",
     "native_en": "Antigua and Barbuda",
     "sample_en": "Antigua and Barbuda",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150457"
+    ]
   },
   {
     "code": "AL",
@@ -121,7 +138,7 @@
     "capital": "تیرانا",
     "currency": "لک آلبانی",
     "continent": "Europe",
-    "cities": "",
+    "cities": "تیرانا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -130,7 +147,7 @@
     "source": "https://www.wikidata.org/entity/Q222",
     "name_en": "Albania",
     "capital_en": "Tirana",
-    "cities_en": "",
+    "cities_en": "Tirana",
     "currency_en": "Albanian lek",
     "language_en": "Albanian",
     "industry_en": "",
@@ -138,7 +155,11 @@
     "imports_en": "",
     "native_en": "Albania",
     "sample_en": "Albania",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151117"
+    ]
   },
   {
     "code": "AM",
@@ -149,7 +170,7 @@
     "capital": "ایروان",
     "currency": "درام",
     "continent": "Asia",
-    "cities": "",
+    "cities": "ایروان",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -158,7 +179,7 @@
     "source": "https://www.wikidata.org/entity/Q399",
     "name_en": "Armenia",
     "capital_en": "Yerevan",
-    "cities_en": "",
+    "cities_en": "Yerevan",
     "currency_en": "Armenian dram",
     "language_en": "Armenian",
     "industry_en": "",
@@ -166,7 +187,11 @@
     "imports_en": "",
     "native_en": "Armenia",
     "sample_en": "Armenia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151119"
+    ]
   },
   {
     "code": "AO",
@@ -177,7 +202,7 @@
     "capital": "لوآندا",
     "currency": "کوانزای آنگولا",
     "continent": "Africa",
-    "cities": "",
+    "cities": "لوآندا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -186,7 +211,7 @@
     "source": "https://www.wikidata.org/entity/Q916",
     "name_en": "Angola",
     "capital_en": "Luanda",
-    "cities_en": "",
+    "cities_en": "Luanda",
     "currency_en": "Angolan kwanza",
     "language_en": "Portuguese",
     "industry_en": "",
@@ -194,7 +219,11 @@
     "imports_en": "",
     "native_en": "Angola",
     "sample_en": "Angola",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151469"
+    ]
   },
   {
     "code": "AR",
@@ -205,7 +234,7 @@
     "capital": "بوئنوس آیرس",
     "currency": "پزوی آرژانتین",
     "continent": "South America",
-    "cities": "",
+    "cities": "بوئنوس آیرس",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -214,7 +243,7 @@
     "source": "https://www.wikidata.org/entity/Q414",
     "name_en": "Argentina",
     "capital_en": "Buenos Aires",
-    "cities_en": "",
+    "cities_en": "Buenos Aires",
     "currency_en": "Argentine peso",
     "language_en": "Spanish",
     "industry_en": "",
@@ -222,7 +251,11 @@
     "imports_en": "",
     "native_en": "Argentina",
     "sample_en": "Argentina",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151559"
+    ]
   },
   {
     "code": "AT",
@@ -233,7 +266,7 @@
     "capital": "وین",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "وین",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -242,7 +275,7 @@
     "source": "https://www.wikidata.org/entity/Q40",
     "name_en": "Austria",
     "capital_en": "Vienna",
-    "cities_en": "",
+    "cities_en": "Vienna",
     "currency_en": "Euro",
     "language_en": "German, Austrian Sign Language",
     "industry_en": "",
@@ -250,7 +283,11 @@
     "imports_en": "",
     "native_en": "Austria",
     "sample_en": "Austria",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151563"
+    ]
   },
   {
     "code": "AU",
@@ -261,7 +298,7 @@
     "capital": "کانبرا",
     "currency": "دلار استرالیا",
     "continent": "Oceania",
-    "cities": "",
+    "cities": "کانبرا، ملبورن، سیدنی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -270,7 +307,7 @@
     "source": "https://www.wikidata.org/entity/Q408",
     "name_en": "Australia",
     "capital_en": "Canberra",
-    "cities_en": "",
+    "cities_en": "Canberra, Melbourne, Sydney",
     "currency_en": "Australian dollar",
     "language_en": "English",
     "industry_en": "",
@@ -278,7 +315,13 @@
     "imports_en": "",
     "native_en": "Australia",
     "sample_en": "Australia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151161",
+      "ne-city-1159151565",
+      "ne-city-1159151623"
+    ]
   },
   {
     "code": "AZ",
@@ -289,7 +332,7 @@
     "capital": "باکو",
     "currency": "منات جمهوری آذربایجان",
     "continent": "Asia",
-    "cities": "",
+    "cities": "باکو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -298,7 +341,7 @@
     "source": "https://www.wikidata.org/entity/Q227",
     "name_en": "Azerbaijan",
     "capital_en": "Baku",
-    "cities_en": "",
+    "cities_en": "Baku",
     "currency_en": "Azerbaijani manat",
     "language_en": "Azerbaijani, Azerbaijani Sign Language",
     "industry_en": "",
@@ -306,7 +349,11 @@
     "imports_en": "",
     "native_en": "Azerbaijan",
     "sample_en": "Azerbaijan",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151123"
+    ]
   },
   {
     "code": "BA",
@@ -317,7 +364,7 @@
     "capital": "سارایوو",
     "currency": "دینار بوسنی و هرزگوین، مارک تبدیلپذیر بوسنی و هرزگوین",
     "continent": "Europe",
-    "cities": "",
+    "cities": "سارایوو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -326,7 +373,7 @@
     "source": "https://www.wikidata.org/entity/Q225",
     "name_en": "Bosnia and Herzegovina",
     "capital_en": "Sarajevo",
-    "cities_en": "",
+    "cities_en": "Sarajevo",
     "currency_en": "Bosnia and Herzegovina dinar, Bosnia and Herzegovina convertible mark",
     "language_en": "Bosnian, Serbian, Croatian",
     "industry_en": "",
@@ -334,7 +381,11 @@
     "imports_en": "",
     "native_en": "Bosnia and Herzegovina",
     "sample_en": "Bosnia and Herzegovina",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151177"
+    ]
   },
   {
     "code": "BB",
@@ -345,7 +396,7 @@
     "capital": "بریجتاون",
     "currency": "دلار باربادوس",
     "continent": "North America",
-    "cities": "",
+    "cities": "بریجتاون",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -354,7 +405,7 @@
     "source": "https://www.wikidata.org/entity/Q244",
     "name_en": "Barbados",
     "capital_en": "Bridgetown",
-    "cities_en": "",
+    "cities_en": "Bridgetown",
     "currency_en": "Barbadian dollar",
     "language_en": "Bajan Creole, English",
     "industry_en": "",
@@ -362,7 +413,11 @@
     "imports_en": "",
     "native_en": "Barbados",
     "sample_en": "Barbados",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150339"
+    ]
   },
   {
     "code": "BD",
@@ -401,7 +456,7 @@
     "capital": "شهر بروکسل",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "شهر بروکسل",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -410,7 +465,7 @@
     "source": "https://www.wikidata.org/entity/Q31",
     "name_en": "Belgium",
     "capital_en": "Brussels",
-    "cities_en": "",
+    "cities_en": "Brussels",
     "currency_en": "Euro",
     "language_en": "German, French, Dutch",
     "industry_en": "",
@@ -418,7 +473,11 @@
     "imports_en": "",
     "native_en": "Belgium",
     "sample_en": "Belgium",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151465"
+    ]
   },
   {
     "code": "BF",
@@ -429,7 +488,7 @@
     "capital": "اوآگادوگو",
     "currency": "فرانک سی اف ای آفریقای باختری",
     "continent": "Africa",
-    "cities": "",
+    "cities": "اوآگادوگو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -438,7 +497,7 @@
     "source": "https://www.wikidata.org/entity/Q965",
     "name_en": "Burkina Faso",
     "capital_en": "Ouagadougou",
-    "cities_en": "",
+    "cities_en": "Ouagadougou",
     "currency_en": "West African CFA franc",
     "language_en": "Bissa, Dyula, Mooré",
     "industry_en": "",
@@ -446,7 +505,11 @@
     "imports_en": "",
     "native_en": "Burkina Faso",
     "sample_en": "Burkina Faso",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151173"
+    ]
   },
   {
     "code": "BG",
@@ -457,7 +520,7 @@
     "capital": "صوفیه",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "صوفیه",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -466,7 +529,7 @@
     "source": "https://www.wikidata.org/entity/Q219",
     "name_en": "Bulgaria",
     "capital_en": "Sofia",
-    "cities_en": "",
+    "cities_en": "Sofia",
     "currency_en": "Euro",
     "language_en": "Bulgarian",
     "industry_en": "",
@@ -474,7 +537,11 @@
     "imports_en": "",
     "native_en": "Bulgaria",
     "sample_en": "Bulgaria",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151147"
+    ]
   },
   {
     "code": "BH",
@@ -485,7 +552,7 @@
     "capital": "منامه",
     "currency": "دینار بحرین",
     "continent": "Asia",
-    "cities": "",
+    "cities": "منامه",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -494,7 +561,7 @@
     "source": "https://www.wikidata.org/entity/Q398",
     "name_en": "Bahrain",
     "capital_en": "Manama",
-    "cities_en": "",
+    "cities_en": "Manama",
     "currency_en": "Bahraini dinar",
     "language_en": "Arabic",
     "industry_en": "",
@@ -502,7 +569,11 @@
     "imports_en": "",
     "native_en": "",
     "sample_en": "",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150451"
+    ]
   },
   {
     "code": "BI",
@@ -513,7 +584,7 @@
     "capital": "گیتگا",
     "currency": "فرانک بوروندی",
     "continent": "Africa",
-    "cities": "",
+    "cities": "بوجومبورا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -522,7 +593,7 @@
     "source": "https://www.wikidata.org/entity/Q967",
     "name_en": "Burundi",
     "capital_en": "Gitega",
-    "cities_en": "",
+    "cities_en": "Bujumbura",
     "currency_en": "Burundian franc",
     "language_en": "English, Kirundi, French",
     "industry_en": "",
@@ -530,7 +601,11 @@
     "imports_en": "",
     "native_en": "Burundi",
     "sample_en": "Burundi",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150427"
+    ]
   },
   {
     "code": "BJ",
@@ -541,7 +616,7 @@
     "capital": "پورتو نووو",
     "currency": "فرانک سی اف ای آفریقای باختری",
     "continent": "Africa",
-    "cities": "",
+    "cities": "کوتونو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -550,7 +625,7 @@
     "source": "https://www.wikidata.org/entity/Q962",
     "name_en": "Benin",
     "capital_en": "Porto-Novo",
-    "cities_en": "",
+    "cities_en": "Cotonou",
     "currency_en": "West African CFA franc",
     "language_en": "French",
     "industry_en": "",
@@ -558,7 +633,11 @@
     "imports_en": "",
     "native_en": "",
     "sample_en": "",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151141"
+    ]
   },
   {
     "code": "BN",
@@ -569,7 +648,7 @@
     "capital": "بندر سری بگاوان",
     "currency": "دلار برونئی",
     "continent": "Asia",
-    "cities": "",
+    "cities": "بندر سری بگاوان",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -578,7 +657,7 @@
     "source": "https://www.wikidata.org/entity/Q921",
     "name_en": "Brunei",
     "capital_en": "Bandar Seri Begawan",
-    "cities_en": "",
+    "cities_en": "Bandar Seri Begawan",
     "currency_en": "Brunei dollar",
     "language_en": "British English, Malay",
     "industry_en": "",
@@ -586,7 +665,11 @@
     "imports_en": "",
     "native_en": "Brunei",
     "sample_en": "Brunei",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151083"
+    ]
   },
   {
     "code": "BO",
@@ -597,7 +680,7 @@
     "capital": "سوکره، لاپاز",
     "currency": "بولیویانو بولیوی",
     "continent": "South America",
-    "cities": "",
+    "cities": "لاپاز، سوکره",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -606,7 +689,7 @@
     "source": "https://www.wikidata.org/entity/Q750",
     "name_en": "Bolivia",
     "capital_en": "Sucre, La Paz",
-    "cities_en": "",
+    "cities_en": "La Paz, Sucre",
     "currency_en": "Bolivian boliviano",
     "language_en": "Aymara, Spanish, Guarani, Quechua",
     "industry_en": "",
@@ -614,7 +697,12 @@
     "imports_en": "",
     "native_en": "Bolivia",
     "sample_en": "Bolivia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151133",
+      "ne-city-1159151095"
+    ]
   },
   {
     "code": "BR",
@@ -625,7 +713,7 @@
     "capital": "برازیلیا",
     "currency": "رئال",
     "continent": "South America",
-    "cities": "",
+    "cities": "برازیلیا، بلو هوریزونته، کوریتیبا، فورتالزا، پورتو الگره، ریسیف، ریو د ژانیرو، سالوادور",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -634,7 +722,7 @@
     "source": "https://www.wikidata.org/entity/Q155",
     "name_en": "Brazil",
     "capital_en": "Brasília",
-    "cities_en": "",
+    "cities_en": "Brasília, Belo Horizonte, Curitiba, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador",
     "currency_en": "Brazilian real",
     "language_en": "Portuguese",
     "industry_en": "",
@@ -642,7 +730,18 @@
     "imports_en": "",
     "native_en": "Brazil",
     "sample_en": "Brazil",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151443",
+      "ne-city-1159150193",
+      "ne-city-1159151449",
+      "ne-city-1159151451",
+      "ne-city-1159151447",
+      "ne-city-1159151461",
+      "ne-city-1159151619",
+      "ne-city-1159151453"
+    ]
   },
   {
     "code": "BS",
@@ -681,7 +780,7 @@
     "capital": "تیمفو",
     "currency": "نگولتروم بوتان",
     "continent": "Asia",
-    "cities": "",
+    "cities": "تیمفو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -690,7 +789,7 @@
     "source": "https://www.wikidata.org/entity/Q917",
     "name_en": "Bhutan",
     "capital_en": "Thimphu",
-    "cities_en": "",
+    "cities_en": "Thimphu",
     "currency_en": "Bhutanese ngultrum",
     "language_en": "Dzongkha",
     "industry_en": "",
@@ -698,7 +797,11 @@
     "imports_en": "",
     "native_en": "",
     "sample_en": "",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151151"
+    ]
   },
   {
     "code": "BW",
@@ -709,7 +812,7 @@
     "capital": "گابورون",
     "currency": "پولای بوتسوانا",
     "continent": "Africa",
-    "cities": "",
+    "cities": "گابورون",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -718,7 +821,7 @@
     "source": "https://www.wikidata.org/entity/Q963",
     "name_en": "Botswana",
     "capital_en": "Gaborone",
-    "cities_en": "",
+    "cities_en": "Gaborone",
     "currency_en": "Botswana pula",
     "language_en": "English",
     "industry_en": "",
@@ -726,7 +829,11 @@
     "imports_en": "",
     "native_en": "Botswana",
     "sample_en": "Botswana",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151153"
+    ]
   },
   {
     "code": "BY",
@@ -737,7 +844,7 @@
     "capital": "مینسک",
     "currency": "روبل بلاروس",
     "continent": "Europe",
-    "cities": "",
+    "cities": "مینسک",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -746,7 +853,7 @@
     "source": "https://www.wikidata.org/entity/Q184",
     "name_en": "Belarus",
     "capital_en": "Minsk",
-    "cities_en": "",
+    "cities_en": "Minsk",
     "currency_en": "Belarusian ruble",
     "language_en": "Belarusian, Russian",
     "industry_en": "",
@@ -754,7 +861,11 @@
     "imports_en": "",
     "native_en": "Belarus",
     "sample_en": "Belarus",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151149"
+    ]
   },
   {
     "code": "BZ",
@@ -765,7 +876,7 @@
     "capital": "بلموپان",
     "currency": "دلار بلیز",
     "continent": "North America",
-    "cities": "",
+    "cities": "بلموپان",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -774,7 +885,7 @@
     "source": "https://www.wikidata.org/entity/Q242",
     "name_en": "Belize",
     "capital_en": "Belmopan",
-    "cities_en": "",
+    "cities_en": "Belmopan",
     "currency_en": "Belize dollar",
     "language_en": "English",
     "industry_en": "",
@@ -782,7 +893,11 @@
     "imports_en": "",
     "native_en": "Belize",
     "sample_en": "Belize",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151109"
+    ]
   },
   {
     "code": "CA",
@@ -793,7 +908,7 @@
     "capital": "اتاوا",
     "currency": "دلار کانادا",
     "continent": "North America",
-    "cities": "",
+    "cities": "اتاوا، مونترآل، تورنتو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -802,7 +917,7 @@
     "source": "https://www.wikidata.org/entity/Q16",
     "name_en": "Canada",
     "capital_en": "Ottawa",
-    "cities_en": "",
+    "cities_en": "Ottawa, Montreal, Toronto",
     "currency_en": "Canadian dollar",
     "language_en": "English, French",
     "industry_en": "",
@@ -810,7 +925,13 @@
     "imports_en": "",
     "native_en": "Canada",
     "sample_en": "Canada",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151059",
+      "ne-city-1159151457",
+      "ne-city-1159151557"
+    ]
   },
   {
     "code": "CD",
@@ -821,7 +942,7 @@
     "capital": "کینشاسا",
     "currency": "فرانک کنگو",
     "continent": "Africa",
-    "cities": "",
+    "cities": "کینشاسا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -830,7 +951,7 @@
     "source": "https://www.wikidata.org/entity/Q974",
     "name_en": "Democratic Republic of the Congo",
     "capital_en": "Kinshasa",
-    "cities_en": "",
+    "cities_en": "Kinshasa",
     "currency_en": "Congolese franc",
     "language_en": "French",
     "industry_en": "",
@@ -838,7 +959,11 @@
     "imports_en": "",
     "native_en": "Democratic Republic of the Congo",
     "sample_en": "Democratic Republic of the Congo",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151539"
+    ]
   },
   {
     "code": "CF",
@@ -849,7 +974,7 @@
     "capital": "بانگوئی",
     "currency": "فرانک سیافای آفریقای میانه",
     "continent": "Africa",
-    "cities": "",
+    "cities": "بانگوئی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -858,7 +983,7 @@
     "source": "https://www.wikidata.org/entity/Q929",
     "name_en": "Central African Republic",
     "capital_en": "Bangui",
-    "cities_en": "",
+    "cities_en": "Bangui",
     "currency_en": "Central African CFA franc",
     "language_en": "Sango, French",
     "industry_en": "",
@@ -866,7 +991,11 @@
     "imports_en": "",
     "native_en": "Central African Republic",
     "sample_en": "Central African Republic",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151111"
+    ]
   },
   {
     "code": "CG",
@@ -877,7 +1006,7 @@
     "capital": "برازاویل",
     "currency": "فرانک سیافای آفریقای میانه",
     "continent": "Africa",
-    "cities": "",
+    "cities": "برازاویل",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -886,7 +1015,7 @@
     "source": "https://www.wikidata.org/entity/Q971",
     "name_en": "Republic of the Congo",
     "capital_en": "Brazzaville",
-    "cities_en": "",
+    "cities_en": "Brazzaville",
     "currency_en": "Central African CFA franc",
     "language_en": "French",
     "industry_en": "",
@@ -894,7 +1023,11 @@
     "imports_en": "",
     "native_en": "Republic of the Congo",
     "sample_en": "Republic of the Congo",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150993"
+    ]
   },
   {
     "code": "CH",
@@ -905,7 +1038,7 @@
     "capital": "برن",
     "currency": "فرانک سوئیس",
     "continent": "Europe",
-    "cities": "",
+    "cities": "برن، ژنو، زوریخ",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -914,7 +1047,7 @@
     "source": "https://www.wikidata.org/entity/Q39",
     "name_en": "Switzerland",
     "capital_en": "Bern",
-    "cities_en": "",
+    "cities_en": "Bern, Geneva, Zürich",
     "currency_en": "Swiss franc",
     "language_en": "German, Italian, Romansh, French",
     "industry_en": "",
@@ -922,7 +1055,13 @@
     "imports_en": "",
     "native_en": "Switzerland",
     "sample_en": "Switzerland",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149737",
+      "ne-city-1159151505",
+      "ne-city-1159151271"
+    ]
   },
   {
     "code": "CI",
@@ -933,7 +1072,7 @@
     "capital": "یاموسوکرو",
     "currency": "فرانک سی اف ای آفریقای باختری",
     "continent": "Africa",
-    "cities": "",
+    "cities": "آبیجان، یاموسوکرو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -942,7 +1081,7 @@
     "source": "https://www.wikidata.org/entity/Q1008",
     "name_en": "Côte d’Ivoire",
     "capital_en": "Yamoussoukro",
-    "cities_en": "",
+    "cities_en": "Abidjan, Yamoussoukro",
     "currency_en": "West African CFA franc",
     "language_en": "French",
     "industry_en": "",
@@ -950,7 +1089,12 @@
     "imports_en": "",
     "native_en": "Côte d’Ivoire",
     "sample_en": "Côte d’Ivoire",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151439",
+      "ne-city-1159150999"
+    ]
   },
   {
     "code": "CL",
@@ -989,7 +1133,7 @@
     "capital": "یائونده",
     "currency": "فرانک سیافای آفریقای میانه",
     "continent": "Africa",
-    "cities": "",
+    "cities": "یائونده",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -998,7 +1142,7 @@
     "source": "https://www.wikidata.org/entity/Q1009",
     "name_en": "Cameroon",
     "capital_en": "Yaoundé",
-    "cities_en": "",
+    "cities_en": "Yaoundé",
     "currency_en": "Central African CFA franc",
     "language_en": "English, French",
     "industry_en": "",
@@ -1006,7 +1150,11 @@
     "imports_en": "",
     "native_en": "Cameroon",
     "sample_en": "Cameroon",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151115"
+    ]
   },
   {
     "code": "CN",
@@ -1017,7 +1165,7 @@
     "capital": "پکن",
     "currency": "رنمینبی",
     "continent": "Asia",
-    "cities": "",
+    "cities": "پکن، چانگچون، چنگدو، چونگکینگ، دالیان، دونگوان، گوانگژو، گوئیانگ",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1026,7 +1174,7 @@
     "source": "https://www.wikidata.org/entity/Q148",
     "name_en": "China",
     "capital_en": "Beijing",
-    "cities_en": "",
+    "cities_en": "Beijing, Changchun, Chengdu, Chongqing, Dalian, Dongguan, Guangzhou, Guiyang",
     "currency_en": "Renminbi",
     "language_en": "Putonghua",
     "industry_en": "",
@@ -1034,7 +1182,18 @@
     "imports_en": "",
     "native_en": "China",
     "sample_en": "China",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151595",
+      "ne-city-1159151393",
+      "ne-city-1159151533",
+      "ne-city-1159151327",
+      "ne-city-1159149913",
+      "ne-city-1159151333",
+      "ne-city-1159151331",
+      "ne-city-1159151325"
+    ]
   },
   {
     "code": "CO",
@@ -1073,7 +1232,7 @@
     "capital": "سان خوزه",
     "currency": "کولون کاستاریکا",
     "continent": "North America",
-    "cities": "",
+    "cities": "سان خوزه",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1082,7 +1241,7 @@
     "source": "https://www.wikidata.org/entity/Q800",
     "name_en": "Costa Rica",
     "capital_en": "San José",
-    "cities_en": "",
+    "cities_en": "San José",
     "currency_en": "Costa Rican colón",
     "language_en": "Spanish",
     "industry_en": "",
@@ -1090,7 +1249,11 @@
     "imports_en": "",
     "native_en": "Costa Rica",
     "sample_en": "Costa Rica",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150849"
+    ]
   },
   {
     "code": "CU",
@@ -1101,7 +1264,7 @@
     "capital": "هاوانا",
     "currency": "پزوی کوبا",
     "continent": "North America",
-    "cities": "",
+    "cities": "هاوانا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1110,7 +1273,7 @@
     "source": "https://www.wikidata.org/entity/Q241",
     "name_en": "Cuba",
     "capital_en": "Havana",
-    "cities_en": "",
+    "cities_en": "Havana",
     "currency_en": "Cuban peso",
     "language_en": "Spanish",
     "industry_en": "",
@@ -1118,7 +1281,11 @@
     "imports_en": "",
     "native_en": "Cuba",
     "sample_en": "Cuba",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151347"
+    ]
   },
   {
     "code": "CV",
@@ -1129,7 +1296,7 @@
     "capital": "پرایا",
     "currency": "اسکودوی کیپ ورد",
     "continent": "Africa",
-    "cities": "",
+    "cities": "پرایا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1138,7 +1305,7 @@
     "source": "https://www.wikidata.org/entity/Q1011",
     "name_en": "Cabo Verde",
     "capital_en": "Praia",
-    "cities_en": "",
+    "cities_en": "Praia",
     "currency_en": "Cape Verdean escudo",
     "language_en": "Cape Verdean Creole, Portuguese",
     "industry_en": "",
@@ -1146,7 +1313,11 @@
     "imports_en": "",
     "native_en": "Cabo Verde",
     "sample_en": "Cabo Verde",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151205"
+    ]
   },
   {
     "code": "CY",
@@ -1157,7 +1328,7 @@
     "capital": "نیکوزیا",
     "currency": "یورو",
     "continent": "Asia",
-    "cities": "",
+    "cities": "نیکوزیا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1166,7 +1337,7 @@
     "source": "https://www.wikidata.org/entity/Q229",
     "name_en": "Cyprus",
     "capital_en": "Nicosia",
-    "cities_en": "",
+    "cities_en": "Nicosia",
     "currency_en": "Euro",
     "language_en": "Turkish, Modern Greek",
     "industry_en": "",
@@ -1174,7 +1345,11 @@
     "imports_en": "",
     "native_en": "Cyprus",
     "sample_en": "Cyprus",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151209"
+    ]
   },
   {
     "code": "CZ",
@@ -1185,7 +1360,7 @@
     "capital": "پراگ",
     "currency": "کرونا چک",
     "continent": "Europe",
-    "cities": "",
+    "cities": "پراگ",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1194,7 +1369,7 @@
     "source": "https://www.wikidata.org/entity/Q213",
     "name_en": "Czechia",
     "capital_en": "Prague",
-    "cities_en": "",
+    "cities_en": "Prague",
     "currency_en": "Czech koruna",
     "language_en": "Czech",
     "industry_en": "",
@@ -1202,7 +1377,11 @@
     "imports_en": "",
     "native_en": "Czechia",
     "sample_en": "Czechia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151359"
+    ]
   },
   {
     "code": "DE",
@@ -1241,7 +1420,7 @@
     "capital": "جیبوتی",
     "currency": "فرانک جیبوتی",
     "continent": "Africa",
-    "cities": "",
+    "cities": "جیبوتی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1250,7 +1429,7 @@
     "source": "https://www.wikidata.org/entity/Q977",
     "name_en": "Djibouti",
     "capital_en": "Djibouti",
-    "cities_en": "",
+    "cities_en": "Djibouti",
     "currency_en": "Djiboutian franc",
     "language_en": "Arabic, French",
     "industry_en": "",
@@ -1258,7 +1437,11 @@
     "imports_en": "",
     "native_en": "Djibouti",
     "sample_en": "Djibouti",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149869"
+    ]
   },
   {
     "code": "DK",
@@ -1269,7 +1452,7 @@
     "capital": "کپنهاگ",
     "currency": "کرون دانمارک",
     "continent": "Europe",
-    "cities": "",
+    "cities": "کپنهاگ",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1278,7 +1461,7 @@
     "source": "https://www.wikidata.org/entity/Q35",
     "name_en": "Denmark",
     "capital_en": "Copenhagen",
-    "cities_en": "",
+    "cities_en": "Copenhagen",
     "currency_en": "Danish krone",
     "language_en": "Danish",
     "industry_en": "",
@@ -1286,7 +1469,11 @@
     "imports_en": "",
     "native_en": "Denmark",
     "sample_en": "Denmark",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151437"
+    ]
   },
   {
     "code": "DM",
@@ -1297,7 +1484,7 @@
     "capital": "روسو",
     "currency": "دلار کارائیب شرقی",
     "continent": "North America",
-    "cities": "",
+    "cities": "روسو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1306,7 +1493,7 @@
     "source": "https://www.wikidata.org/entity/Q784",
     "name_en": "Dominica",
     "capital_en": "Roseau",
-    "cities_en": "",
+    "cities_en": "Roseau",
     "currency_en": "East Caribbean dollar",
     "language_en": "English",
     "industry_en": "",
@@ -1314,7 +1501,11 @@
     "imports_en": "",
     "native_en": "Dominica",
     "sample_en": "Dominica",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149847"
+    ]
   },
   {
     "code": "DO",
@@ -1325,7 +1516,7 @@
     "capital": "سانتو دومینگو",
     "currency": "پزو دومینیکن",
     "continent": "North America",
-    "cities": "",
+    "cities": "سانتو دومینگو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1334,7 +1525,7 @@
     "source": "https://www.wikidata.org/entity/Q786",
     "name_en": "Dominican Republic",
     "capital_en": "Santo Domingo",
-    "cities_en": "",
+    "cities_en": "Santo Domingo",
     "currency_en": "Dominican peso",
     "language_en": "Spanish",
     "industry_en": "",
@@ -1342,7 +1533,11 @@
     "imports_en": "",
     "native_en": "Dominican Republic",
     "sample_en": "Dominican Republic",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151401"
+    ]
   },
   {
     "code": "DZ",
@@ -1353,7 +1548,7 @@
     "capital": "الجزیره",
     "currency": "دینار الجزایر",
     "continent": "Africa",
-    "cities": "",
+    "cities": "الجزیره",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1362,7 +1557,7 @@
     "source": "https://www.wikidata.org/entity/Q262",
     "name_en": "Algeria",
     "capital_en": "Algiers",
-    "cities_en": "",
+    "cities_en": "Algiers",
     "currency_en": "Algerian dinar",
     "language_en": "Standard Algerian Berber, Arabic",
     "industry_en": "",
@@ -1370,7 +1565,11 @@
     "imports_en": "",
     "native_en": "Algeria",
     "sample_en": "Algeria",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151471"
+    ]
   },
   {
     "code": "EC",
@@ -1381,7 +1580,7 @@
     "capital": "کیتو",
     "currency": "دلار آمریکا",
     "continent": "South America",
-    "cities": "",
+    "cities": "کیتو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1390,7 +1589,7 @@
     "source": "https://www.wikidata.org/entity/Q736",
     "name_en": "Ecuador",
     "capital_en": "Quito",
-    "cities_en": "",
+    "cities_en": "Quito",
     "currency_en": "US dollar",
     "language_en": "Shuar, Spanish, Kichwa",
     "industry_en": "",
@@ -1398,7 +1597,11 @@
     "imports_en": "",
     "native_en": "Ecuador",
     "sample_en": "Ecuador",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150847"
+    ]
   },
   {
     "code": "EE",
@@ -1409,7 +1612,7 @@
     "capital": "تالین",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "تالین",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1418,7 +1621,7 @@
     "source": "https://www.wikidata.org/entity/Q191",
     "name_en": "Estonia",
     "capital_en": "Tallinn",
-    "cities_en": "",
+    "cities_en": "Tallinn",
     "currency_en": "Euro",
     "language_en": "Estonian",
     "industry_en": "",
@@ -1426,7 +1629,11 @@
     "imports_en": "",
     "native_en": "Estonia",
     "sample_en": "Estonia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150877"
+    ]
   },
   {
     "code": "EG",
@@ -1437,7 +1644,7 @@
     "capital": "قاهره",
     "currency": "پوند مصر",
     "continent": "Africa",
-    "cities": "",
+    "cities": "قاهره، اسکندریه",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1446,7 +1653,7 @@
     "source": "https://www.wikidata.org/entity/Q79",
     "name_en": "Egypt",
     "capital_en": "Cairo",
-    "cities_en": "",
+    "cities_en": "Cairo, Alexandria",
     "currency_en": "Egyptian pound",
     "language_en": "Arabic",
     "industry_en": "",
@@ -1454,7 +1661,12 @@
     "imports_en": "",
     "native_en": "Egypt",
     "sample_en": "Egypt",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151603",
+      "ne-city-1159151349"
+    ]
   },
   {
     "code": "ER",
@@ -1465,7 +1677,7 @@
     "capital": "اسمره",
     "currency": "ناکفای اریتره",
     "continent": "Africa",
-    "cities": "",
+    "cities": "اسمره",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1474,7 +1686,7 @@
     "source": "https://www.wikidata.org/entity/Q986",
     "name_en": "Eritrea",
     "capital_en": "Asmara",
-    "cities_en": "",
+    "cities_en": "Asmara",
     "currency_en": "Eritrean nakfa",
     "language_en": "English, Tigrinya, Arabic",
     "industry_en": "",
@@ -1482,7 +1694,11 @@
     "imports_en": "",
     "native_en": "Eritrea",
     "sample_en": "Eritrea",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150873"
+    ]
   },
   {
     "code": "ES",
@@ -1493,7 +1709,7 @@
     "capital": "مادرید",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "مادرید، بارسلون",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1502,7 +1718,7 @@
     "source": "https://www.wikidata.org/entity/Q29",
     "name_en": "Spain",
     "capital_en": "Madrid",
-    "cities_en": "",
+    "cities_en": "Madrid, Barcelona",
     "currency_en": "Euro",
     "language_en": "Spanish",
     "industry_en": "",
@@ -1510,7 +1726,12 @@
     "imports_en": "",
     "native_en": "Spain",
     "sample_en": "Spain",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151503",
+      "ne-city-1159151261"
+    ]
   },
   {
     "code": "ET",
@@ -1521,7 +1742,7 @@
     "capital": "آدیس آبابا",
     "currency": "بیر اتیوپی",
     "continent": "Africa",
-    "cities": "",
+    "cities": "آدیس آبابا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1530,7 +1751,7 @@
     "source": "https://www.wikidata.org/entity/Q115",
     "name_en": "Ethiopia",
     "capital_en": "Addis Ababa",
-    "cities_en": "",
+    "cities_en": "Addis Ababa",
     "currency_en": "Ethiopian birr",
     "language_en": "Amharic",
     "industry_en": "",
@@ -1538,7 +1759,11 @@
     "imports_en": "",
     "native_en": "Ethiopia",
     "sample_en": "Ethiopia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151549"
+    ]
   },
   {
     "code": "FI",
@@ -1549,7 +1774,7 @@
     "capital": "هلسینکی",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "هلسینکی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1558,7 +1783,7 @@
     "source": "https://www.wikidata.org/entity/Q33",
     "name_en": "Finland",
     "capital_en": "Helsinki",
-    "cities_en": "",
+    "cities_en": "Helsinki",
     "currency_en": "Euro",
     "language_en": "Swedish, Finnish",
     "industry_en": "",
@@ -1566,7 +1791,11 @@
     "imports_en": "",
     "native_en": "Finland",
     "sample_en": "Finland",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151419"
+    ]
   },
   {
     "code": "FJ",
@@ -1577,7 +1806,7 @@
     "capital": "سووا",
     "currency": "دلار فیجی",
     "continent": "Oceania",
-    "cities": "",
+    "cities": "سووا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1586,7 +1815,7 @@
     "source": "https://www.wikidata.org/entity/Q712",
     "name_en": "Fiji",
     "capital_en": "Suva",
-    "cities_en": "",
+    "cities_en": "Suva",
     "currency_en": "Fijian dollar",
     "language_en": "English, Fijian, Fiji Hindi",
     "industry_en": "",
@@ -1594,7 +1823,11 @@
     "imports_en": "",
     "native_en": "Fiji",
     "sample_en": "Fiji",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150917"
+    ]
   },
   {
     "code": "FM",
@@ -1605,7 +1838,7 @@
     "capital": "پالیکیر",
     "currency": "دلار آمریکا",
     "continent": "Oceania",
-    "cities": "",
+    "cities": "پالیکیر",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1614,7 +1847,7 @@
     "source": "https://www.wikidata.org/entity/Q702",
     "name_en": "Micronesia",
     "capital_en": "Palikir",
-    "cities_en": "",
+    "cities_en": "Palikir",
     "currency_en": "US dollar",
     "language_en": "English",
     "industry_en": "",
@@ -1622,7 +1855,11 @@
     "imports_en": "",
     "native_en": "Micronesia",
     "sample_en": "Micronesia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149061"
+    ]
   },
   {
     "code": "FR",
@@ -1661,7 +1898,7 @@
     "capital": "لیبرویل",
     "currency": "فرانک سیافای آفریقای میانه",
     "continent": "Africa",
-    "cities": "",
+    "cities": "لیبرویل",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1670,7 +1907,7 @@
     "source": "https://www.wikidata.org/entity/Q1000",
     "name_en": "Gabon",
     "capital_en": "Libreville",
-    "cities_en": "",
+    "cities_en": "Libreville",
     "currency_en": "Central African CFA franc",
     "language_en": "French",
     "industry_en": "",
@@ -1678,7 +1915,11 @@
     "imports_en": "",
     "native_en": "Gabon",
     "sample_en": "Gabon",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150913"
+    ]
   },
   {
     "code": "GB",
@@ -1689,7 +1930,7 @@
     "capital": "لندن",
     "currency": "پوند استرلینگ",
     "continent": "Europe",
-    "cities": "",
+    "cities": "لندن",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1698,7 +1939,7 @@
     "source": "https://www.wikidata.org/entity/Q145",
     "name_en": "United Kingdom",
     "capital_en": "London",
-    "cities_en": "",
+    "cities_en": "London",
     "currency_en": "Pound sterling",
     "language_en": "English",
     "industry_en": "",
@@ -1706,7 +1947,11 @@
     "imports_en": "",
     "native_en": "United Kingdom",
     "sample_en": "United Kingdom",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151577"
+    ]
   },
   {
     "code": "GD",
@@ -1717,7 +1962,7 @@
     "capital": "سینتجورجس",
     "currency": "دلار کارائیب شرقی",
     "continent": "North America",
-    "cities": "",
+    "cities": "سینتجورجس",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1726,7 +1971,7 @@
     "source": "https://www.wikidata.org/entity/Q769",
     "name_en": "Grenada",
     "capital_en": "Saint George's",
-    "cities_en": "",
+    "cities_en": "St. George's",
     "currency_en": "East Caribbean dollar",
     "language_en": "Grenadian Creole English, English",
     "industry_en": "",
@@ -1734,7 +1979,11 @@
     "imports_en": "",
     "native_en": "Grenada",
     "sample_en": "Grenada",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150447"
+    ]
   },
   {
     "code": "GE",
@@ -1745,7 +1994,7 @@
     "capital": "تفلیس",
     "currency": "لاری",
     "continent": "Asia",
-    "cities": "",
+    "cities": "تفلیس",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1754,7 +2003,7 @@
     "source": "https://www.wikidata.org/entity/Q230",
     "name_en": "Georgia",
     "capital_en": "Tbilisi",
-    "cities_en": "",
+    "cities_en": "Tbilisi",
     "currency_en": "Georgian lari",
     "language_en": "Georgian",
     "industry_en": "",
@@ -1762,7 +2011,11 @@
     "imports_en": "",
     "native_en": "Georgia",
     "sample_en": "Georgia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150961"
+    ]
   },
   {
     "code": "GH",
@@ -1801,7 +2054,7 @@
     "capital": "بانجول",
     "currency": "دالاسی گامبیا",
     "continent": "Africa",
-    "cities": "",
+    "cities": "بانجول",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1810,7 +2063,7 @@
     "source": "https://www.wikidata.org/entity/Q1005",
     "name_en": "Gambia",
     "capital_en": "Banjul",
-    "cities_en": "",
+    "cities_en": "Banjul",
     "currency_en": "Gambian dalasi",
     "language_en": "English",
     "industry_en": "",
@@ -1818,7 +2071,11 @@
     "imports_en": "",
     "native_en": "Gambia",
     "sample_en": "Gambia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149997"
+    ]
   },
   {
     "code": "GN",
@@ -1829,7 +2086,7 @@
     "capital": "کوناکری",
     "currency": "فرانک گینه",
     "continent": "Africa",
-    "cities": "",
+    "cities": "کوناکری",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1838,7 +2095,7 @@
     "source": "https://www.wikidata.org/entity/Q1006",
     "name_en": "Guinea",
     "capital_en": "Conakry",
-    "cities_en": "",
+    "cities_en": "Conakry",
     "currency_en": "Guinean franc",
     "language_en": "languages of Guinea, French",
     "industry_en": "",
@@ -1846,7 +2103,11 @@
     "imports_en": "",
     "native_en": "Guinea",
     "sample_en": "Guinea",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150997"
+    ]
   },
   {
     "code": "GQ",
@@ -1857,7 +2118,7 @@
     "capital": "سیوداد دلاپاز",
     "currency": "فرانک سیافای آفریقای میانه",
     "continent": "Africa",
-    "cities": "",
+    "cities": "مالابو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1866,7 +2127,7 @@
     "source": "https://www.wikidata.org/entity/Q983",
     "name_en": "Equatorial Guinea",
     "capital_en": "Ciudad de la Paz",
-    "cities_en": "",
+    "cities_en": "Malabo",
     "currency_en": "Central African CFA franc",
     "language_en": "Spanish, French, Portuguese",
     "industry_en": "",
@@ -1874,7 +2135,11 @@
     "imports_en": "",
     "native_en": "Equatorial Guinea",
     "sample_en": "Equatorial Guinea",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150867"
+    ]
   },
   {
     "code": "GR",
@@ -1913,7 +2178,7 @@
     "capital": "گواتمالاسیتی",
     "currency": "کوتزال گواتمالا",
     "continent": "North America",
-    "cities": "",
+    "cities": "گواتمالاسیتی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1922,7 +2187,7 @@
     "source": "https://www.wikidata.org/entity/Q774",
     "name_en": "Guatemala",
     "capital_en": "Guatemala City",
-    "cities_en": "",
+    "cities_en": "Guatemala City",
     "currency_en": "Guatemalan quetzal",
     "language_en": "Spanish",
     "industry_en": "",
@@ -1930,7 +2195,11 @@
     "imports_en": "",
     "native_en": "Guatemala",
     "sample_en": "Guatemala",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150909"
+    ]
   },
   {
     "code": "GW",
@@ -1941,7 +2210,7 @@
     "capital": "بیسائو",
     "currency": "فرانک سی اف ای آفریقای باختری",
     "continent": "Africa",
-    "cities": "",
+    "cities": "بیسائو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1950,7 +2219,7 @@
     "source": "https://www.wikidata.org/entity/Q1007",
     "name_en": "Guinea-Bissau",
     "capital_en": "Bissau",
-    "cities_en": "",
+    "cities_en": "Bissau",
     "currency_en": "West African CFA franc",
     "language_en": "Portuguese",
     "industry_en": "",
@@ -1958,7 +2227,11 @@
     "imports_en": "",
     "native_en": "Guinea-Bissau",
     "sample_en": "Guinea-Bissau",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150803"
+    ]
   },
   {
     "code": "GY",
@@ -1969,7 +2242,7 @@
     "capital": "جورج تاون",
     "currency": "دلار گویان",
     "continent": "South America",
-    "cities": "",
+    "cities": "جورج تاون",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -1978,7 +2251,7 @@
     "source": "https://www.wikidata.org/entity/Q734",
     "name_en": "Guyana",
     "capital_en": "Georgetown",
-    "cities_en": "",
+    "cities_en": "Georgetown",
     "currency_en": "Guyanese dollar",
     "language_en": "English",
     "industry_en": "",
@@ -1986,7 +2259,11 @@
     "imports_en": "",
     "native_en": "Guyana",
     "sample_en": "Guyana",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150585"
+    ]
   },
   {
     "code": "HN",
@@ -1997,7 +2274,7 @@
     "capital": "تگوسیگالپا",
     "currency": "لامپیرای هندوراس",
     "continent": "North America",
-    "cities": "",
+    "cities": "تگوسیگالپا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2006,7 +2283,7 @@
     "source": "https://www.wikidata.org/entity/Q783",
     "name_en": "Honduras",
     "capital_en": "Tegucigalpa",
-    "cities_en": "",
+    "cities_en": "Tegucigalpa",
     "currency_en": "Honduran lempira",
     "language_en": "Spanish",
     "industry_en": "",
@@ -2014,7 +2291,11 @@
     "imports_en": "",
     "native_en": "Honduras",
     "sample_en": "Honduras",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150583"
+    ]
   },
   {
     "code": "HR",
@@ -2025,7 +2306,7 @@
     "capital": "زاگرب",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "زاگرب",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2034,7 +2315,7 @@
     "source": "https://www.wikidata.org/entity/Q224",
     "name_en": "Croatia",
     "capital_en": "Zagreb",
-    "cities_en": "",
+    "cities_en": "Zagreb",
     "currency_en": "Euro",
     "language_en": "Croatian",
     "industry_en": "",
@@ -2042,7 +2323,11 @@
     "imports_en": "",
     "native_en": "Croatia",
     "sample_en": "Croatia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150875"
+    ]
   },
   {
     "code": "HT",
@@ -2053,7 +2338,7 @@
     "capital": "پورتو پرنس",
     "currency": "گورد هائیتی",
     "continent": "North America",
-    "cities": "",
+    "cities": "پورتو پرنس",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2062,7 +2347,7 @@
     "source": "https://www.wikidata.org/entity/Q790",
     "name_en": "Haiti",
     "capital_en": "Port-au-Prince",
-    "cities_en": "",
+    "cities_en": "Port-au-Prince",
     "currency_en": "Haitian gourde",
     "language_en": "French, Haitian Creole",
     "industry_en": "",
@@ -2070,7 +2355,11 @@
     "imports_en": "",
     "native_en": "Haiti",
     "sample_en": "Haiti",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150589"
+    ]
   },
   {
     "code": "HU",
@@ -2081,7 +2370,7 @@
     "capital": "بوداپست",
     "currency": "فورینت مجارستان",
     "continent": "Europe",
-    "cities": "",
+    "cities": "بوداپست",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2090,7 +2379,7 @@
     "source": "https://www.wikidata.org/entity/Q28",
     "name_en": "Hungary",
     "capital_en": "Budapest",
-    "cities_en": "",
+    "cities_en": "Budapest",
     "currency_en": "Hungarian forint",
     "language_en": "Hungarian",
     "industry_en": "",
@@ -2098,7 +2387,11 @@
     "imports_en": "",
     "native_en": "Hungary",
     "sample_en": "Hungary",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151257"
+    ]
   },
   {
     "code": "ID",
@@ -2109,7 +2402,7 @@
     "capital": "جاکارتا",
     "currency": "روپیه اندونزی",
     "continent": "Asia",
-    "cities": "",
+    "cities": "جاکارتا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2118,7 +2411,7 @@
     "source": "https://www.wikidata.org/entity/Q252",
     "name_en": "Indonesia",
     "capital_en": "Jakarta",
-    "cities_en": "",
+    "cities_en": "Jakarta",
     "currency_en": "Indonesian rupiah",
     "language_en": "Indonesian",
     "industry_en": "",
@@ -2126,7 +2419,11 @@
     "imports_en": "",
     "native_en": "Indonesia",
     "sample_en": "Indonesia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151599"
+    ]
   },
   {
     "code": "IE",
@@ -2137,7 +2434,7 @@
     "capital": "دوبلین",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "دوبلین",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2146,7 +2443,7 @@
     "source": "https://www.wikidata.org/entity/Q27",
     "name_en": "Ireland",
     "capital_en": "Dublin",
-    "cities_en": "",
+    "cities_en": "Dublin",
     "currency_en": "Euro",
     "language_en": "English, Irish",
     "industry_en": "",
@@ -2154,7 +2451,11 @@
     "imports_en": "",
     "native_en": "Ireland",
     "sample_en": "Ireland",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151309"
+    ]
   },
   {
     "code": "IL",
@@ -2165,7 +2466,7 @@
     "capital": "اورشلیم",
     "currency": "شکل جدید اسرائیل",
     "continent": "Asia",
-    "cities": "",
+    "cities": "اورشلیم، تلآویو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2174,7 +2475,7 @@
     "source": "https://www.wikidata.org/entity/Q801",
     "name_en": "Israel",
     "capital_en": "Jerusalem",
-    "cities_en": "",
+    "cities_en": "Jerusalem, Tel Aviv",
     "currency_en": "Israeli new shekel",
     "language_en": "Hebrew",
     "industry_en": "",
@@ -2182,7 +2483,12 @@
     "imports_en": "",
     "native_en": "Israel",
     "sample_en": "Israel",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151203",
+      "ne-city-1159151417"
+    ]
   },
   {
     "code": "IN",
@@ -2193,7 +2499,7 @@
     "capital": "دهلی نو",
     "currency": "روپیه هند",
     "continent": "Asia",
-    "cities": "",
+    "cities": "دهلی نو، احمدآباد، امارواتی، بنگلور، چنای، دهلی، حیدرآباد، کانپور",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2202,7 +2508,7 @@
     "source": "https://www.wikidata.org/entity/Q668",
     "name_en": "India",
     "capital_en": "New Delhi",
-    "cities_en": "",
+    "cities_en": "New Delhi, Ahmedabad, Amaravati, Bengaluru, Chennai, Delhi, Hyderabad, Kanpur",
     "currency_en": "Indian rupee",
     "language_en": "English, Hindi",
     "industry_en": "",
@@ -2210,7 +2516,18 @@
     "imports_en": "",
     "native_en": "India",
     "sample_en": "India",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151541",
+      "ne-city-1159151433",
+      "ne-city-1730025037",
+      "ne-city-1159151543",
+      "ne-city-1159151431",
+      "ne-city-1159151405",
+      "ne-city-1159151407",
+      "ne-city-1159151425"
+    ]
   },
   {
     "code": "IQ",
@@ -2221,7 +2538,7 @@
     "capital": "بغداد",
     "currency": "دینار عراق",
     "continent": "Asia",
-    "cities": "",
+    "cities": "بغداد",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2230,7 +2547,7 @@
     "source": "https://www.wikidata.org/entity/Q796",
     "name_en": "Iraq",
     "capital_en": "Baghdad",
-    "cities_en": "",
+    "cities_en": "Baghdad",
     "currency_en": "Iraqi dinar",
     "language_en": "Arabic, Kurdish",
     "industry_en": "",
@@ -2238,7 +2555,11 @@
     "imports_en": "",
     "native_en": "Iraq",
     "sample_en": "Iraq",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151547"
+    ]
   },
   {
     "code": "IR",
@@ -2249,7 +2570,7 @@
     "capital": "تهران",
     "currency": "ریال ایران",
     "continent": "Asia",
-    "cities": "",
+    "cities": "تهران",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2258,7 +2579,7 @@
     "source": "https://www.wikidata.org/entity/Q794",
     "name_en": "Iran",
     "capital_en": "Tehran",
-    "cities_en": "",
+    "cities_en": "Tehran",
     "currency_en": "Iranian rial",
     "language_en": "Persian",
     "industry_en": "",
@@ -2266,7 +2587,11 @@
     "imports_en": "",
     "native_en": "Iran",
     "sample_en": "Iran",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151551"
+    ]
   },
   {
     "code": "IS",
@@ -2277,7 +2602,7 @@
     "capital": "ریکیاویک",
     "currency": "کرونا ایسلند",
     "continent": "Europe",
-    "cities": "",
+    "cities": "ریکیاویک",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2286,7 +2611,7 @@
     "source": "https://www.wikidata.org/entity/Q189",
     "name_en": "Iceland",
     "capital_en": "Reykjavík",
-    "cities_en": "",
+    "cities_en": "Reykjavík",
     "currency_en": "Icelandic króna",
     "language_en": "Icelandic",
     "industry_en": "",
@@ -2294,7 +2619,11 @@
     "imports_en": "",
     "native_en": "Iceland",
     "sample_en": "Iceland",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150587"
+    ]
   },
   {
     "code": "IT",
@@ -2361,7 +2690,7 @@
     "capital": "امان",
     "currency": "دینار اردن",
     "continent": "Asia",
-    "cities": "",
+    "cities": "امان",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2370,7 +2699,7 @@
     "source": "https://www.wikidata.org/entity/Q810",
     "name_en": "Jordan",
     "capital_en": "Amman",
-    "cities_en": "",
+    "cities_en": "Amman",
     "currency_en": "Jordanian dinar",
     "language_en": "Arabic",
     "industry_en": "",
@@ -2378,7 +2707,11 @@
     "imports_en": "",
     "native_en": "Jordan",
     "sample_en": "Jordan",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150807"
+    ]
   },
   {
     "code": "JP",
@@ -2417,7 +2750,7 @@
     "capital": "نایروبی",
     "currency": "شیلینگ کنیا",
     "continent": "Africa",
-    "cities": "",
+    "cities": "نایروبی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2426,7 +2759,7 @@
     "source": "https://www.wikidata.org/entity/Q114",
     "name_en": "Kenya",
     "capital_en": "Nairobi",
-    "cities_en": "",
+    "cities_en": "Nairobi",
     "currency_en": "Kenyan shilling",
     "language_en": "English, Swahili",
     "industry_en": "",
@@ -2434,7 +2767,11 @@
     "imports_en": "",
     "native_en": "Kenya",
     "sample_en": "Kenya",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151597"
+    ]
   },
   {
     "code": "KG",
@@ -2445,7 +2782,7 @@
     "capital": "بیشکک",
     "currency": "سوم قرقیزستان",
     "continent": "Asia",
-    "cities": "",
+    "cities": "بیشکک",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2454,7 +2791,7 @@
     "source": "https://www.wikidata.org/entity/Q813",
     "name_en": "Kyrgyzstan",
     "capital_en": "Bishkek",
-    "cities_en": "",
+    "cities_en": "Bishkek",
     "currency_en": "Kyrgyzstani som",
     "language_en": "Kyrgyz",
     "industry_en": "",
@@ -2462,7 +2799,11 @@
     "imports_en": "",
     "native_en": "Kyrgyzstan",
     "sample_en": "Kyrgyzstan",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150813"
+    ]
   },
   {
     "code": "KH",
@@ -2473,7 +2814,7 @@
     "capital": "پنومپن",
     "currency": "ریال کامبوج",
     "continent": "Asia",
-    "cities": "",
+    "cities": "پنومپن",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2482,7 +2823,7 @@
     "source": "https://www.wikidata.org/entity/Q424",
     "name_en": "Cambodia",
     "capital_en": "Phnom Penh",
-    "cities_en": "",
+    "cities_en": "Phnom Penh",
     "currency_en": "Cambodian riel",
     "language_en": "Khmer",
     "industry_en": "",
@@ -2490,7 +2831,11 @@
     "imports_en": "",
     "native_en": "Cambodia",
     "sample_en": "Cambodia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151127"
+    ]
   },
   {
     "code": "KI",
@@ -2501,7 +2846,7 @@
     "capital": "تاراوای جنوبی",
     "currency": "دلار استرالیا، دلار کیریباتی",
     "continent": "Oceania",
-    "cities": "",
+    "cities": "تاراوای جنوبی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2510,7 +2855,7 @@
     "source": "https://www.wikidata.org/entity/Q710",
     "name_en": "Kiribati",
     "capital_en": "South Tarawa",
-    "cities_en": "",
+    "cities_en": "South Tarawa",
     "currency_en": "Australian dollar, Kiribati dollar",
     "language_en": "English, Gilbertese",
     "industry_en": "",
@@ -2518,7 +2863,11 @@
     "imports_en": "",
     "native_en": "Kiribati",
     "sample_en": "Kiribati",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149079"
+    ]
   },
   {
     "code": "KM",
@@ -2529,7 +2878,7 @@
     "capital": "مورونی",
     "currency": "فرانک کمر",
     "continent": "Africa",
-    "cities": "",
+    "cities": "مورونی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2538,7 +2887,7 @@
     "source": "https://www.wikidata.org/entity/Q970",
     "name_en": "Comoros",
     "capital_en": "Moroni",
-    "cities_en": "",
+    "cities_en": "Moroni",
     "currency_en": "Comorian franc",
     "language_en": "Arabic, French, Comorian",
     "industry_en": "",
@@ -2546,7 +2895,11 @@
     "imports_en": "",
     "native_en": "Comoros",
     "sample_en": "Comoros",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149083"
+    ]
   },
   {
     "code": "KN",
@@ -2557,7 +2910,7 @@
     "capital": "باسهتر",
     "currency": "دلار کارائیب شرقی",
     "continent": "North America",
-    "cities": "",
+    "cities": "باسهتر",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2566,7 +2919,7 @@
     "source": "https://www.wikidata.org/entity/Q763",
     "name_en": "Saint Kitts and Nevis",
     "capital_en": "Basseterre",
-    "cities_en": "",
+    "cities_en": "Basseterre",
     "currency_en": "East Caribbean dollar",
     "language_en": "English",
     "industry_en": "",
@@ -2574,7 +2927,11 @@
     "imports_en": "",
     "native_en": "Saint Kitts and Nevis",
     "sample_en": "Saint Kitts and Nevis",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150435"
+    ]
   },
   {
     "code": "KP",
@@ -2585,7 +2942,7 @@
     "capital": "پیونگیانگ",
     "currency": "وون کره شمالی",
     "continent": "Asia",
-    "cities": "",
+    "cities": "پیونگیانگ",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2594,7 +2951,7 @@
     "source": "https://www.wikidata.org/entity/Q423",
     "name_en": "North Korea",
     "capital_en": "Pyongyang",
-    "cities_en": "",
+    "cities_en": "Pyongyang",
     "currency_en": "North Korean won",
     "language_en": "North Korean standard language, Korean",
     "industry_en": "",
@@ -2602,7 +2959,11 @@
     "imports_en": "",
     "native_en": "North Korea",
     "sample_en": "North Korea",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151303"
+    ]
   },
   {
     "code": "KR",
@@ -2613,7 +2974,7 @@
     "capital": "سئول",
     "currency": "مون، وون کره جنوبی",
     "continent": "Asia",
-    "cities": "",
+    "cities": "سئول، بوسان",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2622,7 +2983,7 @@
     "source": "https://www.wikidata.org/entity/Q884",
     "name_en": "South Korea",
     "capital_en": "Seoul",
-    "cities_en": "",
+    "cities_en": "Seoul, Busan",
     "currency_en": "Mun, South Korean won",
     "language_en": "Korean Sign Language, Korean",
     "industry_en": "",
@@ -2630,7 +2991,12 @@
     "imports_en": "",
     "native_en": "South Korea",
     "sample_en": "South Korea",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151523",
+      "ne-city-1159149599"
+    ]
   },
   {
     "code": "KW",
@@ -2641,7 +3007,7 @@
     "capital": "کویتشهر",
     "currency": "دینار کویت",
     "continent": "Asia",
-    "cities": "",
+    "cities": "کویتشهر",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2650,7 +3016,7 @@
     "source": "https://www.wikidata.org/entity/Q817",
     "name_en": "Kuwait",
     "capital_en": "Kuwait City",
-    "cities_en": "",
+    "cities_en": "Kuwait City",
     "currency_en": "Kuwaiti dinar",
     "language_en": "Arabic",
     "industry_en": "",
@@ -2658,7 +3024,11 @@
     "imports_en": "",
     "native_en": "Kuwait",
     "sample_en": "Kuwait",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151361"
+    ]
   },
   {
     "code": "KZ",
@@ -2669,7 +3039,7 @@
     "capital": "آستانه",
     "currency": "تنگه",
     "continent": "Asia",
-    "cities": "",
+    "cities": "نورسلطان",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2678,7 +3048,7 @@
     "source": "https://www.wikidata.org/entity/Q232",
     "name_en": "Kazakhstan",
     "capital_en": "Astana",
-    "cities_en": "",
+    "cities_en": "Nur-Sultan",
     "currency_en": "Kazakhstani tenge",
     "language_en": "Russian, Kazakh",
     "industry_en": "",
@@ -2686,7 +3056,11 @@
     "imports_en": "",
     "native_en": "Kazakhstan",
     "sample_en": "Kazakhstan",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150965"
+    ]
   },
   {
     "code": "LA",
@@ -2697,7 +3071,7 @@
     "capital": "وینتیان",
     "currency": "کیپ لائوس",
     "continent": "Asia",
-    "cities": "",
+    "cities": "وینتیان",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2706,7 +3080,7 @@
     "source": "https://www.wikidata.org/entity/Q819",
     "name_en": "Laos",
     "capital_en": "Vientiane",
-    "cities_en": "",
+    "cities_en": "Vientiane",
     "currency_en": "Lao kip",
     "language_en": "Lao",
     "industry_en": "",
@@ -2714,7 +3088,11 @@
     "imports_en": "",
     "native_en": "Laos",
     "sample_en": "Laos",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150991"
+    ]
   },
   {
     "code": "LB",
@@ -2725,7 +3103,7 @@
     "capital": "بیروت",
     "currency": "لیره لبنان",
     "continent": "Asia",
-    "cities": "",
+    "cities": "بیروت",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2734,7 +3112,7 @@
     "source": "https://www.wikidata.org/entity/Q822",
     "name_en": "Lebanon",
     "capital_en": "Beirut",
-    "cities_en": "",
+    "cities_en": "Beirut",
     "currency_en": "Lebanese pound",
     "language_en": "Arabic",
     "industry_en": "",
@@ -2742,7 +3120,11 @@
     "imports_en": "",
     "native_en": "Lebanon",
     "sample_en": "Lebanon",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150957"
+    ]
   },
   {
     "code": "LC",
@@ -2753,7 +3135,7 @@
     "capital": "کاستریس",
     "currency": "دلار کارائیب شرقی",
     "continent": "North America",
-    "cities": "",
+    "cities": "کاستریس",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2762,7 +3144,7 @@
     "source": "https://www.wikidata.org/entity/Q760",
     "name_en": "Saint Lucia",
     "capital_en": "Castries",
-    "cities_en": "",
+    "cities_en": "Castries",
     "currency_en": "East Caribbean dollar",
     "language_en": "English",
     "industry_en": "",
@@ -2770,7 +3152,11 @@
     "imports_en": "",
     "native_en": "Saint Lucia",
     "sample_en": "Saint Lucia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150433"
+    ]
   },
   {
     "code": "LI",
@@ -2781,7 +3167,7 @@
     "capital": "فادوتس",
     "currency": "فرانک سوئیس",
     "continent": "Europe",
-    "cities": "",
+    "cities": "فادوتس",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2790,7 +3176,7 @@
     "source": "https://www.wikidata.org/entity/Q347",
     "name_en": "Liechtenstein",
     "capital_en": "Vaduz",
-    "cities_en": "",
+    "cities_en": "Vaduz",
     "currency_en": "Swiss franc",
     "language_en": "German",
     "industry_en": "",
@@ -2798,7 +3184,11 @@
     "imports_en": "",
     "native_en": "Liechtenstein",
     "sample_en": "Liechtenstein",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159146061"
+    ]
   },
   {
     "code": "LK",
@@ -2809,7 +3199,7 @@
     "capital": "سری جایاواردنپورا کوته، کلمبو",
     "currency": "روپیه سریلانکا",
     "continent": "Asia",
-    "cities": "",
+    "cities": "کلمبو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2818,7 +3208,7 @@
     "source": "https://www.wikidata.org/entity/Q854",
     "name_en": "Sri Lanka",
     "capital_en": "Sri Jayawardenepura Kotte, Colombo",
-    "cities_en": "",
+    "cities_en": "Colombo",
     "currency_en": "Sri Lankan rupee",
     "language_en": "Tamil, Sinhala",
     "industry_en": "",
@@ -2826,7 +3216,11 @@
     "imports_en": "",
     "native_en": "Sri Lanka",
     "sample_en": "Sri Lanka",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150719"
+    ]
   },
   {
     "code": "LR",
@@ -2837,7 +3231,7 @@
     "capital": "مونروویا",
     "currency": "دلار لیبریا",
     "continent": "Africa",
-    "cities": "",
+    "cities": "مونروویا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2846,7 +3240,7 @@
     "source": "https://www.wikidata.org/entity/Q1014",
     "name_en": "Liberia",
     "capital_en": "Monrovia",
-    "cities_en": "",
+    "cities_en": "Monrovia",
     "currency_en": "Liberian dollar",
     "language_en": "English",
     "industry_en": "",
@@ -2854,7 +3248,11 @@
     "imports_en": "",
     "native_en": "Liberia",
     "sample_en": "Liberia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151311"
+    ]
   },
   {
     "code": "LS",
@@ -2865,7 +3263,7 @@
     "capital": "ماسرو",
     "currency": "رند آفریقای جنوبی، لوتی لسوتو",
     "continent": "Africa",
-    "cities": "",
+    "cities": "ماسرو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2874,7 +3272,7 @@
     "source": "https://www.wikidata.org/entity/Q1013",
     "name_en": "Lesotho",
     "capital_en": "Maseru",
-    "cities_en": "",
+    "cities_en": "Maseru",
     "currency_en": "South African rand, Lesotho loti",
     "language_en": "English, Sotho",
     "industry_en": "",
@@ -2882,7 +3280,11 @@
     "imports_en": "",
     "native_en": "Lesotho",
     "sample_en": "Lesotho",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150831"
+    ]
   },
   {
     "code": "LT",
@@ -2893,7 +3295,7 @@
     "capital": "ویلنیوس",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "ویلنیوس",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2902,7 +3304,7 @@
     "source": "https://www.wikidata.org/entity/Q37",
     "name_en": "Lithuania",
     "capital_en": "Vilnius",
-    "cities_en": "",
+    "cities_en": "Vilnius",
     "currency_en": "Euro",
     "language_en": "Lithuanian",
     "industry_en": "",
@@ -2910,7 +3312,11 @@
     "imports_en": "",
     "native_en": "Lithuania",
     "sample_en": "Lithuania",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150809"
+    ]
   },
   {
     "code": "LU",
@@ -2921,7 +3327,7 @@
     "capital": "لوکزامبورگ",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "لوکزامبورگ",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2930,7 +3336,7 @@
     "source": "https://www.wikidata.org/entity/Q32",
     "name_en": "Luxembourg",
     "capital_en": "Luxembourg",
-    "cities_en": "",
+    "cities_en": "Luxembourg",
     "currency_en": "Euro",
     "language_en": "German, French, Luxembourgish",
     "industry_en": "",
@@ -2938,7 +3344,11 @@
     "imports_en": "",
     "native_en": "Luxembourg",
     "sample_en": "Luxembourg",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159146437"
+    ]
   },
   {
     "code": "LV",
@@ -2949,7 +3359,7 @@
     "capital": "ریگا",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "ریگا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2958,7 +3368,7 @@
     "source": "https://www.wikidata.org/entity/Q211",
     "name_en": "Latvia",
     "capital_en": "Riga",
-    "cities_en": "",
+    "cities_en": "Riga",
     "currency_en": "Euro",
     "language_en": "Latvian",
     "industry_en": "",
@@ -2966,7 +3376,11 @@
     "imports_en": "",
     "native_en": "Latvia",
     "sample_en": "Latvia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150811"
+    ]
   },
   {
     "code": "LY",
@@ -2977,7 +3391,7 @@
     "capital": "طرابلس",
     "currency": "دینار لیبی",
     "continent": "Africa",
-    "cities": "",
+    "cities": "طرابلس",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -2986,7 +3400,7 @@
     "source": "https://www.wikidata.org/entity/Q1016",
     "name_en": "Libya",
     "capital_en": "Tripoli",
-    "cities_en": "",
+    "cities_en": "Tripoli",
     "currency_en": "Libyan dinar",
     "language_en": "Arabic",
     "industry_en": "",
@@ -2994,7 +3408,11 @@
     "imports_en": "",
     "native_en": "Libya",
     "sample_en": "Libya",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151415"
+    ]
   },
   {
     "code": "MA",
@@ -3005,7 +3423,7 @@
     "capital": "رباط",
     "currency": "درهم مراکش",
     "continent": "Africa",
-    "cities": "",
+    "cities": "رباط، کازابلانکا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3014,7 +3432,7 @@
     "source": "https://www.wikidata.org/entity/Q1028",
     "name_en": "Morocco",
     "capital_en": "Rabat",
-    "cities_en": "",
+    "cities_en": "Rabat, Casablanca",
     "currency_en": "Moroccan dirham",
     "language_en": "Standard Moroccan Tamazight, Arabic",
     "industry_en": "",
@@ -3022,7 +3440,12 @@
     "imports_en": "",
     "native_en": "Morocco",
     "sample_en": "Morocco",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150673",
+      "ne-city-1159151521"
+    ]
   },
   {
     "code": "MC",
@@ -3033,7 +3456,7 @@
     "capital": "موناکو",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "موناکو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3042,7 +3465,7 @@
     "source": "https://www.wikidata.org/entity/Q235",
     "name_en": "Monaco",
     "capital_en": "Monaco",
-    "cities_en": "",
+    "cities_en": "Monaco",
     "currency_en": "Euro",
     "language_en": "French",
     "industry_en": "",
@@ -3050,7 +3473,11 @@
     "imports_en": "",
     "native_en": "Monaco",
     "sample_en": "Monaco",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149077"
+    ]
   },
   {
     "code": "MD",
@@ -3061,7 +3488,7 @@
     "capital": "کیشیناو",
     "currency": "لئوی مولداوی",
     "continent": "Europe",
-    "cities": "",
+    "cities": "کیشیناو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3070,7 +3497,7 @@
     "source": "https://www.wikidata.org/entity/Q217",
     "name_en": "Moldova",
     "capital_en": "Chișinău",
-    "cities_en": "",
+    "cities_en": "Chișinău",
     "currency_en": "Moldovan leu",
     "language_en": "Romanian",
     "industry_en": "",
@@ -3078,7 +3505,11 @@
     "imports_en": "",
     "native_en": "Moldova",
     "sample_en": "Moldova",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150677"
+    ]
   },
   {
     "code": "ME",
@@ -3089,7 +3520,7 @@
     "capital": "پودگوریتسا",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "پودگوریتسا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3098,7 +3529,7 @@
     "source": "https://www.wikidata.org/entity/Q236",
     "name_en": "Montenegro",
     "capital_en": "Podgorica",
-    "cities_en": "",
+    "cities_en": "Podgorica",
     "currency_en": "Euro",
     "language_en": "Montenegrin",
     "industry_en": "",
@@ -3106,7 +3537,11 @@
     "imports_en": "",
     "native_en": "Montenegro",
     "sample_en": "Montenegro",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149511"
+    ]
   },
   {
     "code": "MG",
@@ -3117,7 +3552,7 @@
     "capital": "آنتاناناریوو",
     "currency": "آریاری",
     "continent": "Africa",
-    "cities": "",
+    "cities": "آنتاناناریوو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3126,7 +3561,7 @@
     "source": "https://www.wikidata.org/entity/Q1019",
     "name_en": "Madagascar",
     "capital_en": "Antananarivo",
-    "cities_en": "",
+    "cities_en": "Antananarivo",
     "currency_en": "Malagasy ariary",
     "language_en": "French, Malagasy",
     "industry_en": "",
@@ -3134,7 +3569,11 @@
     "imports_en": "",
     "native_en": "Madagascar",
     "sample_en": "Madagascar",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150835"
+    ]
   },
   {
     "code": "MH",
@@ -3145,7 +3584,7 @@
     "capital": "ماجورو",
     "currency": "SOV، دلار آمریکا",
     "continent": "Oceania",
-    "cities": "",
+    "cities": "ماجورو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3154,7 +3593,7 @@
     "source": "https://www.wikidata.org/entity/Q709",
     "name_en": "Marshall Islands",
     "capital_en": "Majuro",
-    "cities_en": "",
+    "cities_en": "Majuro",
     "currency_en": "SOV, US dollar",
     "language_en": "English, Marshallese",
     "industry_en": "",
@@ -3162,7 +3601,11 @@
     "imports_en": "",
     "native_en": "Marshall Islands",
     "sample_en": "Marshall Islands",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149063"
+    ]
   },
   {
     "code": "MK",
@@ -3173,7 +3616,7 @@
     "capital": "اسکوپیه",
     "currency": "دینار مقدونیه",
     "continent": "Europe",
-    "cities": "",
+    "cities": "اسکوپیه",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3182,7 +3625,7 @@
     "source": "https://www.wikidata.org/entity/Q221",
     "name_en": "North Macedonia",
     "capital_en": "Skopje",
-    "cities_en": "",
+    "cities_en": "Skopje",
     "currency_en": "Macedonian denar",
     "language_en": "Albanian, Macedonian",
     "industry_en": "",
@@ -3190,7 +3633,11 @@
     "imports_en": "",
     "native_en": "North Macedonia",
     "sample_en": "North Macedonia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150073"
+    ]
   },
   {
     "code": "ML",
@@ -3201,7 +3648,7 @@
     "capital": "باماکو",
     "currency": "فرانک سی اف ای آفریقای باختری",
     "continent": "Africa",
-    "cities": "",
+    "cities": "باماکو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3210,7 +3657,7 @@
     "source": "https://www.wikidata.org/entity/Q912",
     "name_en": "Mali",
     "capital_en": "Bamako",
-    "cities_en": "",
+    "cities_en": "Bamako",
     "currency_en": "West African CFA franc",
     "language_en": "Bobo, Bozo, Kassonke, Maninka, Minyanka, Senufo, Soninke, Tamasheq, Bambara, Fula, Dogon languages, Songhay languages, Hassaniya Arabic",
     "industry_en": "",
@@ -3218,7 +3665,11 @@
     "imports_en": "",
     "native_en": "Mali",
     "sample_en": "Mali",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150945"
+    ]
   },
   {
     "code": "MM",
@@ -3229,7 +3680,7 @@
     "capital": "نایپیداو",
     "currency": "کیات",
     "continent": "Asia",
-    "cities": "",
+    "cities": "نایپیداو، یانگون",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3238,7 +3689,7 @@
     "source": "https://www.wikidata.org/entity/Q836",
     "name_en": "Myanmar",
     "capital_en": "Naypyidaw",
-    "cities_en": "",
+    "cities_en": "Naypyidaw, Yangon",
     "currency_en": "Myanmar kyat",
     "language_en": "Burmese",
     "industry_en": "",
@@ -3246,7 +3697,12 @@
     "imports_en": "",
     "native_en": "Myanmar",
     "sample_en": "Myanmar",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151179",
+      "ne-city-1159151477"
+    ]
   },
   {
     "code": "MN",
@@ -3257,7 +3713,7 @@
     "capital": "اولانباتور",
     "currency": "توگروگ",
     "continent": "Asia",
-    "cities": "",
+    "cities": "اولانباتور",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3266,7 +3722,7 @@
     "source": "https://www.wikidata.org/entity/Q711",
     "name_en": "Mongolia",
     "capital_en": "Ulaanbaatar",
-    "cities_en": "",
+    "cities_en": "Ulaanbaatar",
     "currency_en": "Mongolian tögrög",
     "language_en": "Mongolian",
     "industry_en": "",
@@ -3274,7 +3730,11 @@
     "imports_en": "",
     "native_en": "Mongolia",
     "sample_en": "Mongolia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150781"
+    ]
   },
   {
     "code": "MR",
@@ -3285,7 +3745,7 @@
     "capital": "نواکشوط",
     "currency": "اوگویای موریتانی",
     "continent": "Africa",
-    "cities": "",
+    "cities": "نوآکشوت",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3294,7 +3754,7 @@
     "source": "https://www.wikidata.org/entity/Q1025",
     "name_en": "Mauritania",
     "capital_en": "Nouakchott",
-    "cities_en": "",
+    "cities_en": "Nouakchott",
     "currency_en": "Mauritanian ouguiya",
     "language_en": "Arabic, French",
     "industry_en": "",
@@ -3302,7 +3762,11 @@
     "imports_en": "",
     "native_en": "Mauritania",
     "sample_en": "Mauritania",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150943"
+    ]
   },
   {
     "code": "MT",
@@ -3313,7 +3777,7 @@
     "capital": "والتا",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "والتا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3322,7 +3786,7 @@
     "source": "https://www.wikidata.org/entity/Q233",
     "name_en": "Malta",
     "capital_en": "Valletta",
-    "cities_en": "",
+    "cities_en": "Valletta",
     "currency_en": "Euro",
     "language_en": "English, Maltese",
     "industry_en": "",
@@ -3330,7 +3794,11 @@
     "imports_en": "",
     "native_en": "Malta",
     "sample_en": "Malta",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151199"
+    ]
   },
   {
     "code": "MU",
@@ -3341,7 +3809,7 @@
     "capital": "پورتلوئیس",
     "currency": "روپیه موریس",
     "continent": "Africa",
-    "cities": "",
+    "cities": "پورتلوئیس",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3350,7 +3818,7 @@
     "source": "https://www.wikidata.org/entity/Q1027",
     "name_en": "Mauritius",
     "capital_en": "Port Louis",
-    "cities_en": "",
+    "cities_en": "Port Louis",
     "currency_en": "Mauritian rupee",
     "language_en": "English, French",
     "industry_en": "",
@@ -3358,7 +3826,11 @@
     "imports_en": "",
     "native_en": "Mauritius",
     "sample_en": "Mauritius",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150443"
+    ]
   },
   {
     "code": "MV",
@@ -3369,7 +3841,7 @@
     "capital": "ماله",
     "currency": "روفیه مالدیو",
     "continent": "Asia",
-    "cities": "",
+    "cities": "ماله",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3378,7 +3850,7 @@
     "source": "https://www.wikidata.org/entity/Q826",
     "name_en": "Maldives",
     "capital_en": "Malé",
-    "cities_en": "",
+    "cities_en": "Malé",
     "currency_en": "Maldivian rufiyaa",
     "language_en": "Dhivehi",
     "industry_en": "",
@@ -3386,7 +3858,11 @@
     "imports_en": "",
     "native_en": "Maldives",
     "sample_en": "Maldives",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151201"
+    ]
   },
   {
     "code": "MW",
@@ -3397,7 +3873,7 @@
     "capital": "لیلونگوه",
     "currency": "کواچا مالاویا",
     "continent": "Africa",
-    "cities": "",
+    "cities": "لیلونگوه",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3406,7 +3882,7 @@
     "source": "https://www.wikidata.org/entity/Q1020",
     "name_en": "Malawi",
     "capital_en": "Lilongwe",
-    "cities_en": "",
+    "cities_en": "Lilongwe",
     "currency_en": "Malawian kwacha",
     "language_en": "Tumbuka, English, Chewa",
     "industry_en": "",
@@ -3414,7 +3890,11 @@
     "imports_en": "",
     "native_en": "Malawi",
     "sample_en": "Malawi",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150907"
+    ]
   },
   {
     "code": "MX",
@@ -3425,7 +3905,7 @@
     "capital": "مکزیکو سیتی",
     "currency": "پزو مکزیک",
     "continent": "North America",
-    "cities": "",
+    "cities": "مکزیکو سیتی، گوادالاخارا، مونترری٬ نوئوو لئون",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3434,7 +3914,7 @@
     "source": "https://www.wikidata.org/entity/Q96",
     "name_en": "Mexico",
     "capital_en": "Mexico City",
-    "cities_en": "",
+    "cities_en": "Mexico City, Guadalajara, Monterrey",
     "currency_en": "Mexican peso",
     "language_en": "Spanish, Yucatec Maya, Nahuatl",
     "industry_en": "",
@@ -3442,7 +3922,13 @@
     "imports_en": "",
     "native_en": "Mexico",
     "sample_en": "Mexico",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151587",
+      "ne-city-1159151293",
+      "ne-city-1159151527"
+    ]
   },
   {
     "code": "MY",
@@ -3453,7 +3939,7 @@
     "capital": "کوالالامپور",
     "currency": "رینگیت",
     "continent": "Asia",
-    "cities": "",
+    "cities": "کوالالامپور",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3462,7 +3948,7 @@
     "source": "https://www.wikidata.org/entity/Q833",
     "name_en": "Malaysia",
     "capital_en": "Kuala Lumpur",
-    "cities_en": "",
+    "cities_en": "Kuala Lumpur",
     "currency_en": "Malaysian ringgit",
     "language_en": "Malay",
     "industry_en": "",
@@ -3470,7 +3956,11 @@
     "imports_en": "",
     "native_en": "Malaysia",
     "sample_en": "Malaysia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151317"
+    ]
   },
   {
     "code": "MZ",
@@ -3481,7 +3971,7 @@
     "capital": "ماپوتو",
     "currency": "مثقال موزایکی",
     "continent": "Africa",
-    "cities": "",
+    "cities": "ماپوتو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3490,7 +3980,7 @@
     "source": "https://www.wikidata.org/entity/Q1029",
     "name_en": "Mozambique",
     "capital_en": "Maputo",
-    "cities_en": "",
+    "cities_en": "Maputo",
     "currency_en": "Mozambican metical",
     "language_en": "Portuguese",
     "industry_en": "",
@@ -3498,7 +3988,11 @@
     "imports_en": "",
     "native_en": "Mozambique",
     "sample_en": "Mozambique",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150683"
+    ]
   },
   {
     "code": "NA",
@@ -3509,7 +4003,7 @@
     "capital": "ویندهوک",
     "currency": "دلار نامیبیا، رند آفریقای جنوبی",
     "continent": "Africa",
-    "cities": "",
+    "cities": "ویندهوک",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3518,7 +4012,7 @@
     "source": "https://www.wikidata.org/entity/Q1030",
     "name_en": "Namibia",
     "capital_en": "Windhoek",
-    "cities_en": "",
+    "cities_en": "Windhoek",
     "currency_en": "Namibian dollar, South African rand",
     "language_en": "English",
     "industry_en": "",
@@ -3526,7 +4020,11 @@
     "imports_en": "",
     "native_en": "Namibia",
     "sample_en": "Namibia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150785"
+    ]
   },
   {
     "code": "NE",
@@ -3537,7 +4035,7 @@
     "capital": "نیامی",
     "currency": "فرانک سی اف ای آفریقای باختری",
     "continent": "Africa",
-    "cities": "",
+    "cities": "نیامی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3546,7 +4044,7 @@
     "source": "https://www.wikidata.org/entity/Q1032",
     "name_en": "Niger",
     "capital_en": "Niamey",
-    "cities_en": "",
+    "cities_en": "Niamey",
     "currency_en": "West African CFA franc",
     "language_en": "Hausa",
     "industry_en": "",
@@ -3554,7 +4052,11 @@
     "imports_en": "",
     "native_en": "Niger",
     "sample_en": "Niger",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150605"
+    ]
   },
   {
     "code": "NG",
@@ -3593,7 +4095,7 @@
     "capital": "ماناگوا",
     "currency": "کوردوبا نیکاراگوئه",
     "continent": "North America",
-    "cities": "",
+    "cities": "ماناگوآ",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3602,7 +4104,7 @@
     "source": "https://www.wikidata.org/entity/Q811",
     "name_en": "Nicaragua",
     "capital_en": "Managua",
-    "cities_en": "",
+    "cities_en": "Managua",
     "currency_en": "Nicaraguan córdoba",
     "language_en": "Spanish",
     "industry_en": "",
@@ -3610,7 +4112,11 @@
     "imports_en": "",
     "native_en": "Nicaragua",
     "sample_en": "Nicaragua",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150623"
+    ]
   },
   {
     "code": "NL",
@@ -3621,7 +4127,7 @@
     "capital": "آمستردام",
     "currency": "آروبا فلورین، دلار آمریکا، گیلدر کارائیب، یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "آمستردام",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3630,7 +4136,7 @@
     "source": "https://www.wikidata.org/entity/Q29999",
     "name_en": "Netherlands",
     "capital_en": "Amsterdam",
-    "cities_en": "",
+    "cities_en": "Amsterdam",
     "currency_en": "Aruban florin, US dollar, Caribbean guilder, Euro",
     "language_en": "Dutch",
     "industry_en": "",
@@ -3638,7 +4144,11 @@
     "imports_en": "",
     "native_en": "Netherlands",
     "sample_en": "Netherlands",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151519"
+    ]
   },
   {
     "code": "NO",
@@ -3649,7 +4159,7 @@
     "capital": "اسلو",
     "currency": "کرون نروژ",
     "continent": "Europe",
-    "cities": "",
+    "cities": "اسلو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3658,7 +4168,7 @@
     "source": "https://www.wikidata.org/entity/Q20",
     "name_en": "Norway",
     "capital_en": "Oslo",
-    "cities_en": "",
+    "cities_en": "Oslo",
     "currency_en": "Norwegian krone",
     "language_en": "Bokmål, Norwegian, Sámi languages, Nynorsk",
     "industry_en": "",
@@ -3666,7 +4176,11 @@
     "imports_en": "",
     "native_en": "Norway",
     "sample_en": "Norway",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151281"
+    ]
   },
   {
     "code": "NP",
@@ -3677,7 +4191,7 @@
     "capital": "کاتماندو",
     "currency": "روپیه نپال",
     "continent": "Asia",
-    "cities": "",
+    "cities": "کاتماندو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3686,7 +4200,7 @@
     "source": "https://www.wikidata.org/entity/Q837",
     "name_en": "Nepal",
     "capital_en": "Kathmandu",
-    "cities_en": "",
+    "cities_en": "Kathmandu",
     "currency_en": "Nepalese rupee",
     "language_en": "Nepali",
     "industry_en": "",
@@ -3694,7 +4208,11 @@
     "imports_en": "",
     "native_en": "Nepal",
     "sample_en": "Nepal",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150655"
+    ]
   },
   {
     "code": "NR",
@@ -3733,7 +4251,7 @@
     "capital": "ولینگتون",
     "currency": "دلار نیوزیلند",
     "continent": "Oceania",
-    "cities": "",
+    "cities": "ولینگتون، آوکلند",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3742,7 +4260,7 @@
     "source": "https://www.wikidata.org/entity/Q664",
     "name_en": "New Zealand",
     "capital_en": "Wellington",
-    "cities_en": "",
+    "cities_en": "Wellington, Auckland",
     "currency_en": "New Zealand dollar",
     "language_en": "New Zealand Sign Language, English, Māori",
     "industry_en": "",
@@ -3750,7 +4268,12 @@
     "imports_en": "",
     "native_en": "New Zealand",
     "sample_en": "New Zealand",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151699",
+      "ne-city-1159151703"
+    ]
   },
   {
     "code": "OM",
@@ -3761,7 +4284,7 @@
     "capital": "مسقط",
     "currency": "ریال عمان",
     "continent": "Asia",
-    "cities": "",
+    "cities": "مسقط",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3770,7 +4293,7 @@
     "source": "https://www.wikidata.org/entity/Q842",
     "name_en": "Oman",
     "capital_en": "Muscat",
-    "cities_en": "",
+    "cities_en": "Muscat",
     "currency_en": "Omani rial",
     "language_en": "Arabic",
     "industry_en": "",
@@ -3793,6 +4316,10 @@
         "label_en": "Earlier 2:1 variant (1995)",
         "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Oman_(2-1).svg"
       }
+    ],
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150717"
     ]
   },
   {
@@ -3804,7 +4331,7 @@
     "capital": "پاناماسیتی",
     "currency": "بالبوآ پاناما، دلار آمریکا",
     "continent": "North America",
-    "cities": "",
+    "cities": "پاناماسیتی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3813,7 +4340,7 @@
     "source": "https://www.wikidata.org/entity/Q804",
     "name_en": "Panama",
     "capital_en": "Panama City",
-    "cities_en": "",
+    "cities_en": "Panama City",
     "currency_en": "Panamanian balboa, US dollar",
     "language_en": "Spanish",
     "industry_en": "",
@@ -3821,7 +4348,11 @@
     "imports_en": "",
     "native_en": "Panama",
     "sample_en": "Panama",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150667"
+    ]
   },
   {
     "code": "PE",
@@ -3832,7 +4363,7 @@
     "capital": "لیما",
     "currency": "سل جدید پرو",
     "continent": "South America",
-    "cities": "",
+    "cities": "لیما",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3841,7 +4372,7 @@
     "source": "https://www.wikidata.org/entity/Q419",
     "name_en": "Peru",
     "capital_en": "Lima",
-    "cities_en": "",
+    "cities_en": "Lima",
     "currency_en": "Peruvian sol",
     "language_en": "Aymara, Spanish, Quechua",
     "industry_en": "",
@@ -3849,7 +4380,11 @@
     "imports_en": "",
     "native_en": "Peru",
     "sample_en": "Peru",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151511"
+    ]
   },
   {
     "code": "PG",
@@ -3860,7 +4395,7 @@
     "capital": "پورت مورسبی",
     "currency": "کینای پاپوآ گینه نو",
     "continent": "Oceania",
-    "cities": "",
+    "cities": "پورت مورسبی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3869,7 +4404,7 @@
     "source": "https://www.wikidata.org/entity/Q691",
     "name_en": "Papua New Guinea",
     "capital_en": "Port Moresby",
-    "cities_en": "",
+    "cities_en": "Port Moresby",
     "currency_en": "Papua New Guinean kina",
     "language_en": "Papua New Guinean Sign Language, English, Tok Pisin, Hiri Motu",
     "industry_en": "",
@@ -3877,7 +4412,11 @@
     "imports_en": "",
     "native_en": "Papua New Guinea",
     "sample_en": "Papua New Guinea",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150663"
+    ]
   },
   {
     "code": "PH",
@@ -3888,7 +4427,7 @@
     "capital": "مانیل",
     "currency": "پزو فیلیپین",
     "continent": "Asia",
-    "cities": "",
+    "cities": "مانیل",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3897,7 +4436,7 @@
     "source": "https://www.wikidata.org/entity/Q928",
     "name_en": "Philippines",
     "capital_en": "Manila",
-    "cities_en": "",
+    "cities_en": "Manila",
     "currency_en": "Philippine peso",
     "language_en": "Taglish, English, Filipino",
     "industry_en": "",
@@ -3905,7 +4444,11 @@
     "imports_en": "",
     "native_en": "Philippines",
     "sample_en": "Philippines",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151525"
+    ]
   },
   {
     "code": "PK",
@@ -3916,7 +4459,7 @@
     "capital": "اسلامآباد",
     "currency": "روپیه پاکستان",
     "continent": "Asia",
-    "cities": "",
+    "cities": "اسلامآباد، کراچی، لاهور",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3925,7 +4468,7 @@
     "source": "https://www.wikidata.org/entity/Q843",
     "name_en": "Pakistan",
     "capital_en": "Islamabad",
-    "cities_en": "",
+    "cities_en": "Islamabad, Karachi, Lahore",
     "currency_en": "Pakistani rupee",
     "language_en": "Urdu, English",
     "industry_en": "",
@@ -3933,7 +4476,13 @@
     "imports_en": "",
     "native_en": "Pakistan",
     "sample_en": "Pakistan",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150645",
+      "ne-city-1159151287",
+      "ne-city-1159151285"
+    ]
   },
   {
     "code": "PL",
@@ -3944,7 +4493,7 @@
     "capital": "ورشو",
     "currency": "زلوتی",
     "continent": "Europe",
-    "cities": "",
+    "cities": "ورشو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -3953,7 +4502,7 @@
     "source": "https://www.wikidata.org/entity/Q36",
     "name_en": "Poland",
     "capital_en": "Warsaw",
-    "cities_en": "",
+    "cities_en": "Warsaw",
     "currency_en": "Polish złoty",
     "language_en": "Polish",
     "industry_en": "",
@@ -3961,7 +4510,11 @@
     "imports_en": "",
     "native_en": "Poland",
     "sample_en": "Poland",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151299"
+    ]
   },
   {
     "code": "PS",
@@ -4000,7 +4553,7 @@
     "capital": "لیسبون",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "لیسبون",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4009,7 +4562,7 @@
     "source": "https://www.wikidata.org/entity/Q45",
     "name_en": "Portugal",
     "capital_en": "Lisbon",
-    "cities_en": "",
+    "cities_en": "Lisbon",
     "currency_en": "Euro",
     "language_en": "Portuguese",
     "industry_en": "",
@@ -4017,7 +4570,11 @@
     "imports_en": "",
     "native_en": "Portugal",
     "sample_en": "Portugal",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151273"
+    ]
   },
   {
     "code": "PW",
@@ -4056,7 +4613,7 @@
     "capital": "آسونسیون",
     "currency": "گوارانی پاراگوئه",
     "continent": "South America",
-    "cities": "",
+    "cities": "آسونسیون",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4065,7 +4622,7 @@
     "source": "https://www.wikidata.org/entity/Q733",
     "name_en": "Paraguay",
     "capital_en": "Asunción",
-    "cities_en": "",
+    "cities_en": "Asunción",
     "currency_en": "Paraguayan guaraní",
     "language_en": "Spanish, Guarani",
     "industry_en": "",
@@ -4073,7 +4630,11 @@
     "imports_en": "",
     "native_en": "Paraguay",
     "sample_en": "Paraguay",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150621"
+    ]
   },
   {
     "code": "QA",
@@ -4084,7 +4645,7 @@
     "capital": "دوحه",
     "currency": "ریال قطر",
     "continent": "Asia",
-    "cities": "",
+    "cities": "دوحه",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4093,7 +4654,7 @@
     "source": "https://www.wikidata.org/entity/Q846",
     "name_en": "Qatar",
     "capital_en": "Doha",
-    "cities_en": "",
+    "cities_en": "Doha",
     "currency_en": "Qatari riyal",
     "language_en": "Arabic",
     "industry_en": "",
@@ -4101,7 +4662,11 @@
     "imports_en": "",
     "native_en": "",
     "sample_en": "",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149469"
+    ]
   },
   {
     "code": "RO",
@@ -4112,7 +4677,7 @@
     "capital": "بخارست",
     "currency": "لئوی رومانی",
     "continent": "Europe",
-    "cities": "",
+    "cities": "بخارست",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4121,7 +4686,7 @@
     "source": "https://www.wikidata.org/entity/Q218",
     "name_en": "Romania",
     "capital_en": "Bucharest",
-    "cities_en": "",
+    "cities_en": "Bucharest",
     "currency_en": "Romanian leu",
     "language_en": "Romanian",
     "industry_en": "",
@@ -4129,7 +4694,11 @@
     "imports_en": "",
     "native_en": "Romania",
     "sample_en": "Romania",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151263"
+    ]
   },
   {
     "code": "RS",
@@ -4140,7 +4709,7 @@
     "capital": "بلگراد",
     "currency": "دینار صربی",
     "continent": "Europe",
-    "cities": "",
+    "cities": "بلگراد",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4149,7 +4718,7 @@
     "source": "https://www.wikidata.org/entity/Q403",
     "name_en": "Serbia",
     "capital_en": "Belgrade",
-    "cities_en": "",
+    "cities_en": "Belgrade",
     "currency_en": "Serbian dinar",
     "language_en": "Serbian",
     "industry_en": "",
@@ -4157,7 +4726,11 @@
     "imports_en": "",
     "native_en": "Serbia",
     "sample_en": "Serbia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151079"
+    ]
   },
   {
     "code": "RU",
@@ -4168,7 +4741,7 @@
     "capital": "مسکو",
     "currency": "روبل روسیه",
     "continent": "Europe",
-    "cities": "",
+    "cities": "مسکو، سن پترزبورگ",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4177,7 +4750,7 @@
     "source": "https://www.wikidata.org/entity/Q159",
     "name_en": "Russia",
     "capital_en": "Moscow",
-    "cities_en": "",
+    "cities_en": "Moscow, Saint Petersburg",
     "currency_en": "Russian ruble",
     "language_en": "Russian",
     "industry_en": "",
@@ -4185,7 +4758,12 @@
     "imports_en": "",
     "native_en": "Russia",
     "sample_en": "Russia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151585",
+      "ne-city-1159151291"
+    ]
   },
   {
     "code": "RW",
@@ -4196,7 +4774,7 @@
     "capital": "کیگالی",
     "currency": "فرانک رواندا",
     "continent": "Africa",
-    "cities": "",
+    "cities": "کیگالی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4205,7 +4783,7 @@
     "source": "https://www.wikidata.org/entity/Q1037",
     "name_en": "Rwanda",
     "capital_en": "Kigali",
-    "cities_en": "",
+    "cities_en": "Kigali",
     "currency_en": "Rwandan franc",
     "language_en": "English, Kinyarwanda, Swahili, French",
     "industry_en": "",
@@ -4213,7 +4791,11 @@
     "imports_en": "",
     "native_en": "Rwanda",
     "sample_en": "Rwanda",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149385"
+    ]
   },
   {
     "code": "SA",
@@ -4224,7 +4806,7 @@
     "capital": "ریاض",
     "currency": "ریال سعودی",
     "continent": "Asia",
-    "cities": "",
+    "cities": "ریاض، جده",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4233,7 +4815,7 @@
     "source": "https://www.wikidata.org/entity/Q851",
     "name_en": "Saudi Arabia",
     "capital_en": "Riyadh",
-    "cities_en": "",
+    "cities_en": "Riyadh, Jeddah",
     "currency_en": "Saudi riyal",
     "language_en": "Arabic",
     "industry_en": "",
@@ -4241,7 +4823,12 @@
     "imports_en": "",
     "native_en": "Saudi Arabia",
     "sample_en": "Saudi Arabia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151581",
+      "ne-city-1159151277"
+    ]
   },
   {
     "code": "SB",
@@ -4252,7 +4839,7 @@
     "capital": "هونیارا",
     "currency": "دلار جزایر سلیمان",
     "continent": "Oceania",
-    "cities": "",
+    "cities": "هونیارا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4261,7 +4848,7 @@
     "source": "https://www.wikidata.org/entity/Q685",
     "name_en": "Solomon Islands",
     "capital_en": "Honiara",
-    "cities_en": "",
+    "cities_en": "Honiara",
     "currency_en": "Solomon Islands dollar",
     "language_en": "English",
     "industry_en": "",
@@ -4269,7 +4856,11 @@
     "imports_en": "",
     "native_en": "Solomon Islands",
     "sample_en": "Solomon Islands",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150665"
+    ]
   },
   {
     "code": "SC",
@@ -4280,7 +4871,7 @@
     "capital": "پورتویکتوریا",
     "currency": "روپیه سیشل",
     "continent": "Africa",
-    "cities": "",
+    "cities": "پورتویکتوریا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4289,7 +4880,7 @@
     "source": "https://www.wikidata.org/entity/Q1042",
     "name_en": "Seychelles",
     "capital_en": "Victoria",
-    "cities_en": "",
+    "cities_en": "Victoria",
     "currency_en": "Seychellois rupee",
     "language_en": "English, French, Seychellois Creole",
     "industry_en": "",
@@ -4297,7 +4888,11 @@
     "imports_en": "",
     "native_en": "Seychelles",
     "sample_en": "Seychelles",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151191"
+    ]
   },
   {
     "code": "SD",
@@ -4308,7 +4903,7 @@
     "capital": "خارطوم",
     "currency": "پوند سودان",
     "continent": "Africa",
-    "cities": "",
+    "cities": "خارطوم",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4317,7 +4912,7 @@
     "source": "https://www.wikidata.org/entity/Q1049",
     "name_en": "Sudan",
     "capital_en": "Khartoum",
-    "cities_en": "",
+    "cities_en": "Khartoum",
     "currency_en": "Sudanese pound",
     "language_en": "English, Arabic",
     "industry_en": "",
@@ -4325,7 +4920,11 @@
     "imports_en": "",
     "native_en": "Sudan",
     "sample_en": "Sudan",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151275"
+    ]
   },
   {
     "code": "SE",
@@ -4336,7 +4935,7 @@
     "capital": "استکهلم",
     "currency": "کرون سوئد",
     "continent": "Europe",
-    "cities": "",
+    "cities": "استکهلم",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4345,7 +4944,7 @@
     "source": "https://www.wikidata.org/entity/Q34",
     "name_en": "Sweden",
     "capital_en": "Stockholm",
-    "cities_en": "",
+    "cities_en": "Stockholm",
     "currency_en": "Swedish krona",
     "language_en": "Swedish",
     "industry_en": "",
@@ -4353,7 +4952,11 @@
     "imports_en": "",
     "native_en": "Sweden",
     "sample_en": "Sweden",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151507"
+    ]
   },
   {
     "code": "SG",
@@ -4364,7 +4967,7 @@
     "capital": "سنگاپور",
     "currency": "دلار سنگاپور",
     "continent": "Asia",
-    "cities": "",
+    "cities": "سنگاپور",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4373,7 +4976,7 @@
     "source": "https://www.wikidata.org/entity/Q334",
     "name_en": "Singapore",
     "capital_en": "Singapore",
-    "cities_en": "",
+    "cities_en": "Singapore",
     "currency_en": "Singapore dollar",
     "language_en": "English, Tamil, Malay, Standard Chinese",
     "industry_en": "",
@@ -4381,7 +4984,11 @@
     "imports_en": "",
     "native_en": "Singapore",
     "sample_en": "Singapore",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151627"
+    ]
   },
   {
     "code": "SI",
@@ -4392,7 +4999,7 @@
     "capital": "لیوبلیانا",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "لیوبلیانا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4401,7 +5008,7 @@
     "source": "https://www.wikidata.org/entity/Q215",
     "name_en": "Slovenia",
     "capital_en": "Ljubljana",
-    "cities_en": "",
+    "cities_en": "Ljubljana",
     "currency_en": "Euro",
     "language_en": "Slovenian",
     "industry_en": "",
@@ -4409,7 +5016,11 @@
     "imports_en": "",
     "native_en": "Slovenia",
     "sample_en": "Slovenia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149461"
+    ]
   },
   {
     "code": "SK",
@@ -4420,7 +5031,7 @@
     "capital": "براتیسلاوا",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "براتیسلاوا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4429,7 +5040,7 @@
     "source": "https://www.wikidata.org/entity/Q214",
     "name_en": "Slovakia",
     "capital_en": "Bratislava",
-    "cities_en": "",
+    "cities_en": "Bratislava",
     "currency_en": "Euro",
     "language_en": "Slovak",
     "industry_en": "",
@@ -4437,7 +5048,11 @@
     "imports_en": "",
     "native_en": "Slovakia",
     "sample_en": "Slovakia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149463"
+    ]
   },
   {
     "code": "SL",
@@ -4448,7 +5063,7 @@
     "capital": "فریتاون",
     "currency": "لئون سیرالئون",
     "continent": "Africa",
-    "cities": "",
+    "cities": "فریتاون",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4457,7 +5072,7 @@
     "source": "https://www.wikidata.org/entity/Q1044",
     "name_en": "Sierra Leone",
     "capital_en": "Freetown",
-    "cities_en": "",
+    "cities_en": "Freetown",
     "currency_en": "Sierra Leonean leone",
     "language_en": "English, Krio",
     "industry_en": "",
@@ -4465,7 +5080,11 @@
     "imports_en": "",
     "native_en": "Sierra Leone",
     "sample_en": "Sierra Leone",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150625"
+    ]
   },
   {
     "code": "SM",
@@ -4476,7 +5095,7 @@
     "capital": "سن مارینو",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "سن مارینو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4485,7 +5104,7 @@
     "source": "https://www.wikidata.org/entity/Q238",
     "name_en": "San Marino",
     "capital_en": "San Marino",
-    "cities_en": "",
+    "cities_en": "San Marino",
     "currency_en": "Euro",
     "language_en": "Italian",
     "industry_en": "",
@@ -4493,7 +5112,11 @@
     "imports_en": "",
     "native_en": "San Marino",
     "sample_en": "San Marino",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159146051"
+    ]
   },
   {
     "code": "SN",
@@ -4504,7 +5127,7 @@
     "capital": "داکار",
     "currency": "فرانک سی اف ای آفریقای باختری",
     "continent": "Africa",
-    "cities": "",
+    "cities": "داکار",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4513,7 +5136,7 @@
     "source": "https://www.wikidata.org/entity/Q1041",
     "name_en": "Senegal",
     "capital_en": "Dakar",
-    "cities_en": "",
+    "cities_en": "Dakar",
     "currency_en": "West African CFA franc",
     "language_en": "Badyara, Balanta, French, Wolof",
     "industry_en": "",
@@ -4521,7 +5144,11 @@
     "imports_en": "",
     "native_en": "Senegal",
     "sample_en": "Senegal",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151513"
+    ]
   },
   {
     "code": "SO",
@@ -4532,7 +5159,7 @@
     "capital": "موگادیشو",
     "currency": "شیلینگ سومالی",
     "continent": "Africa",
-    "cities": "",
+    "cities": "موگادیشو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4541,7 +5168,7 @@
     "source": "https://www.wikidata.org/entity/Q1045",
     "name_en": "Somalia",
     "capital_en": "Mogadishu",
-    "cities_en": "",
+    "cities_en": "Mogadishu",
     "currency_en": "Somali shilling",
     "language_en": "Somali, Arabic",
     "industry_en": "",
@@ -4549,7 +5176,11 @@
     "imports_en": "",
     "native_en": "Somalia",
     "sample_en": "Somalia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150715"
+    ]
   },
   {
     "code": "SR",
@@ -4560,7 +5191,7 @@
     "capital": "پاراماریبو",
     "currency": "دلار سورینام",
     "continent": "South America",
-    "cities": "",
+    "cities": "پاراماریبو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4569,7 +5200,7 @@
     "source": "https://www.wikidata.org/entity/Q730",
     "name_en": "Suriname",
     "capital_en": "Paramaribo",
-    "cities_en": "",
+    "cities_en": "Paramaribo",
     "currency_en": "Surinamese dollar",
     "language_en": "Dutch",
     "industry_en": "",
@@ -4577,7 +5208,11 @@
     "imports_en": "",
     "native_en": "Suriname",
     "sample_en": "Suriname",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150597"
+    ]
   },
   {
     "code": "SS",
@@ -4616,7 +5251,7 @@
     "capital": "سائوتومه",
     "currency": "دبرای سائوتومه و پرینسیپ",
     "continent": "Africa",
-    "cities": "",
+    "cities": "سائوتومه",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4625,7 +5260,7 @@
     "source": "https://www.wikidata.org/entity/Q1039",
     "name_en": "São Tomé and Príncipe",
     "capital_en": "São Tomé",
-    "cities_en": "",
+    "cities_en": "São Tomé",
     "currency_en": "São Tomé and Príncipe dobra",
     "language_en": "Portuguese",
     "industry_en": "",
@@ -4633,7 +5268,11 @@
     "imports_en": "",
     "native_en": "São Tomé and Príncipe",
     "sample_en": "São Tomé and Príncipe",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151195"
+    ]
   },
   {
     "code": "SV",
@@ -4644,7 +5283,7 @@
     "capital": "سان سالوادور",
     "currency": "بیتکوین، دلار آمریکا",
     "continent": "North America",
-    "cities": "",
+    "cities": "سان سالوادور",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4653,7 +5292,7 @@
     "source": "https://www.wikidata.org/entity/Q792",
     "name_en": "El Salvador",
     "capital_en": "San Salvador",
-    "cities_en": "",
+    "cities_en": "San Salvador",
     "currency_en": "Bitcoin, US dollar",
     "language_en": "Spanish",
     "industry_en": "",
@@ -4661,7 +5300,11 @@
     "imports_en": "",
     "native_en": "El Salvador",
     "sample_en": "El Salvador",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150853"
+    ]
   },
   {
     "code": "SY",
@@ -4672,7 +5315,7 @@
     "capital": "دمشق",
     "currency": "لیره سوریه",
     "continent": "Asia",
-    "cities": "",
+    "cities": "دمشق",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4681,7 +5324,7 @@
     "source": "https://www.wikidata.org/entity/Q858",
     "name_en": "Syria",
     "capital_en": "Damascus",
-    "cities_en": "",
+    "cities_en": "Damascus",
     "currency_en": "Syrian pound",
     "language_en": "Arabic",
     "industry_en": "",
@@ -4689,7 +5332,11 @@
     "imports_en": "",
     "native_en": "Syria",
     "sample_en": "Syria",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151269"
+    ]
   },
   {
     "code": "SZ",
@@ -4700,7 +5347,7 @@
     "capital": "لوبامبا، مبابانه",
     "currency": "لیلانگنی سوازیلند",
     "continent": "Africa",
-    "cities": "",
+    "cities": "مبابانه",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4709,7 +5356,7 @@
     "source": "https://www.wikidata.org/entity/Q1050",
     "name_en": "Eswatini",
     "capital_en": "Lobamba, Mbabane",
-    "cities_en": "",
+    "cities_en": "Mbabane",
     "currency_en": "Swazi lilangeni",
     "language_en": "English, Swazi",
     "industry_en": "",
@@ -4717,7 +5364,11 @@
     "imports_en": "",
     "native_en": "Eswatini",
     "sample_en": "Eswatini",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149413"
+    ]
   },
   {
     "code": "TD",
@@ -4728,7 +5379,7 @@
     "capital": "انجامنا",
     "currency": "فرانک سیافای آفریقای میانه",
     "continent": "Africa",
-    "cities": "",
+    "cities": "انجامنا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4737,7 +5388,7 @@
     "source": "https://www.wikidata.org/entity/Q657",
     "name_en": "Chad",
     "capital_en": "N'Djamena",
-    "cities_en": "",
+    "cities_en": "N'Djamena",
     "currency_en": "Central African CFA franc",
     "language_en": "Arabic, French",
     "industry_en": "",
@@ -4745,7 +5396,11 @@
     "imports_en": "",
     "native_en": "Chad",
     "sample_en": "Chad",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150863"
+    ]
   },
   {
     "code": "TG",
@@ -4756,7 +5411,7 @@
     "capital": "لومه",
     "currency": "فرانک سی اف ای آفریقای باختری",
     "continent": "Africa",
-    "cities": "",
+    "cities": "لومه",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4765,7 +5420,7 @@
     "source": "https://www.wikidata.org/entity/Q945",
     "name_en": "Togo",
     "capital_en": "Lomé",
-    "cities_en": "",
+    "cities_en": "Lomé",
     "currency_en": "West African CFA franc",
     "language_en": "French",
     "industry_en": "",
@@ -4773,7 +5428,11 @@
     "imports_en": "",
     "native_en": "Togo",
     "sample_en": "Togo",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150535"
+    ]
   },
   {
     "code": "TH",
@@ -4784,7 +5443,7 @@
     "capital": "بانکوک",
     "currency": "بات",
     "continent": "Asia",
-    "cities": "",
+    "cities": "بانکوک",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4793,7 +5452,7 @@
     "source": "https://www.wikidata.org/entity/Q869",
     "name_en": "Thailand",
     "capital_en": "Bangkok",
-    "cities_en": "",
+    "cities_en": "Bangkok",
     "currency_en": "Thai baht",
     "language_en": "Thai",
     "industry_en": "",
@@ -4801,7 +5460,11 @@
     "imports_en": "",
     "native_en": "Thailand",
     "sample_en": "Thailand",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151509"
+    ]
   },
   {
     "code": "TJ",
@@ -4812,7 +5475,7 @@
     "capital": "دوشنبه",
     "currency": "سامانی",
     "continent": "Asia",
-    "cities": "",
+    "cities": "دوشنبه",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4821,7 +5484,7 @@
     "source": "https://www.wikidata.org/entity/Q863",
     "name_en": "Tajikistan",
     "capital_en": "Dushanbe",
-    "cities_en": "",
+    "cities_en": "Dushanbe",
     "currency_en": "Tajikistani somoni",
     "language_en": "Tajik",
     "industry_en": "",
@@ -4829,7 +5492,11 @@
     "imports_en": "",
     "native_en": "Tajikistan",
     "sample_en": "Tajikistan",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150609"
+    ]
   },
   {
     "code": "TL",
@@ -4840,7 +5507,7 @@
     "capital": "دیلی",
     "currency": "دلار آمریکا، سکه کنتاووی تیمور خاوری",
     "continent": "Asia",
-    "cities": "",
+    "cities": "دیلی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4849,7 +5516,7 @@
     "source": "https://www.wikidata.org/entity/Q574",
     "name_en": "Timor-Leste",
     "capital_en": "Dili",
-    "cities_en": "",
+    "cities_en": "Dili",
     "currency_en": "US dollar, East Timor centavo coins",
     "language_en": "Tetum, Portuguese",
     "industry_en": "",
@@ -4857,7 +5524,11 @@
     "imports_en": "",
     "native_en": "Timor-Leste",
     "sample_en": "Timor-Leste",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150577"
+    ]
   },
   {
     "code": "TM",
@@ -4868,7 +5539,7 @@
     "capital": "عشقآباد",
     "currency": "منات ترکمنستان",
     "continent": "Asia",
-    "cities": "",
+    "cities": "عشقآباد",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4877,7 +5548,7 @@
     "source": "https://www.wikidata.org/entity/Q874",
     "name_en": "Turkmenistan",
     "capital_en": "Ashgabat",
-    "cities_en": "",
+    "cities_en": "Ashgabat",
     "currency_en": "Turkmenistani manat",
     "language_en": "Turkmen",
     "industry_en": "",
@@ -4885,7 +5556,11 @@
     "imports_en": "",
     "native_en": "Turkmenistan",
     "sample_en": "Turkmenistan",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150567"
+    ]
   },
   {
     "code": "TN",
@@ -4896,7 +5571,7 @@
     "capital": "تونس",
     "currency": "دینار تونس",
     "continent": "Africa",
-    "cities": "",
+    "cities": "تونس",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4905,7 +5580,7 @@
     "source": "https://www.wikidata.org/entity/Q948",
     "name_en": "Tunisia",
     "capital_en": "Tunis",
-    "cities_en": "",
+    "cities_en": "Tunis",
     "currency_en": "Tunisian dinar",
     "language_en": "Arabic",
     "industry_en": "",
@@ -4913,7 +5588,11 @@
     "imports_en": "",
     "native_en": "Tunisia",
     "sample_en": "Tunisia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150537"
+    ]
   },
   {
     "code": "TO",
@@ -4952,7 +5631,7 @@
     "capital": "آنکارا",
     "currency": "لیره جدید ترکیه",
     "continent": "Asia",
-    "cities": "",
+    "cities": "آنکارا، استانبول",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4961,7 +5640,7 @@
     "source": "https://www.wikidata.org/entity/Q43",
     "name_en": "Türkiye",
     "capital_en": "Ankara",
-    "cities_en": "",
+    "cities_en": "Ankara, Istanbul",
     "currency_en": "Turkish lira",
     "language_en": "Turkish",
     "industry_en": "",
@@ -4969,7 +5648,12 @@
     "imports_en": "",
     "native_en": "Türkiye",
     "sample_en": "Türkiye",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151255",
+      "ne-city-1159151579"
+    ]
   },
   {
     "code": "TT",
@@ -4980,7 +5664,7 @@
     "capital": "پرت آو اسپاین",
     "currency": "دلار ترینیداد و توباگو",
     "continent": "North America",
-    "cities": "",
+    "cities": "پرت آو اسپاین",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -4989,7 +5673,7 @@
     "source": "https://www.wikidata.org/entity/Q754",
     "name_en": "Trinidad and Tobago",
     "capital_en": "Port of Spain",
-    "cities_en": "",
+    "cities_en": "Port of Spain",
     "currency_en": "Trinidad and Tobago dollar",
     "language_en": "English",
     "industry_en": "",
@@ -4997,7 +5681,11 @@
     "imports_en": "",
     "native_en": "Trinidad and Tobago",
     "sample_en": "Trinidad and Tobago",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149307"
+    ]
   },
   {
     "code": "TV",
@@ -5008,7 +5696,7 @@
     "capital": "فونافوتی",
     "currency": "دلار استرالیا، دلار تووالوان",
     "continent": "Oceania",
-    "cities": "",
+    "cities": "فونافوتی",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5017,7 +5705,7 @@
     "source": "https://www.wikidata.org/entity/Q672",
     "name_en": "Tuvalu",
     "capital_en": "Funafuti",
-    "cities_en": "",
+    "cities_en": "Funafuti",
     "currency_en": "Australian dollar, Tuvaluan dollar",
     "language_en": "English, Tuvaluan",
     "industry_en": "",
@@ -5025,7 +5713,11 @@
     "imports_en": "",
     "native_en": "",
     "sample_en": "",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159149071"
+    ]
   },
   {
     "code": "TZ",
@@ -5036,7 +5728,7 @@
     "capital": "دودوما",
     "currency": "شیلینگ تانزانیا",
     "continent": "Africa",
-    "cities": "",
+    "cities": "دارالسلام",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5045,7 +5737,7 @@
     "source": "https://www.wikidata.org/entity/Q924",
     "name_en": "Tanzania",
     "capital_en": "Dodoma",
-    "cities_en": "",
+    "cities_en": "Dar es Salaam",
     "currency_en": "Tanzanian shilling",
     "language_en": "English, Swahili",
     "industry_en": "",
@@ -5053,7 +5745,11 @@
     "imports_en": "",
     "native_en": "Tanzania",
     "sample_en": "Tanzania",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151305"
+    ]
   },
   {
     "code": "UA",
@@ -5064,7 +5760,7 @@
     "capital": "کییف",
     "currency": "گریونا",
     "continent": "Europe",
-    "cities": "",
+    "cities": "کییف",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5073,7 +5769,7 @@
     "source": "https://www.wikidata.org/entity/Q212",
     "name_en": "Ukraine",
     "capital_en": "Kyiv",
-    "cities_en": "",
+    "cities_en": "Kyiv",
     "currency_en": "Ukrainian hryvnia",
     "language_en": "Ukrainian",
     "industry_en": "",
@@ -5081,7 +5777,11 @@
     "imports_en": "",
     "native_en": "Ukraine",
     "sample_en": "Ukraine",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151495"
+    ]
   },
   {
     "code": "UG",
@@ -5092,7 +5792,7 @@
     "capital": "کامپالا",
     "currency": "شیلینگ اوگاندا",
     "continent": "Africa",
-    "cities": "",
+    "cities": "کامپالا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5101,7 +5801,7 @@
     "source": "https://www.wikidata.org/entity/Q1036",
     "name_en": "Uganda",
     "capital_en": "Kampala",
-    "cities_en": "",
+    "cities_en": "Kampala",
     "currency_en": "Ugandan shilling",
     "language_en": "English, Swahili",
     "industry_en": "",
@@ -5109,7 +5809,11 @@
     "imports_en": "",
     "native_en": "Uganda",
     "sample_en": "Uganda",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150593"
+    ]
   },
   {
     "code": "US",
@@ -5120,7 +5824,7 @@
     "capital": "واشینگتن، دی. سی.",
     "currency": "دلار آمریکا",
     "continent": "North America",
-    "cities": "",
+    "cities": "واشینگتن، آتلانتا، بوستون، شیکاگو، دالاس، میشیگان، هیوستون، لس آنجلس",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5129,7 +5833,7 @@
     "source": "https://www.wikidata.org/entity/Q30",
     "name_en": "United States",
     "capital_en": "Washington, D.C.",
-    "cities_en": "",
+    "cities_en": "Washington, Atlanta, Boston, Chicago, Dallas, Detroit, Houston, Los Angeles",
     "currency_en": "US dollar",
     "language_en": "Carolinian, Spanish, Samoan, Hawaiian, Chamorro",
     "industry_en": "",
@@ -5137,7 +5841,18 @@
     "imports_en": "",
     "native_en": "United States",
     "sample_en": "United States",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151573",
+      "ne-city-1159151489",
+      "ne-city-1159151239",
+      "ne-city-1159151491",
+      "ne-city-1159151235",
+      "ne-city-1159151245",
+      "ne-city-1159151485",
+      "ne-city-1159151569"
+    ]
   },
   {
     "code": "UY",
@@ -5148,7 +5863,7 @@
     "capital": "مونتهویدئو",
     "currency": "پزوی اوروگوئه",
     "continent": "South America",
-    "cities": "",
+    "cities": "مونتهویدئو",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5157,7 +5872,7 @@
     "source": "https://www.wikidata.org/entity/Q77",
     "name_en": "Uruguay",
     "capital_en": "Montevideo",
-    "cities_en": "",
+    "cities_en": "Montevideo",
     "currency_en": "Uruguayan peso",
     "language_en": "",
     "industry_en": "",
@@ -5165,7 +5880,11 @@
     "imports_en": "",
     "native_en": "Uruguay",
     "sample_en": "Uruguay",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150469"
+    ]
   },
   {
     "code": "UZ",
@@ -5176,7 +5895,7 @@
     "capital": "تاشکند",
     "currency": "سم ازبکستان",
     "continent": "Asia",
-    "cities": "",
+    "cities": "تاشکند",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5185,7 +5904,7 @@
     "source": "https://www.wikidata.org/entity/Q265",
     "name_en": "Uzbekistan",
     "capital_en": "Tashkent",
-    "cities_en": "",
+    "cities_en": "Tashkent",
     "currency_en": "Uzbekistani soʻm",
     "language_en": "Uzbek",
     "industry_en": "",
@@ -5193,7 +5912,11 @@
     "imports_en": "",
     "native_en": "Uzbekistan",
     "sample_en": "Uzbekistan",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151501"
+    ]
   },
   {
     "code": "VA",
@@ -5204,7 +5927,7 @@
     "capital": "واتیکان",
     "currency": "یورو",
     "continent": "Europe",
-    "cities": "",
+    "cities": "واتیکان",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5213,7 +5936,7 @@
     "source": "https://www.wikidata.org/entity/Q237",
     "name_en": "Vatican City",
     "capital_en": "Vatican City",
-    "cities_en": "",
+    "cities_en": "Vatican City",
     "currency_en": "Euro",
     "language_en": "Italian, Latin",
     "industry_en": "",
@@ -5221,7 +5944,11 @@
     "imports_en": "",
     "native_en": "Vatican City",
     "sample_en": "Vatican City",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159127243"
+    ]
   },
   {
     "code": "VC",
@@ -5232,7 +5959,7 @@
     "capital": "کینگزتاون",
     "currency": "دلار کارائیب شرقی",
     "continent": "North America",
-    "cities": "",
+    "cities": "کینگزتاون",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5241,7 +5968,7 @@
     "source": "https://www.wikidata.org/entity/Q757",
     "name_en": "Saint Vincent and the Grenadines",
     "capital_en": "Kingstown",
-    "cities_en": "",
+    "cities_en": "Kingstown",
     "currency_en": "East Caribbean dollar",
     "language_en": "English",
     "industry_en": "",
@@ -5249,7 +5976,11 @@
     "imports_en": "",
     "native_en": "Saint Vincent and the Grenadines",
     "sample_en": "Saint Vincent and the Grenadines",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150431"
+    ]
   },
   {
     "code": "VE",
@@ -5260,7 +5991,7 @@
     "capital": "کاراکاس",
     "currency": "sovereign bolivar",
     "continent": "South America",
-    "cities": "",
+    "cities": "کاراکاس",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5269,7 +6000,7 @@
     "source": "https://www.wikidata.org/entity/Q717",
     "name_en": "Venezuela",
     "capital_en": "Caracas",
-    "cities_en": "",
+    "cities_en": "Caracas",
     "currency_en": "sovereign bolivar",
     "language_en": "Spanish, Venezuelan Sign Language",
     "industry_en": "",
@@ -5277,7 +6008,11 @@
     "imports_en": "",
     "native_en": "Venezuela",
     "sample_en": "Venezuela",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151493"
+    ]
   },
   {
     "code": "VN",
@@ -5288,7 +6023,7 @@
     "capital": "هانوی",
     "currency": "دانگ ویتنام",
     "continent": "Asia",
-    "cities": "",
+    "cities": "هانوی، هوشیمین",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5297,7 +6032,7 @@
     "source": "https://www.wikidata.org/entity/Q881",
     "name_en": "Vietnam",
     "capital_en": "Hanoi",
-    "cities_en": "",
+    "cities_en": "Hanoi, Ho Chi Minh City",
     "currency_en": "Vietnamese đồng",
     "language_en": "Vietnamese",
     "industry_en": "",
@@ -5305,7 +6040,12 @@
     "imports_en": "",
     "native_en": "Vietnam",
     "sample_en": "Vietnam",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151251",
+      "ne-city-1159151253"
+    ]
   },
   {
     "code": "VU",
@@ -5316,7 +6056,7 @@
     "capital": "پورت ویلا",
     "currency": "واتوی وانواتو",
     "continent": "Oceania",
-    "cities": "",
+    "cities": "پورت ویلا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5325,7 +6065,7 @@
     "source": "https://www.wikidata.org/entity/Q686",
     "name_en": "Vanuatu",
     "capital_en": "Port Vila",
-    "cities_en": "",
+    "cities_en": "Port Vila",
     "currency_en": "Vanuatu vatu",
     "language_en": "English, Bislama, French",
     "industry_en": "",
@@ -5333,7 +6073,11 @@
     "imports_en": "",
     "native_en": "Vanuatu",
     "sample_en": "Vanuatu",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150579"
+    ]
   },
   {
     "code": "WS",
@@ -5344,7 +6088,7 @@
     "capital": "آپیا",
     "currency": "طلای ساموآ",
     "continent": "Oceania",
-    "cities": "",
+    "cities": "آپیا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5353,7 +6097,7 @@
     "source": "https://www.wikidata.org/entity/Q683",
     "name_en": "Samoa",
     "capital_en": "Apia",
-    "cities_en": "",
+    "cities_en": "Apia",
     "currency_en": "Samoan tālā",
     "language_en": "English, Samoan",
     "industry_en": "",
@@ -5361,7 +6105,11 @@
     "imports_en": "",
     "native_en": "Samoa",
     "sample_en": "Samoa",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151197"
+    ]
   },
   {
     "code": "YE",
@@ -5372,7 +6120,7 @@
     "capital": "صنعا، عدن",
     "currency": "ریال یمن",
     "continent": "Asia",
-    "cities": "",
+    "cities": "صنعا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5381,7 +6129,7 @@
     "source": "https://www.wikidata.org/entity/Q805",
     "name_en": "Yemen",
     "capital_en": "Sanaa, Aden",
-    "cities_en": "",
+    "cities_en": "Sanaa",
     "currency_en": "Yemeni rial",
     "language_en": "Arabic",
     "industry_en": "",
@@ -5389,7 +6137,11 @@
     "imports_en": "",
     "native_en": "Yemen",
     "sample_en": "Yemen",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159151259"
+    ]
   },
   {
     "code": "ZA",
@@ -5400,7 +6152,7 @@
     "capital": "بلومفونتن، پرتوریا، کیپتاون",
     "currency": "رند آفریقای جنوبی",
     "continent": "Africa",
-    "cities": "",
+    "cities": "بلومفونتن، کیپتاون، پرتوریا، ژوهانسبورگ",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5409,7 +6161,7 @@
     "source": "https://www.wikidata.org/entity/Q258",
     "name_en": "South Africa",
     "capital_en": "Bloemfontein, Pretoria, Cape Town",
-    "cities_en": "",
+    "cities_en": "Bloemfontein, Cape Town, Pretoria, Johannesburg",
     "currency_en": "South African rand",
     "language_en": "Afrikaans, South African Sign Language, Southern Ndebele, English, Tswana, Xhosa, Zulu, Swazi, Sotho, Northern Sotho, Tsonga, Venda",
     "industry_en": "",
@@ -5417,7 +6169,14 @@
     "imports_en": "",
     "native_en": "South Africa",
     "sample_en": "South Africa",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150659",
+      "ne-city-1159151583",
+      "ne-city-1159150661",
+      "ne-city-1159151515"
+    ]
   },
   {
     "code": "ZM",
@@ -5428,7 +6187,7 @@
     "capital": "لوساکا",
     "currency": "کواچای زامبیا",
     "continent": "Africa",
-    "cities": "",
+    "cities": "لوساکا",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5437,7 +6196,7 @@
     "source": "https://www.wikidata.org/entity/Q953",
     "name_en": "Zambia",
     "capital_en": "Lusaka",
-    "cities_en": "",
+    "cities_en": "Lusaka",
     "currency_en": "Zambian kwacha",
     "language_en": "English",
     "industry_en": "",
@@ -5445,7 +6204,11 @@
     "imports_en": "",
     "native_en": "Zambia",
     "sample_en": "Zambia",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150571"
+    ]
   },
   {
     "code": "ZW",
@@ -5456,7 +6219,7 @@
     "capital": "هراره",
     "currency": "Zimbabwe ZiG، دلار آمریکا، دلار استرالیا، دلار زیمبابوه، رند آفریقای جنوبی، رنمینبی، روپیه هند، پوند استرلینگ، ین، یورو",
     "continent": "Africa",
-    "cities": "",
+    "cities": "هراره",
     "industry": "",
     "exports": "",
     "imports": "",
@@ -5465,7 +6228,7 @@
     "source": "https://www.wikidata.org/entity/Q954",
     "name_en": "Zimbabwe",
     "capital_en": "Harare",
-    "cities_en": "",
+    "cities_en": "Harare",
     "currency_en": "Zimbabwe ZiG, US dollar, Australian dollar, Zimbabwean dollar, South African rand, Renminbi, Indian rupee, Pound sterling, Japanese yen, Euro",
     "language_en": "Barwe, Kalanga, Nambya, Ndau, Tonga, Zimbabwe Sign Language, Northern Ndebele, English, Tswana, Xhosa, Sotho, Tsonga, Shona, Venda, Chewa, Khoisan languages",
     "industry_en": "",
@@ -5473,6 +6236,10 @@
     "imports_en": "",
     "native_en": "Zimbabwe",
     "sample_en": "Zimbabwe",
-    "translation_review": "English rendering of existing draft; factual review still pending"
+    "translation_review": "English rendering of existing draft; factual review still pending",
+    "cities_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+    "cities_feature_ids": [
+      "ne-city-1159150573"
+    ]
   }
 ]
