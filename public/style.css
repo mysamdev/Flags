@@ -231,3 +231,5 @@
 .home-return{position:sticky;top:8px;z-index:8;display:block;margin:8px 0 12px auto;min-height:44px;background:var(--surface);color:var(--text);border-color:var(--accent);box-shadow:0 3px 14px #12354c20;font-size:13px}
 .home-return[hidden]{display:none}
 .atlas,flags-game,#historical-game,#atlas-info,#atlas-review{scroll-margin-top:68px}
+#home-hub[hidden],.atlas[hidden],flags-game[hidden]{display:none!important}
+.home-return:focus-visible{outline:3px solid var(--accent);outline-offset:3px}

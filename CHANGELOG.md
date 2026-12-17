@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.20.0
+- Dedicated learning routes with one active workspace, home navigation, browser Back and offline country-specific links. Android source only.
+- PWA 0.19.0; Android 1.16.0 build 20.
+
 ## 0.19.0
 - Learning hub return navigation and offline regression; eliminate redundant flat and globe geometry path writes.
 - PWA 0.18.0; Android 1.15.0 build 19.

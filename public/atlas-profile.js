@@ -26,6 +26,7 @@ export function setupProfile(atlas,validCodes,categories){
   let s;try{s=validate(area.value)}catch{status.textContent='پشتیبان نامعتبر؛ هیچ تغییری اعمال نشد / Invalid backup; no changes';return}
   if(!confirm('تنظیمات محلی و پیشرفت جایگزین و صفحه دوباره بارگذاری شود؟ / Replace local settings and reload?'))return;
   const before=[];try{for(const d of Object.values(entries))before.push([d.key,localStorage.getItem(d.key)]);for(const [k,d] of Object.entries(entries))localStorage.setItem(d.key,d.raw?s[k]:JSON.stringify(s[k]))}catch{for(const [k,v] of before)try{if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch{}status.textContent='ذخیره ناموفق / Storage failed';return}
+  if(document.getElementById('home-hub'))history.replaceState(null,'','#atlas');
   location.reload()
  }
  atlas.querySelector('#atlas-profile-export').onclick=exportProfile;
