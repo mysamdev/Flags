@@ -52,3 +52,6 @@ Build 16; Local correct and incorrect answer counts and priority practice list. 
 
 ## Android 1.13.0
 Build 17; Three bilingual home tabs, three SVG activity cards per tab and direct launch of existing learning games. Physical device test pending.
+
+## Android 1.14.0
+Build 18; Separate historical-flag library and quiz using the three documented Afghanistan and Oman designs. Physical device test pending.

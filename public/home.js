@@ -1,4 +1,5 @@
 // Accessible learning-path launcher; use the existing game/atlas controllers.
+import {openHistory} from './atlas-history.js';
 const hub=document.querySelector('#home-hub');
 if(hub){
  const tabs=[...hub.querySelectorAll('[role=tab]')],status=hub.querySelector('#home-status'),atlas=document.querySelector('.atlas'),game=document.querySelector('flags-game');
@@ -16,7 +17,7 @@ if(hub){
   if(a==='continents'){explore('flat','continent');scroll(atlas);return true}
   if(a==='globe'){explore('globe');scroll(atlas);return true}
   if(a==='geoquiz'){explore('globe');if(!set('atlas-activity','geoquiz'))return false;scroll(atlas);return true}
-  if(a==='af')return country('AF');if(a==='om'||a==='history')return country('OM');return false
+  if(a==='af'||a==='om')return country(a==='af'?'AF':'OM');if(a==='history')return openHistory(game?.data);return false
  }
  hub.addEventListener('click',e=>{const b=e.target.closest('[data-home-action]');if(!b)return;status.hidden=true;if(!launch(b.dataset.homeAction)){status.textContent='بازی در حال آماده‌سازی است؛ دوباره انتخاب کنید. / Activity not ready. Try again.';status.hidden=false}});
 }

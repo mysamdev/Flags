@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.18.0
+- Separate historical-flag library and quiz using the three documented Afghanistan and Oman designs.
+- PWA 0.17.0; Android 1.14.0 build 18.
+
 ## 0.17.0
 - Three bilingual home tabs, three SVG activity cards per tab and direct launch of existing learning games.
 - PWA 0.16.0; Android 1.13.0 build 17.
