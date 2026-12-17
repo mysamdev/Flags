@@ -40,3 +40,6 @@ Build 12; Local country bookmarks and educational review lists for saved, studie
 
 ## Android 1.9.0
 Build 13; Optional TV-friendly layout, directional focus, native inputs and map keys, Back behavior; independent Android TV APK not included. Physical device test pending.
+
+## Android 1.10.0
+Build 14; Portable local atlas backup and validated restore; explicit confirmation, schema allowlist and release verification documentation. Physical device test pending.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.14.0
+- Portable local atlas backup and validated restore; explicit confirmation, schema allowlist and release verification documentation.
+- PWA 0.13.0; Android 1.10.0 build 14.
+
 ## 0.13.0
 - Optional TV-friendly layout, directional focus, native inputs and map keys, Back behavior; independent Android TV APK not included.
 - PWA 0.12.0; Android 1.9.0 build 13.

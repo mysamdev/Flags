@@ -1,7 +1,7 @@
 import json,sys,zipfile,mimetypes
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.9.0.apk')
+apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.10.0.apk')
 with zipfile.ZipFile(apk) as z:
     names=set(z.namelist()); assert 'classes.dex' in names and 'AndroidManifest.xml' in names
     base='assets/game/'
@@ -54,6 +54,14 @@ with zipfile.ZipFile(apk) as z:
             page.get_by_role('button',name='عمان — Oman',exact=True).click()
             page.wait_for_function("() => [...document.querySelectorAll('#atlas-facts .flag-variants img')].length===2 && [...document.querySelectorAll('#atlas-facts .flag-variants img')].every(x=>x.naturalWidth>0)")
             page.locator('#atlas-close').click()
+            page.locator('#atlas-tv-toggle').click()
+            assert page.locator('#atlas-tv-toggle').get_attribute('aria-pressed')=='true'
+            page.locator('#atlas-tv-toggle').click()
+            page.locator('#atlas-profile summary').click()
+            page.locator('#atlas-profile-export').click()
+            profile=json.loads(page.locator('#atlas-profile-json').input_value())
+            assert profile['schema']==1 and 'studied' in profile['settings']
+            page.locator('#atlas-profile summary').click()
             page.locator('#atlas-search').fill('Iran')
             page.locator('#atlas-results button').first.click()
             assert 'Iran' in page.locator('#atlas-country-title').inner_text()
@@ -71,9 +79,9 @@ with zipfile.ZipFile(apk) as z:
             page.locator('.quiz-side-arrow.next').click()
             assert page.locator('.quiz-swap-button').get_attribute('aria-pressed')=='true'
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
-            assert page.locator('footer').inner_text().find('1.9.0')>=0
+            assert page.locator('footer').inner_text().find('1.10.0')>=0
             page.locator('#about-open').click()
-            page.wait_for_function("document.querySelector('#about-details').textContent.includes('1.9.0')")
+            page.wait_for_function("document.querySelector('#about-details').textContent.includes('1.10.0')")
             assert 'ir.masirad.flags' in page.locator('#about-details').inner_text()
             page.locator('#about-close').click()
             assert page.locator('.options .name-en').count()==4
