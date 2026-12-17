@@ -1,7 +1,7 @@
 import json,sys,zipfile,mimetypes
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.5.0.apk')
+apk=Path(sys.argv[1] if len(sys.argv)>1 else 'android/dist/Flags-Android-1.6.0.apk')
 with zipfile.ZipFile(apk) as z:
     names=set(z.namelist()); assert 'classes.dex' in names and 'AndroidManifest.xml' in names
     base='assets/game/'
@@ -37,6 +37,13 @@ with zipfile.ZipFile(apk) as z:
             assert 'Damavand' in page.locator('#atlas-geo-details').inner_text()
             page.locator('#atlas-geo-details button').click()
             page.locator('#atlas-geography input[value=mountain]').uncheck()
+            page.locator('#atlas-illustrated').check()
+            page.locator('#atlas-geography input[value=landmark]').check()
+            page.locator('#atlas-geo-select').select_option('Q129072')
+            assert page.locator('#atlas-geo-details>.atlas-art').is_visible()
+            page.locator('#atlas-geo-details button').click()
+            page.locator('#atlas-geography input[value=landmark]').uncheck()
+            page.locator('#atlas-illustrated').uncheck()
             page.locator('#atlas-activity').select_option('geoquiz')
             page.locator('#atlas-geoquiz-kind').select_option('city')
             assert page.locator('#atlas-geoquiz-options button').count()==4
@@ -64,9 +71,9 @@ with zipfile.ZipFile(apk) as z:
             page.locator('.quiz-side-arrow.next').click()
             assert page.locator('.quiz-swap-button').get_attribute('aria-pressed')=='true'
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
-            assert page.locator('footer').inner_text().find('1.5.0')>=0
+            assert page.locator('footer').inner_text().find('1.6.0')>=0
             page.locator('#about-open').click()
-            page.wait_for_function("document.querySelector('#about-details').textContent.includes('1.5.0')")
+            page.wait_for_function("document.querySelector('#about-details').textContent.includes('1.6.0')")
             assert 'ir.masirad.flags' in page.locator('#about-details').inner_text()
             page.locator('#about-close').click()
             assert page.locator('.options .name-en').count()==4

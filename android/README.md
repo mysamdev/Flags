@@ -28,3 +28,6 @@ Build 8, six offline geography layers (88 features), bilingual feature picker, b
 
 ## Android 1.5.0
 Build 9; 284 selected cities and geography quiz with seven topics, offline. Same signer; physical installation untested.
+
+## Android 1.6.0
+Build 10; optional illustrated atlas and decorative motion. Offline original SVG pictograms; no new permissions. Physical device test pending.

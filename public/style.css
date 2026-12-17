@@ -189,3 +189,16 @@
 #atlas-geoquiz-result{flex:1 1 100%;min-height:2em}
 .atlas[data-activity=geoquiz] .globe-pin{visibility:hidden!important}
 @media(max-width:480px){#atlas-geoquiz-options{grid-template-columns:1fr}}
+.atlas-art-controls{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;margin:10px 0}
+.atlas-art-controls label{display:flex;align-items:center;gap:6px}.atlas-art-controls input{min-height:0}
+.atlas-scene{border:1px solid var(--line);border-radius:12px;margin:8px 0;background:linear-gradient(180deg,#d9f0fc,#f4fbff);color:#31536a;text-align:center;padding:4px 8px;overflow:hidden}
+.atlas-scene[hidden]{display:none}.atlas-scene-art{display:block;width:100%;height:44px;pointer-events:none}
+.geo-art{display:none;pointer-events:none}.geo-illustrated .geo-art{display:block}.geo-illustrated .geo-symbol{display:none}
+.geo-illustrated .geo-marker circle{r:9;fill:transparent;stroke:none;pointer-events:all}
+#atlas-geo-details>.atlas-art{display:none;width:76px;height:72px;margin:0 auto 8px}
+.atlas-illustrated #atlas-geo-details>.atlas-art{display:block}
+.atlas-animated .atlas-cloud{animation:atlas-drift 5s ease-in-out infinite alternate}
+.atlas-animated .atlas-plane{animation:atlas-flight 6s ease-in-out infinite alternate}
+.atlas-animated .atlas-ship{animation:atlas-sail 4s ease-in-out infinite alternate}
+@keyframes atlas-drift{to{transform:translateX(24px)}}@keyframes atlas-flight{to{transform:translate(24px,-3px)}}@keyframes atlas-sail{to{transform:translate(-18px,2px)}}
+@media(prefers-reduced-motion:reduce){.atlas-scene-art *{animation:none!important}}

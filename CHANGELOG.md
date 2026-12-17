@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.10.0
+- Optional illustrated atlas: 14 original schematic landmark pictograms and seven category icons, both map views and detail panel. Optional decorative cloud/plane/ship animation, off by default, reduced-motion and hidden-tab guard. No real routes or photographic images. Quiz isolation and offline assets. PWA 0.9.0; Android 1.6.0 build 10.
+
 ## 0.9.0
 - 284 selected cities from Natural Earth; 372 geographic features across seven layers. Source capital classification not an authoritative list of sovereign capitals.
 - Geography quiz: highlighted feature, bilingual multiple choice, topic filter, one answer per question, up to 10 questions, both views, offline. Preserve existing country quiz and local study state.
