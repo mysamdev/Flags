@@ -14,3 +14,6 @@ Cache the flat projected path per feature while the fixed projection is reused. 
 
 ## Backup schema 2
 Include validated per-country correct/incorrect practice counts. Reject unknown codes and non-integer or out-of-range counts before storage writes. Schema 1 backups remain accepted and preserve existing practice history. No account data, cookies or arbitrary storage keys.
+
+## Offline entry links
+Navigation to the app root or index can reuse the versioned app shell even with query parameters. Fragment routing remains local. This does not cache arbitrary query strings or extend the offline fallback to other server paths. APIs retain their existing handling; authorization-bearing requests are excluded. Test fresh entry links offline after service worker control is established.

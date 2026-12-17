@@ -18,9 +18,9 @@ with sync_playwright() as p:
         assert page.locator('.options button.correct').count()==1
         score=page.locator('.counter').inner_text()
         page.locator('#about-open').click()
-        page.wait_for_function("document.querySelector('#about-details').textContent.includes('0.24.0')")
+        page.wait_for_function("document.querySelector('#about-details').textContent.includes('0.25.0')")
         assert page.locator('#about-dialog').evaluate('(d)=>d.open')
-        assert '0.23.0' in page.locator('#about-details').inner_text()
+        assert '0.24.0' in page.locator('#about-details').inner_text()
         page.keyboard.press('Escape')
         assert not page.locator('#about-dialog').evaluate('(d)=>d.open')
         assert page.locator('#about-open').evaluate('(e)=>document.activeElement===e')
@@ -34,7 +34,7 @@ with sync_playwright() as p:
     ctx=browser.new_context();page=ctx.new_page();page.goto(base);page.locator('.picture').wait_for()
     page.evaluate('navigator.serviceWorker.ready');page.wait_for_function('!!navigator.serviceWorker.controller')
     ctx.set_offline(True);page.reload();page.locator('.picture').wait_for();page.locator('#about-open').click()
-    page.wait_for_function("document.querySelector('#about-details').textContent.includes('0.24.0')")
+    page.wait_for_function("document.querySelector('#about-details').textContent.includes('0.25.0')")
     print('PASS offline About metadata')
     ctx.close();browser.close()
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.25.0
+- Versioned offline shell for root and index navigation with query parameters; five-stage acceptance reference.
+- PWA 0.24.0; Android APK not released.
+
 ## 0.24.0
 - Backup schema 2 includes validated practice history, with backward compatibility for schema 1.
 - PWA 0.23.0; Android APK not released.
