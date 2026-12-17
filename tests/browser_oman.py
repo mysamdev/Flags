@@ -15,7 +15,7 @@ with sync_playwright() as p:
   page.wait_for_function("() => [...document.querySelectorAll('.facts .flag-variants img')].length===2 && [...document.querySelectorAll('.facts .flag-variants img')].every(x=>x.naturalWidth>0)")
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
   page.evaluate('navigator.serviceWorker.ready');page.wait_for_function('() => !!navigator.serviceWorker.controller')
-  assert page.evaluate("async()=>{let c=await caches.open('flags-pwa-0.20.0-web-0.21.0');return !!(await c.match(location.origin+'/flags/OM-1995.svg'))}")
+  assert page.evaluate("async()=>{let c=await caches.open('flags-pwa-0.21.0-web-0.22.0');return !!(await c.match(location.origin+'/flags/OM-1995.svg'))}")
   ctx.set_offline(True);page.reload();page.locator('.picture').wait_for()
   page.locator('#atlas-search').fill('Oman');page.get_by_role('button',name='عمان — Oman',exact=True).click()
   page.wait_for_function("() => [...document.querySelectorAll('#atlas-facts .flag-variants img')].length===2 && [...document.querySelectorAll('#atlas-facts .flag-variants img')].every(x=>x.naturalWidth>0)")

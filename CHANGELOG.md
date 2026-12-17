@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.22.0
+- Historical quiz result and a separate retry deck for incorrectly identified designs.
+- PWA 0.21.0; Android APK not released.
+
 ## 0.21.0
 - Local progress summary on the three-tab home; explicit studied/saved/practice counts.
 - PWA 0.20.0; Android APK not released.
