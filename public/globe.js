@@ -15,12 +15,12 @@ export function createGlobe(stage, handlers){
  const geo=d3.geoPath(proj),sphere={type:'Sphere'},graticule=d3.geoGraticule10();
  const oceanNames=[['اقیانوس آرام','Pacific Ocean',-145,0],['اقیانوس اطلس','Atlantic Ocean',-35,3],['اقیانوس هند','Indian Ocean',76,-26],['اقیانوس منجمد شمالی','Arctic Ocean',10,77],['اقیانوس جنوبی','Southern Ocean',10,-62]];
  const labelNodes=oceanNames.map(([fa,en,lon,lat])=>{let t=el('text',{'text-anchor':'middle'});let a=el('tspan',{x:0,dy:0}),b=el('tspan',{x:0,dy:13,lang:'en'});a.textContent=fa;b.textContent=en;t.append(a,b);labels.append(t);return {t,lon,lat}});
- let activity="explore",studiedCodes=new Set(),paints={},quizCorrect=null,quizWrong=null,lon=12,lat=18,zoom=1,items=[],selected=null,hover=null,filter='All',mode='country',pending=null,enabled=false,frame=0,gesture=null,dragged=false,style='color',gridVisible=true;
+ let lastGeometry='',activity="explore",studiedCodes=new Set(),paints={},quizCorrect=null,quizWrong=null,lon=12,lat=18,zoom=1,items=[],selected=null,hover=null,filter='All',mode='country',pending=null,enabled=false,frame=0,gesture=null,dragged=false,style='color',gridVisible=true;
  const pointers=new Map();
  function center(f){let {lon,lat}=f.properties;if(Number.isFinite(lon)&&Number.isFinite(lat))return [lon,lat];return d3.geoCentroid(f)}
  function front(p){return d3.geoDistance([lon,lat],p)<Math.PI/2-.012}
  function render(){frame=0;if(!enabled)return;proj.rotate([-lon,-lat,0]).scale(R*zoom);ocean.setAttribute('d',geo(sphere)||'');grid.setAttribute('d',gridVisible?(geo(graticule)||''):'');gloss.setAttribute('d',geo(sphere)||'');
- for(const item of items){const d=geo(item.f);item.e.setAttribute('d',d||'');item.e.setAttribute('visibility',d?'visible':'hidden')}
+ const key=[lon,lat,zoom,items.length].join(':');if(key!==lastGeometry){for(const item of items){const d=geo(item.f);item.e.setAttribute('d',d||'');item.e.setAttribute('visibility',d?'visible':'hidden')}lastGeometry=key}
  for(const {t,lon:x,lat:y} of labelNodes){const p=proj([x,y]);t.setAttribute('visibility',front([x,y])&&gridVisible?'visible':'hidden');t.setAttribute('transform','translate('+p[0]+' '+p[1]+')')}
  if(selected){let p=center(selected.f),q=proj(p);pin.setAttribute('cx',q[0]);pin.setAttribute('cy',q[1]);pin.setAttribute('visibility',front(p)?'visible':'hidden')}else pin.setAttribute('visibility','hidden');
  geography.render(proj,front);handlers.zoom(zoom);

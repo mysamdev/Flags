@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.19.0
+- Learning hub return navigation and offline regression; eliminate redundant flat and globe geometry path writes.
+- PWA 0.18.0; Android 1.15.0 build 19.
+
 ## 0.18.0
 - Separate historical-flag library and quiz using the three documented Afghanistan and Oman designs.
 - PWA 0.17.0; Android 1.14.0 build 18.

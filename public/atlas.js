@@ -19,7 +19,7 @@ if(atlas){
  const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
  const norm=s=>String(s||'').normalize('NFKC').replace(/ي/g,'ی').replace(/ك/g,'ک').toLowerCase().trim();
  const local=(cx,cy)=>{const p=svg.createSVGPoint();p.x=cx;p.y=cy;return p.matrixTransform(svg.getScreenCTM().inverse())};
- function draw(){x=clamp(x,W*(1-scale),0);y=clamp(y,H*(1-scale),0);world.setAttribute('transform','translate('+x+' '+y+') scale('+scale+')');$('#atlas-zoom').textContent=Math.round(scale*100)+'%';$('#atlas-minus').disabled=scale<=1;$('#atlas-plus').disabled=scale>=12;if(flatProjection)overlay.render(flatProjection,undefined,scale);}
+ function draw(){x=clamp(x,W*(1-scale),0);y=clamp(y,H*(1-scale),0);world.setAttribute('transform','translate('+x+' '+y+') scale('+scale+')');$('#atlas-zoom').textContent=Math.round(scale*100)+'%';$('#atlas-minus').disabled=scale<=1;$('#atlas-plus').disabled=scale>=12;if(flatProjection)overlay.render(flatProjection,undefined,scale,true);}
  function zoom(k,p={x:W/2,y:H/2}){let n=clamp(scale*k,1,12),r=n/scale;x=p.x-(p.x-x)*r;y=p.y-(p.y-y)*r;scale=n;draw()}
  function reset(){scale=1;x=y=0;draw()}
  function fit(nodes){if(!nodes.length)return;let b=nodes.map(n=>n.getBBox());let l=Math.min(...b.map(v=>v.x)),t=Math.min(...b.map(v=>v.y)),r=Math.max(...b.map(v=>v.x+v.width)),d=Math.max(...b.map(v=>v.y+v.height));scale=clamp(Math.min(W/Math.max(1,r-l),H/Math.max(1,d-t))*.78,1,12);x=W/2-(l+r)/2*scale;y=H/2-(t+d)/2*scale;draw()}
@@ -99,7 +99,7 @@ if(atlas){
   const prev=geoSelect.value;geoSelect.replaceChildren(new Option('انتخاب عارضه / Select feature',''));
   for(const f of geographicFeatures.filter(f=>keys.includes(f.properties.kind)&&(!geoSearch.value.trim()||rankSearch(geoSearch.value,[f.properties.fa,f.properties.en])>=0)).sort((a,b)=>a.properties.en.localeCompare(b.properties.en))){geoSelect.add(new Option(f.properties.fa+' — '+f.properties.en,f.id))}
   if([...geoSelect.options].some(o=>o.value===prev))geoSelect.value=prev;else{geoSelected='';geoDetails.hidden=true;overlay.setSelected('');globe?.selectGeography('')}
-  if(flatProjection)overlay.render(flatProjection,undefined,scale)
+  if(flatProjection)overlay.render(flatProjection,undefined,scale,true)
  }
  function selectGeo(id,focus=true){
   if(activity!=='explore')return;const f=geographicFeatures.find(f=>f.id===id);if(!f)return;
@@ -109,7 +109,7 @@ if(atlas){
   const closeGeo=node('button','بستن / Close');closeGeo.type='button';closeGeo.onclick=()=>{geoSelected='';geoSelect.value='';geoDetails.hidden=true;overlay.setSelected('');globe?.selectGeography('')};
   geoDetails.append(illustration(f),title,desc,link,closeGeo);geoDetails.hidden=false;
   if(focus){if(view==='globe')globe.focusGeography(center);else{const q=flatProjection(center);scale=2.5;x=W/2-q[0]*scale;y=H/2-q[1]*scale;draw()}}
-  else if(flatProjection)overlay.render(flatProjection,undefined,scale);
+  else if(flatProjection)overlay.render(flatProjection,undefined,scale,true);
  }
  geoSearch.oninput=syncGeography;
  geoSelect.onchange=()=>{if(geoSelect.value)selectGeo(geoSelect.value);else{geoSelected='';geoDetails.hidden=true;overlay.setSelected('');globe?.selectGeography('')}};
@@ -145,7 +145,7 @@ if(atlas){
   if(!deck.length){gqPrompt.textContent='داده موجود نیست / No data';gqOptions.replaceChildren();return}
   geoQuiz={deck,index:0,correct:0,total:0,answered:false};showGeoQuestion();
  }
- function changeGeoQuiz(){gq.hidden=activity!=='geoquiz';if(activity==='geoquiz'){startGeoQuiz()}else{geoQuiz=null;overlay.setQuizFeature('');globe?.setGeoQuizFeature('');if(flatProjection)overlay.render(flatProjection,undefined,scale)}}
+ function changeGeoQuiz(){gq.hidden=activity!=='geoquiz';if(activity==='geoquiz'){startGeoQuiz()}else{geoQuiz=null;overlay.setQuizFeature('');globe?.setGeoQuizFeature('');if(flatProjection)overlay.render(flatProjection,undefined,scale,true)}}
  gqKind.onchange=startGeoQuiz;gqNext.onclick=()=>{if(!geoQuiz?.answered)return;if(geoQuiz.index===geoQuiz.deck.length-1)startGeoQuiz();else{geoQuiz.index++;showGeoQuestion()}};
  $('#atlas-activity').querySelector('[value=geoquiz]').disabled=true;
 

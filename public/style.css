@@ -228,3 +228,6 @@
 .history-entry figcaption{font-size:13px;line-height:1.55}.history-entry bdi{display:block;color:var(--muted)}
 .history-entry a{font-size:12px}#historical-quiz{text-align:center}.historical-image{height:clamp(130px,30vw,260px)}
 #historical-feedback{min-height:44px}#historical-start{margin-top:12px}
+.home-return{position:sticky;top:8px;z-index:8;display:block;margin:8px 0 12px auto;min-height:44px;background:var(--surface);color:var(--text);border-color:var(--accent);box-shadow:0 3px 14px #12354c20;font-size:13px}
+.home-return[hidden]{display:none}
+.atlas,flags-game,#historical-game,#atlas-info,#atlas-review{scroll-margin-top:68px}

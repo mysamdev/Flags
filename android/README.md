@@ -55,3 +55,6 @@ Build 17; Three bilingual home tabs, three SVG activity cards per tab and direct
 
 ## Android 1.14.0
 Build 18; Separate historical-flag library and quiz using the three documented Afghanistan and Oman designs. Physical device test pending.
+
+## Android 1.15.0
+Build 19; Learning hub return navigation and offline regression; eliminate redundant flat and globe geometry path writes. Physical device test pending.

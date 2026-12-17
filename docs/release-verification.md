@@ -5,3 +5,9 @@ Five sequential feature releases: illustrated atlas, advanced search, study revi
 Local backup contains only validated country-code marks, colors, layer preferences and presentation preferences. No passwords, cookies or arbitrary localStorage keys. Reject unknown schema/keys, invalid IDs, malformed JSON and oversized input. Explicit confirmation before replacing settings, rollback best-effort if storage writes fail.
 
 These are pre-releases. Physical Android / TV installation, independent TV APK, commercial national-symbol clearance, authoritative country facts and terrain model remain out of scope. A browser D-pad test is not a native TV certification.
+
+## Learning-path home integration
+Three bilingual tabs, exactly three SVG cards per tab (including 320px layouts), launch through existing controllers, return to the hub, keyboard tab selection and offline assets. The historical library is limited to the three source-backed Afghanistan/Oman designs. The standalone atlas provides a reusable reference, not the complete flag game.
+
+## Geometry optimization
+Cache the flat projected path per feature while the fixed projection is reused. Country path rendering on the globe is invalidated when longitude, latitude, zoom or loaded feature count changes; cosmetic grid changes do not regenerate country paths. Verify DOM path writes rather than claim unmeasured runtime improvements.
