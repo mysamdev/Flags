@@ -11,3 +11,6 @@ Three bilingual tabs, exactly three SVG cards per tab (including 320px layouts),
 
 ## Geometry optimization
 Cache the flat projected path per feature while the fixed projection is reused. Country path rendering on the globe is invalidated when longitude, latitude, zoom or loaded feature count changes; cosmetic grid changes do not regenerate country paths. Verify DOM path writes rather than claim unmeasured runtime improvements.\n\n## Activity routing\nHome shows only the three learning tabs. Hash routes expose a single active panel, with Back/Forward, direct offline links and country-specific flashcards. Unknown routes return home. The independent atlas does not mount this full-game router.\n
+
+## Backup schema 2
+Include validated per-country correct/incorrect practice counts. Reject unknown codes and non-integer or out-of-range counts before storage writes. Schema 1 backups remain accepted and preserve existing practice history. No account data, cookies or arbitrary storage keys.

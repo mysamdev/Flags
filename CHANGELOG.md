@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.24.0
+- Backup schema 2 includes validated practice history, with backward compatibility for schema 1.
+- PWA 0.23.0; Android APK not released.
+
 ## 0.23.0
 - Physical arrow navigation within the home cards, focus-visible styling, TV navigation guard when atlas is hidden.
 - PWA 0.22.0; Android APK not released.

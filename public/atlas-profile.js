@@ -2,6 +2,7 @@
 export function setupProfile(atlas,validCodes,categories){
  const box=atlas.querySelector('#atlas-profile'),area=atlas.querySelector('#atlas-profile-json'),status=atlas.querySelector('#atlas-profile-status');
  const entries={
+  practice:{key:'flags:practice-history',default:{},valid:v=>v&&typeof v==='object'&&!Array.isArray(v)&&Object.entries(v).every(([k,a])=>validCodes.has(k)&&Array.isArray(a)&&a.length===2&&a.every(n=>Number.isInteger(n)&&n>=0&&n<=1000000))},
   studied:{key:'flags:studied',default:[],valid:v=>Array.isArray(v)&&v.length<=validCodes.size&&new Set(v).size===v.length&&v.every(c=>validCodes.has(c))},
   bookmarks:{key:'flags:atlas-bookmarks',default:[],valid:v=>Array.isArray(v)&&v.length<=validCodes.size&&new Set(v).size===v.length&&v.every(c=>validCodes.has(c))},
   colors:{key:'flags:atlas-paint',default:{},valid:v=>v&&typeof v==='object'&&!Array.isArray(v)&&Object.entries(v).every(([k,c])=>validCodes.has(k)&&typeof c==='string'&&/^#[a-f0-9]{6}$/i.test(c))},
@@ -12,12 +13,12 @@ export function setupProfile(atlas,validCodes,categories){
   motion:{key:'flags:atlas-motion',default:'0',raw:true,valid:v=>['0','1'].includes(v)},
   tv:{key:'flags:atlas-tv',default:'0',raw:true,valid:v=>['0','1'].includes(v)}
  };
- function snapshot(){const settings={};for(const [k,d] of Object.entries(entries)){let v=d.default;try{const raw=localStorage.getItem(d.key);if(raw!==null){const x=d.raw?raw:JSON.parse(raw);if(d.valid(x))v=x}}catch{}settings[k]=v}return {schema:1,settings}}
+ function snapshot(){const settings={};for(const [k,d] of Object.entries(entries)){let v=d.default;try{const raw=localStorage.getItem(d.key);if(raw!==null){const x=d.raw?raw:JSON.parse(raw);if(d.valid(x))v=x}}catch{}settings[k]=v}return {schema:2,settings}}
  function validate(text){
   if(text.length>32768)throw Error('size');
   const obj=JSON.parse(text);
-  if(!obj||typeof obj!=='object'||Array.isArray(obj)||Object.keys(obj).sort().join(',')!=='schema,settings'||obj.schema!==1)throw Error('schema');
-  const s=obj.settings;if(!s||typeof s!=='object'||Array.isArray(s)||Object.keys(s).sort().join(',')!==Object.keys(entries).sort().join(','))throw Error('fields');
+  if(!obj||typeof obj!=='object'||Array.isArray(obj)||Object.keys(obj).sort().join(',')!=='schema,settings'||![1,2].includes(obj.schema))throw Error('schema');
+  const s=obj.settings;if(!s||typeof s!=='object'||Array.isArray(s))throw Error('fields');const expected=Object.keys(entries).filter(k=>obj.schema===2||k!=='practice').sort().join(',');if(Object.keys(s).sort().join(',')!==expected)throw Error('fields');if(obj.schema===1)s.practice=snapshot().settings.practice;
   for(const [k,d] of Object.entries(entries))if(!d.valid(s[k]))throw Error('invalid '+k);
   return s
  }
