@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.13.0
+- Optional TV-friendly layout, directional focus, native inputs and map keys, Back behavior; independent Android TV APK not included.
+- PWA 0.12.0; Android 1.9.0 build 13.
+
 ## 0.12.0
 - Local country bookmarks and educational review lists for saved, studied and remaining countries.
 - PWA 0.11.0; Android 1.8.0 build 12.

@@ -1,3 +1,4 @@
+import {setupTV} from './atlas-tv.js';
 import {bookmarks,toggleBookmark} from './atlas-review.js';
 import {normalizeSearch,rankSearch,attachResultKeys} from './atlas-navigation.js';
 import {illustration,decorativeScene} from './atlas-art.js';
@@ -177,5 +178,5 @@ if(atlas){
  renderReview();
  geographyReady.then(features=>{geographicFeatures=features;$('#atlas-activity').querySelector('[value=geoquiz]').disabled=false;overlay.setFeatures(features);globe?.setGeography(features);syncGeography();$('#atlas-geo-status').textContent=features.length+' عارضه / features'}).catch(()=>{$('#atlas-geo-status').textContent='داده لایه در دسترس نیست / Layers unavailable';geoPanel.disabled=true});
  renderStudy();
- renderPaint();draw();renderFilter();switchView(saved);
+ renderPaint();draw();renderFilter();switchView(saved);setupTV(atlas);
 }

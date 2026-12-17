@@ -37,3 +37,6 @@ Build 11; Ranked bilingual search including capitals and native names, keyboard 
 
 ## Android 1.8.0
 Build 12; Local country bookmarks and educational review lists for saved, studied and remaining countries. Physical device test pending.
+
+## Android 1.9.0
+Build 13; Optional TV-friendly layout, directional focus, native inputs and map keys, Back behavior; independent Android TV APK not included. Physical device test pending.
