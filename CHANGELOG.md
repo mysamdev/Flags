@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.26.0
+- Session-scoped workspace state preserves the current quiz and flashcard search when returning home.
+- PWA 0.25.0; Android APK not released.
+
 ## 0.25.0
 - Versioned offline shell for root and index navigation with query parameters; five-stage acceptance reference.
 - PWA 0.24.0; Android APK not released.

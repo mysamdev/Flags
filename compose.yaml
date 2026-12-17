@@ -5,7 +5,7 @@ services:
       args:
         FLAGS_SOURCE_COMMIT: ${FLAGS_SOURCE_COMMIT:-unknown}
         FLAGS_SOURCE_BRANCH: ${FLAGS_SOURCE_BRANCH:-unknown}
-    image: flags:0.25.0
+    image: flags:0.26.0
     restart: unless-stopped
     env_file: .env
     ports:

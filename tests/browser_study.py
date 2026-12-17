@@ -43,7 +43,7 @@ with sync_playwright() as p:
   assert page.locator('#atlas-quiz-score').inner_text()==score,(score,page.locator('#atlas-quiz-score').inner_text())
   page.evaluate('navigator.serviceWorker.ready');page.wait_for_function('() => !!navigator.serviceWorker.controller')
   # Validate the offline cache holds all 194 flags.
-  assert page.evaluate("""async()=>{let c=await caches.open('flags-pwa-0.24.0-web-0.25.0');return (await c.keys()).filter(r=>/\\/flags\\/[A-Z]{2}\\.svg$/.test(new URL(r.url).pathname)).length}""")==195
+  assert page.evaluate("""async()=>{let c=await caches.open('flags-pwa-0.25.0-web-0.26.0');return (await c.keys()).filter(r=>/\\/flags\\/[A-Z]{2}\\.svg$/.test(new URL(r.url).pathname)).length}""")==195
   ctx.set_offline(True);page.reload();page.locator('.picture').wait_for()
   assert page.locator('#atlas-study-count').inner_text().startswith('1 / 195')
   print('PASS study progress, shared marks, quiz guard, 194 cached flags and offline',width);ctx.close()
