@@ -7,7 +7,7 @@ export function setupTV(atlas){
  function scope(){return [...document.querySelectorAll('dialog[open]')].at(-1)||document}
  function candidates(){return [...scope().querySelectorAll('button,a[href],input,select,textarea,summary,[tabindex="0"]')].filter(e=>visible(e)&&!e.matches('.atlas-country,.globe-country'))}
  function focus(e){e.focus({preventScroll:true});e.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'})}
- function back(){if(!enabled)return false;const d=scope();if(d!==document&&d instanceof HTMLDialogElement){d.close();return true}if(atlas.classList.contains('atlas-expanded')){atlas.querySelector('#atlas-expand').click();focus(toggle);return true}if(document.activeElement!==toggle){focus(toggle);return true}return false}
+ function back(){if(!enabled)return false;const d=scope();if(d!==document&&d instanceof HTMLDialogElement){d.close();return true}if(atlas.hidden)return false;if(atlas.classList.contains('atlas-expanded')){atlas.querySelector('#atlas-expand').click();focus(toggle);return true}if(document.activeElement!==toggle){focus(toggle);return true}return false}
  window.flagsAtlasBack=back;
  toggle.onclick=()=>set(!enabled);
  try{set(localStorage.getItem('flags:atlas-tv')==='1')}catch{set(false)}

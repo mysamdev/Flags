@@ -235,3 +235,5 @@
 .home-return:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .home-progress{padding:9px 12px;border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere;line-height:1.7}
 .historical-result{padding:12px;border:1px solid var(--line);border-radius:12px;margin:12px 0;overflow-wrap:anywhere}.historical-result[hidden]{display:none}
+.home-tabs button:focus-visible,.home-card:focus-visible{outline:3px solid #d68d24;outline-offset:2px}.atlas-tv-mode .home-card{min-height:180px}.atlas-tv-mode .home-card strong{font-size:clamp(16px,1.5vw,24px)}
+@media(max-width:480px){.atlas-tv-mode .home-card{min-height:120px}.atlas-tv-mode .home-card strong{font-size:12px}}

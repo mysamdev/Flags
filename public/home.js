@@ -17,6 +17,16 @@ if(hub){
 
  function tab(t,focus=false){tabs.forEach(n=>{const yes=n===t;n.setAttribute('aria-selected',String(yes));n.tabIndex=yes?0:-1;document.getElementById(n.getAttribute('aria-controls')).hidden=!yes});lastTab=t.id.slice(9);if(focus)t.focus()}
  for(const t of tabs){t.onclick=()=>tab(t);t.onkeydown=e=>{let i=tabs.indexOf(t);if(e.key==='Home')i=0;else if(e.key==='End')i=tabs.length-1;else if(e.key==='ArrowRight')i=(i-1+tabs.length)%tabs.length;else if(e.key==='ArrowLeft')i=(i+1)%tabs.length;else return;e.preventDefault();tab(tabs[i],true)}}
+ function activeCards(){return [...hub.querySelectorAll('.home-cards:not([hidden]) .home-card')]}
+ hub.addEventListener('keydown',e=>{
+  if(e.defaultPrevented)return;const card=e.target.closest('.home-card'),t=e.target.closest('[role=tab]');
+  if(t&&e.key==='ArrowDown'){const first=activeCards()[0];if(first){e.preventDefault();first.focus()}return}
+  if(!card)return;const cards=activeCards(),i=cards.indexOf(card);if(i<0)return;
+  if(e.key==='ArrowUp'){e.preventDefault();tabs.find(n=>n.getAttribute('aria-selected')==='true')?.focus();return}
+  let next=i;const rtl=getComputedStyle(card).direction==='rtl';
+  if(e.key==='ArrowLeft')next=i+(rtl?1:-1);else if(e.key==='ArrowRight')next=i+(rtl?-1:1);else if(e.key==='Home')next=0;else if(e.key==='End')next=cards.length-1;else return;
+  e.preventDefault();cards[Math.min(cards.length-1,Math.max(0,next))]?.focus();
+ });
  function scroll(target){target?.scrollIntoView({block:'start',behavior:reduced.matches?'auto':'smooth'})}
  function set(id,value){const n=document.getElementById(id);if(!n||n.querySelector('option[value="'+value+'"]')?.disabled)return false;if(n.value!==value){n.value=value;n.dispatchEvent(new Event('change',{bubbles:true}))}return true}
  function show(target){if(atlas.classList.contains('atlas-expanded'))document.getElementById('atlas-expand').click();for(const n of [hub,atlas,game,historical])n.hidden=n!==target;homeReturn.hidden=target===hub;document.documentElement.dataset.learningRoute=target===hub?'home':target===game?'flags':target===atlas?'atlas':'history'}

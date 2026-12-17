@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.23.0
+- Physical arrow navigation within the home cards, focus-visible styling, TV navigation guard when atlas is hidden.
+- PWA 0.22.0; Android APK not released.
+
 ## 0.22.0
 - Historical quiz result and a separate retry deck for incorrectly identified designs.
 - PWA 0.21.0; Android APK not released.
