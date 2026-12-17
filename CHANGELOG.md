@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.17.0
+- Three bilingual home tabs, three SVG activity cards per tab and direct launch of existing learning games.
+- PWA 0.16.0; Android 1.13.0 build 17.
+
 ## 0.16.0
 - Local correct and incorrect answer counts and priority practice list.
 - PWA 0.15.0; Android 1.12.0 build 16.

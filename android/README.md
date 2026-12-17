@@ -49,3 +49,6 @@ Build 15; Selected city facts for 178 additional countries, per-field source pro
 
 ## Android 1.12.0
 Build 16; Local correct and incorrect answer counts and priority practice list. Physical device test pending.
+
+## Android 1.13.0
+Build 17; Three bilingual home tabs, three SVG activity cards per tab and direct launch of existing learning games. Physical device test pending.
