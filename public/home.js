@@ -30,7 +30,7 @@ if(hub){
  function scroll(target){target?.scrollIntoView({block:'start',behavior:reduced.matches?'auto':'smooth'})}
  function set(id,value){const n=document.getElementById(id);if(!n||n.querySelector('option[value="'+value+'"]')?.disabled)return false;if(n.value!==value){n.value=value;n.dispatchEvent(new Event('change',{bubbles:true}))}return true}
  function show(target){if(atlas.classList.contains('atlas-expanded'))document.getElementById('atlas-expand').click();for(const n of [hub,atlas,game,historical])n.hidden=n!==target;homeReturn.hidden=target===hub;document.documentElement.dataset.learningRoute=target===hub?'home':target===game?'flags':target===atlas?'atlas':'history'}
- function remember(){if(!current||game.hidden||!game.data)return;const [kind,code]=current.split('/');if(!['learn','guess'].includes(kind))return;if(kind==='guess'&&game.mode!=='flag'||kind==='learn'&&game.mode!=='learn'||code&&game.search!==code)return;const fields=['region','level','mode','series','score','total','index','search','quizDeck','quizKey'];workspaces.set(current,Object.fromEntries(fields.map(k=>[k,game[k]])));if(workspaces.size>12)workspaces.delete(workspaces.keys().next().value)}
+ function remember(){if(!current||game.hidden||!game.data)return;const [kind,code]=current.split('/');if(!['learn','guess'].includes(kind))return;if(kind==='guess'&&game.mode!=='flag'||kind==='learn'&&game.mode!=='learn'||code&&game.search!==code)return;const fields=['region','level','mode','series','score','total','index','search','quizDeck','quizKey','quizLimit'];workspaces.set(current,Object.fromEntries(fields.map(k=>[k,game[k]])));if(workspaces.size>12)workspaces.delete(workspaces.keys().next().value)}
  function home(focus=true){remember();updateProgress();pending='';current='';show(hub);status.hidden=true;if(focus){scroll(hub);tabs.find(t=>t.id==='home-tab-'+lastTab)?.focus({preventScroll:true})}}
  function navigate(route){const hash=route?'#'+route:'';if(location.hash===hash)apply();else location.hash=route}
  function explore(view,mode='country'){set('atlas-activity','explore');set('atlas-mode',mode);set('atlas-view',view);set('atlas-filter','All');return !!atlas}
@@ -45,7 +45,7 @@ if(hub){
   const group=groups[a];tab(document.getElementById('home-tab-'+group));status.hidden=true;
   const target=['learn','guess'].includes(a)?game:a==='history'?historical:atlas;remember();show(target);
   let ok=true;
-  if(target===game){const next=a==='guess'?'flag':'learn',search=code||'';const saved=workspaces.get(raw);if(saved){Object.assign(game,saved);game.render()}else{game.region='All';game.mode=next;game.search=search;game.resetQuiz();game.render()}}
+  if(target===game){const next=a==='guess'?'flag':'learn',search=code||'';const saved=workspaces.get(raw);if(saved){Object.assign(game,saved);game.render()}else{game.region='All';game.mode=next;game.search=search;game.quizLimit='all';game.resetQuiz();game.render()}}
   else if(a==='review'){explore('globe');set('atlas-review-kind','practice')}
   else if(a==='continents')explore('flat','continent');
   else if(a==='globe')explore('globe');

@@ -2,10 +2,10 @@ import json,sys,pathlib,os,xml.etree.ElementTree as ET
 out=pathlib.Path(sys.argv[1])
 root=pathlib.Path(__file__).resolve().parents[1]
 fields=['native','language','sample','capital','currency','cities','industry','exports','imports']
-config={'version':'0.26.0','levels':{'1':['capital'],'2':['native','language','sample','capital','currency'],'3':fields},'fields':fields}
+config={'version':'0.27.0','levels':{'1':['capital'],'2':['native','language','sample','capital','currency'],'3':fields},'fields':fields}
 (out/'config.json').write_text(json.dumps(config,ensure_ascii=False))
 s=(root/'public/index.html').read_text()
-s=s.replace('<link rel="manifest" href="manifest.webmanifest">','').replace('نسخه Web <bdi id="version">0.26.0</bdi>','Android <bdi id="version">1.16.0</bdi> · Game 0.26.0')
+s=s.replace('<link rel="manifest" href="manifest.webmanifest">','').replace('نسخه Web <bdi id="version">0.27.0</bdi>','Android <bdi id="version">1.16.0</bdi> · Game 0.27.0')
 start=s.index('<a href="admin.html">')
 end=s.index('</footer>',start)
 s=s[:start]+'<a href="https://flags.masirad.ir" target="_self">وب‌سایت Flags</a><span>نسخه مستقل آفلاین</span>'+s[end:]

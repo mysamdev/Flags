@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.27.0
+- Selectable 10, 20 or full-length quiz with unique countries and confirmation before reset.
+- PWA 0.26.0; Android APK not released.
+
 ## 0.26.0
 - Session-scoped workspace state preserves the current quiz and flashcard search when returning home.
 - PWA 0.25.0; Android APK not released.
