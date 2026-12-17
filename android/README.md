@@ -25,3 +25,6 @@ Build 7; both Oman variants offline. Educational display; commercial clearance i
 
 ## Android 1.4.0
 Build 8, six offline geography layers (88 features), bilingual feature picker, both atlas views. Natural Earth and Wikidata sources; no terrain.
+
+## Android 1.5.0
+Build 9; 284 selected cities and geography quiz with seven topics, offline. Same signer; physical installation untested.

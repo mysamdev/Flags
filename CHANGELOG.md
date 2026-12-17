@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.0
+- 284 selected cities from Natural Earth; 372 geographic features across seven layers. Source capital classification not an authoritative list of sovereign capitals.
+- Geography quiz: highlighted feature, bilingual multiple choice, topic filter, one answer per question, up to 10 questions, both views, offline. Preserve existing country quiz and local study state.
+- PWA 0.8.0; Android 1.5.0 build 9.
+
 ## 0.8.0
 - Six optional geographic overlays: 13 river features, 24 lakes, 22 seas/gulfs/bays, 11 mountains, 4 waterfalls, 14 landmarks. Bilingual names, selection, focus, sources and offline cache, quiz isolation. Natural Earth and Wikidata; no terrain or photographs. PWA 0.7.0; Android 1.4.0 (build 8).
 

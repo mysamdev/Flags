@@ -19,6 +19,11 @@
       "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_geography_regions_points.geojson",
       "sha256": "203f19b6b690d4d1f6f2fd9a71ff0c93c2e31bc34c21f93a12ccf336f5b5ef4a",
       "license": "Public domain"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_populated_places.geojson",
+      "sha256": "da4662b7bbfeb897d02f228c5839131dce27acff5717630f91ccff4f67828ee7",
+      "license": "Public domain"
     }
   ],
   "points_source": "Wikidata structured data CC0; per-feature entity URLs",
@@ -28,8 +33,9 @@
     "sea": 22,
     "waterfall": 4,
     "mountain": 11,
-    "landmark": 14
+    "landmark": 14,
+    "city": 284
   },
-  "sha256": "ed869d96187deb1a4c2bab65eb7110ec6ff9c492eb5e24103920c87e8552ae0a",
+  "sha256": "bc51dfe4f7c9f9ca6655c478ce6f44d1c8f9faa6185e44d42971e0d78a7ee1e6",
   "limitations": "Selected features only; simplified geometry at source scale; point landmarks are not exact site boundaries; no DEM/terrain or photography."
 }

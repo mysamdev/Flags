@@ -44,6 +44,15 @@ for kind,ids in points.items():
   c=c[0];assert c['globe'].endswith('/Q2');lon,lat=c['longitude'],c['latitude'];assert -180<=lon<=180 and -90<=lat<=90
   add(q,kind,fa,en,{'type':'Point','coordinates':[round(lon,4),round(lat,4)]},'https://www.wikidata.org/wiki/'+q)
   print(q,kind,en,fa,flush=True)
+# Populated places: selected capitals, world cities and large settlements; not a legal capital list.
+url=base+'ne_50m_populated_places.geojson';raw=get(url);sources.append({'source':url,'sha256':hashlib.sha256(raw).hexdigest(),'license':'Public domain'})
+for f in json.loads(raw)['features']:
+ p=f['properties'];fa=p.get('NAME_FA');en=p.get('NAME_EN')
+ if not fa or not en or not (p['ADM0CAP']==1 or p['WORLDCITY']==1 or p['POP_MAX']>=3000000):continue
+ if f['geometry']['type']!='Point':continue
+ add('ne-city-'+str(p['NE_ID']),'city',fa,en,fix(f['geometry']),url)
+ features[-1]['properties']['country_code']=p.get('ISO_A2','')
+ features[-1]['properties']['source_capital']=p['ADM0CAP']==1
 assert len({f['id'] for f in features})==len(features)
 p=ROOT/'public/geography-data.json';p.write_text(json.dumps({'type':'FeatureCollection','features':features},ensure_ascii=False,separators=(',',':'))+'\n')
 report={'sources':sources,'points_source':'Wikidata structured data CC0; per-feature entity URLs','counts':dict(collections.Counter(f['properties']['kind'] for f in features)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'limitations':'Selected features only; simplified geometry at source scale; point landmarks are not exact site boundaries; no DEM/terrain or photography.'}

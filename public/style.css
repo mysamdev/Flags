@@ -182,3 +182,10 @@
 .geo-feature{pointer-events:none}.geo-shape{fill:none;stroke:none;vector-effect:non-scaling-stroke}.geo-river .geo-shape{stroke:#157fc0;stroke-width:1.8;pointer-events:stroke}.geo-lake .geo-shape{fill:#289bd3;stroke:#d1efff;stroke-width:1;pointer-events:visiblePainted}.geo-sea .geo-shape{stroke:#79c6e9;stroke-dasharray:3 3;stroke-width:.8;fill:none}
 .geo-marker{pointer-events:none}.geo-marker circle{fill:#f8fbff;stroke:#17475b;stroke-width:1.2;pointer-events:visiblePainted}.geo-symbol{font-size:8px;fill:#17475b;pointer-events:none}.geo-mountain .geo-marker circle{fill:#e9bf91}.geo-landmark .geo-marker circle{fill:#ffcf55}.geo-waterfall .geo-marker circle{fill:#b8f3ff}.geo-selected .geo-shape{stroke:#ffb437;stroke-width:3}.geo-selected .geo-marker circle{stroke:#fa882a;stroke-width:2.5}
 #atlas-geography>label{display:grid;gap:5px;min-width:0;max-width:100%}#atlas-geo-select{display:block;width:100%;box-sizing:border-box}
+.geo-city .geo-marker circle{fill:#fff;stroke:#334f93}
+#atlas-geoquiz-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;flex:1 1 100%;min-width:0}
+#atlas-geoquiz-options button{white-space:normal;overflow-wrap:anywhere;min-height:44px}
+#atlas-geoquiz-options .correct{background:#176a49;color:white}#atlas-geoquiz-options .wrong{background:#a82d43;color:white}
+#atlas-geoquiz-result{flex:1 1 100%;min-height:2em}
+.atlas[data-activity=geoquiz] .globe-pin{visibility:hidden!important}
+@media(max-width:480px){#atlas-geoquiz-options{grid-template-columns:1fr}}

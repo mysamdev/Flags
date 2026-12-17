@@ -7,7 +7,7 @@ with sync_playwright() as p:
   ctx=b.new_context(viewport={'width':width,'height':1000},reduced_motion='reduce')
   page=ctx.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   page.goto(base);page.locator('.picture').wait_for()
-  page.wait_for_function("() => document.querySelector('#atlas-geo-status').textContent.includes('88')")
+  page.wait_for_function("() => document.querySelector('#atlas-geo-status').textContent.includes('372')")
   for k in ['river','lake','sea','mountain','waterfall','landmark']:page.locator('#atlas-geography input[value='+k+']').check()
   assert page.locator('#atlas-geo-select option').count()==89
   page.locator('#atlas-geo-select').select_option('Q40758')
@@ -38,7 +38,7 @@ with sync_playwright() as p:
   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
   page.evaluate('navigator.serviceWorker.ready');page.wait_for_function('() => !!navigator.serviceWorker.controller')
   ctx.set_offline(True);page.reload();page.locator('.picture').wait_for()
-  page.wait_for_function("() => document.querySelector('#atlas-geo-status').textContent.includes('88')")
+  page.wait_for_function("() => document.querySelector('#atlas-geo-status').textContent.includes('372')")
   assert page.locator('#atlas-geography input[value=landmark]').is_checked()
   page.locator('#atlas-geo-select').select_option('Q129072')
   assert 'Persepolis' in page.locator('#atlas-geo-details').inner_text()
