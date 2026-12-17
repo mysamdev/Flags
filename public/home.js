@@ -1,3 +1,6 @@
+import {studied} from './progress.js';
+import {bookmarks} from './atlas-review.js';
+import {practiceHistory} from './atlas-practice.js';
 // Accessible local hash routing. One visible activity; no server routes or external requests.
 import {openHistory} from './atlas-history.js';
 const hub=document.querySelector('#home-hub');
@@ -7,12 +10,17 @@ if(hub){
  const groups={learn:'flags',guess:'flags',review:'flags',continents:'world',globe:'world',atlas:'world',geoquiz:'world',af:'history',om:'history',history:'history'};
  const homeReturn=document.createElement('button');homeReturn.type='button';homeReturn.id='home-return';homeReturn.className='home-return';homeReturn.textContent='⌂ بازگشت به صفحه اصلی / Home';homeReturn.hidden=true;hub.after(homeReturn);
  let current='',pending='',lastTab='flags';
+ const progress=document.createElement('p');progress.id='home-progress';progress.className='home-progress';progress.setAttribute('role','status');hub.querySelector('.home-intro').append(progress);
+ function updateProgress(){const valid=new Set((game?.data||[]).map(c=>c.code)),count=s=>[...s].filter(k=>valid.has(k)).length;const total=valid.size;if(!total){progress.textContent='در حال بارگذاری / Loading';return}const mistakes=Object.entries(practiceHistory()).filter(([k,a])=>valid.has(k)&&a[1]>0).length;progress.textContent='مطالعه / Studied: '+count(studied())+' / '+total+' · نشان‌ها / Saved: '+count(bookmarks())+' · نیاز به مرور / Practice: '+mistakes}
+ for(const e of ['flags-study-change','flags-bookmarks-change','flags-practice-change','storage'])window.addEventListener(e,updateProgress);
+ document.addEventListener('flags-ready',updateProgress);updateProgress();
+
  function tab(t,focus=false){tabs.forEach(n=>{const yes=n===t;n.setAttribute('aria-selected',String(yes));n.tabIndex=yes?0:-1;document.getElementById(n.getAttribute('aria-controls')).hidden=!yes});lastTab=t.id.slice(9);if(focus)t.focus()}
  for(const t of tabs){t.onclick=()=>tab(t);t.onkeydown=e=>{let i=tabs.indexOf(t);if(e.key==='Home')i=0;else if(e.key==='End')i=tabs.length-1;else if(e.key==='ArrowRight')i=(i-1+tabs.length)%tabs.length;else if(e.key==='ArrowLeft')i=(i+1)%tabs.length;else return;e.preventDefault();tab(tabs[i],true)}}
  function scroll(target){target?.scrollIntoView({block:'start',behavior:reduced.matches?'auto':'smooth'})}
  function set(id,value){const n=document.getElementById(id);if(!n||n.querySelector('option[value="'+value+'"]')?.disabled)return false;if(n.value!==value){n.value=value;n.dispatchEvent(new Event('change',{bubbles:true}))}return true}
  function show(target){if(atlas.classList.contains('atlas-expanded'))document.getElementById('atlas-expand').click();for(const n of [hub,atlas,game,historical])n.hidden=n!==target;homeReturn.hidden=target===hub;document.documentElement.dataset.learningRoute=target===hub?'home':target===game?'flags':target===atlas?'atlas':'history'}
- function home(focus=true){pending='';current='';show(hub);status.hidden=true;if(focus){scroll(hub);tabs.find(t=>t.id==='home-tab-'+lastTab)?.focus({preventScroll:true})}}
+ function home(focus=true){updateProgress();pending='';current='';show(hub);status.hidden=true;if(focus){scroll(hub);tabs.find(t=>t.id==='home-tab-'+lastTab)?.focus({preventScroll:true})}}
  function navigate(route){const hash=route?'#'+route:'';if(location.hash===hash)apply();else location.hash=route}
  function explore(view,mode='country'){set('atlas-activity','explore');set('atlas-mode',mode);set('atlas-view',view);set('atlas-filter','All');return !!atlas}
  function country(code){explore('globe');const q=document.getElementById('atlas-search');q.value=code;q.dispatchEvent(new Event('input',{bubbles:true}));const b=document.querySelector('#atlas-results button');if(!b)return false;b.click();return true}

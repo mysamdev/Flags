@@ -233,3 +233,4 @@
 .atlas,flags-game,#historical-game,#atlas-info,#atlas-review{scroll-margin-top:68px}
 #home-hub[hidden],.atlas[hidden],flags-game[hidden]{display:none!important}
 .home-return:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.home-progress{padding:9px 12px;border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere;line-height:1.7}

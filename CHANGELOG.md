@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.21.0
+- Local progress summary on the three-tab home; explicit studied/saved/practice counts.
+- PWA 0.20.0; Android APK not released.
+
 ## 0.20.0
 - Dedicated learning routes with one active workspace, home navigation, browser Back and offline country-specific links. Android source only.
 - PWA 0.19.0; Android 1.16.0 build 20.
