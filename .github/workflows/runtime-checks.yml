@@ -16,6 +16,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          ref: ${{ github.event.pull_request.head.ref || github.ref }}
       - run: docker build --pull -t "$IMAGE" -f Dockerfile .
       - run: |
           docker run -d  -p 127.0.0.1:18080:8000 "$IMAGE"
