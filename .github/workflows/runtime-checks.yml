@@ -1,0 +1,26 @@
+name: Runtime checks
+on:
+  pull_request:
+    paths: ['**/Dockerfile', '.github/workflows/runtime-checks.yml', '.github/check-runtime.sh']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  runtime0:
+    name: Test Dockerfile
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      IMAGE: runtime-check:local
+    steps:
+      - name: Extract the exact SHA-256 source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/tarball/$GITHUB_SHA" | tar -xz --strip-components=1
+      - run: docker build --pull -t "$IMAGE" -f Dockerfile .
+      - run: |
+          docker run -d  -p 127.0.0.1:18080:8000 "$IMAGE"
+          curl -fsS --retry 8 --retry-delay 1 --retry-all-errors --max-time 5 http://127.0.0.1:18080/health -o /dev/null
+      - run: bash .github/check-runtime.sh
