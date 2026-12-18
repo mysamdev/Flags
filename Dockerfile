@@ -1,5 +1,5 @@
 FROM python:3.13-alpine
-RUN apk upgrade --no-cache && python -m pip install --no-cache-dir --upgrade pip
+RUN apk upgrade --no-cache && python -m pip install --no-cache-dir --upgrade pip setuptools
 WORKDIR /app
 COPY VERSION PWA_VERSION app.py ./
 COPY public ./public
