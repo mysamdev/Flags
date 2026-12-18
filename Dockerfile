@@ -1,4 +1,5 @@
-FROM python:3.13-slim
+FROM python:3.13-alpine
+RUN apk upgrade --no-cache
 WORKDIR /app
 COPY VERSION PWA_VERSION app.py ./
 COPY public ./public
